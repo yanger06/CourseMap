@@ -1,0 +1,1511 @@
+[
+  {
+    "id": "jd-data-01",
+    "role": "data",
+    "title": "Amazon · Business Analyst Intern, Analytics Operations and Programs",
+    "platform": "Amazon Jobs",
+    "url": "https://www.amazon.jobs/en/jobs/10621752/business-analyst-intern-analytics-operations-and-programs",
+    "date": "2026-12-09",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "SQL",
+      "数据建模",
+      "指标定义",
+      "数据可视化",
+      "Tableau",
+      "Power BI",
+      "Python",
+      "QuickSight"
+    ],
+    "note": "北京团队跟踪 AI 产品采用情况，结合运营数据和反馈找改进点。基础要求包括熟练 SQL、理解表设计和指标定义、有仪表板开发经验；Python 应用、统计与模型评估知识列为优先。"
+  },
+  {
+    "id": "jd-data-02",
+    "role": "data",
+    "title": "Amazon · Business Analyst Intern – Summer 2027",
+    "platform": "Amazon Jobs",
+    "url": "https://www.amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027",
+    "date": "2026-10-09",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "SQL",
+      "JOIN",
+      "GROUP BY",
+      "ORDER BY",
+      "Excel",
+      "Tableau",
+      "Power Query"
+    ],
+    "note": "美国暑期业务分析实习通过监控指标、分析数据来发现流程问题。基础条件是懂 SQL；各类连接、分组、排序、计算列及更深入的 Excel 和可视化能力在优先条件中。"
+  },
+  {
+    "id": "jd-data-03",
+    "role": "data",
+    "title": "Amazon · Business Intelligence Engineer Internship - 2027 (US)",
+    "platform": "Amazon Jobs",
+    "url": "https://www.amazon.jobs/en/jobs/10553765/business-intelligence-engineer-internship-2027-us",
+    "date": "2026-09-18",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "SQL",
+      "ETL",
+      "数据建模",
+      "数据可视化",
+      "统计检验",
+      "Python",
+      "Excel",
+      "Tableau",
+      "Power BI"
+    ],
+    "note": "美国 BI 工程实习用数据集、查询、看板回答业务问题。要求有 SQL 查询或建模、维护数据产物及可视化和统计方法经验；Python 只是优先项中的脚本语言示例。"
+  },
+  {
+    "id": "jd-data-04",
+    "role": "data",
+    "title": "众安保险 · 数据分析实习生",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_umtz0xmlfjxa",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "SQL",
+      "Excel",
+      "指标监控",
+      "异动分析",
+      "用户留存",
+      "渠道分析",
+      "A/B 测试"
+    ],
+    "note": "分析广告投放、留存和渠道表现，监测核心指标异动，也会辅助设计实验或建模。要求熟练使用 SQL 和 Excel；没有把独立设计实验列为入职条件。"
+  },
+  {
+    "id": "jd-data-05",
+    "role": "data",
+    "title": "得物App · 数据分析实习生（分析三组）",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_jms409eitobz",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "SQL",
+      "数据可视化",
+      "指标监控",
+      "归因分析",
+      "Python",
+      "R",
+      "Tableau",
+      "Excel VBA"
+    ],
+    "note": "维护报表与看板、设计自动监控、协助归因。能读改基础 SQL 是必备能力；接触过 Python、R、Excel VBA 或可视化工具属于加分。"
+  },
+  {
+    "id": "jd-data-06",
+    "role": "data",
+    "title": "喜岳投资 · 数据分析实习生",
+    "platform": "香港中文大学（深圳）就业网",
+    "url": "https://career.cuhk.edu.cn/job/view/id/467813",
+    "date": "2026-04-15",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "金融数据",
+      "因子库",
+      "数据质量",
+      "Python",
+      "SQL",
+      "R",
+      "Linux"
+    ],
+    "note": "处理证券等金融数据，复现因子并兼顾处理时效与质量。要求至少熟练掌握一门列举的语言，Python 与 SQL 是备选；金融从业和 Linux 开发部署经验可加分。"
+  },
+  {
+    "id": "jd-data-07",
+    "role": "data",
+    "title": "东证期货 · 数据分析实习生",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_1myzejmp7mkn",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "数据清洗",
+      "CSV",
+      "Excel",
+      "数据透视表",
+      "报表自动化",
+      "Python",
+      "pandas"
+    ],
+    "note": "整理投研表格，做字段映射、批量转换和结果复核。要求熟练 Excel 函数与透视表、有使用 AI 工具的经历；用 Python 和 pandas 处理数据是加分项。"
+  },
+  {
+    "id": "jd-data-08",
+    "role": "data",
+    "title": "eBay · 数据分析实习",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_uz7afji5mhmc",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "卖家增长",
+      "业务指标",
+      "异动分析",
+      "数据可视化",
+      "SQL",
+      "Excel",
+      "Tableau",
+      "Python"
+    ],
+    "note": "深圳岗位支持大中华区 B2C 卖家增长，搭建流量指标和看板并解释异动。要求 SQL、可视化工具与 Excel 透视表等；Python、R 或 Scala 优先。页面提到十月底入职，不能据刷新日判断仍可入职。"
+  },
+  {
+    "id": "jd-data-09",
+    "role": "data",
+    "title": "Agoda · [Summer Internship 2027] CEG Data Analytics Intern (Bangkok Based)",
+    "platform": "Greenhouse",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8335899",
+    "date": "2026-11-06",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "SQL",
+      "Excel",
+      "客户分析",
+      "预订数据",
+      "A/B 测试",
+      "Python",
+      "Tableau"
+    ],
+    "note": "曼谷客户体验团队从客户与预订数据提出改进建议，并支持 A/B 实验。要求能用 SQL 查询大库、用 Excel 建复杂表格；Python、R 和 Tableau 等列为加分。"
+  },
+  {
+    "id": "jd-data-10",
+    "role": "data",
+    "title": "Stripe · Financial Data Analyst Intern, Technical Operations",
+    "platform": "Stripe Careers",
+    "url": "https://stripe.com/careers/listing/financial-data-analyst-intern-technical-operations/8186442?gh_jid=8186442",
+    "date": "2026-09-24",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "支付数据",
+      "数据质量",
+      "数据可视化",
+      "SQL",
+      "关系数据库",
+      "Python",
+      "Ruby",
+      "Git"
+    ],
+    "note": "新加坡支付运营团队的项目示例包括校验支付数据、展示余额账龄和自动化合规报表。需有编程或数据分析实践；SQL、Python、Ruby 是团队工具，关系库查询经验列为优先。"
+  },
+  {
+    "id": "jd-data-11",
+    "role": "data",
+    "title": "Bosch · Intern, Sales Excellence Data Analyst",
+    "platform": "SmartRecruiters",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168674009-intern-sales-excellence-data-analyst",
+    "date": "2026-12-23",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "销售分析",
+      "CRM",
+      "数据可视化",
+      "Excel",
+      "Python",
+      "Power BI",
+      "SQL",
+      "Tableau"
+    ],
+    "note": "新加坡销售团队需要管理报表和看板，也会处理报价与合同。要求熟练办公软件、了解分析流程并用过分析工具；Python 和 Power BI 是示例，SQL 基础另列为加分项。"
+  },
+  {
+    "id": "jd-data-12",
+    "role": "data",
+    "title": "Western Digital · Intern - Data Analytics",
+    "platform": "SmartRecruiters",
+    "url": "https://jobs.smartrecruiters.com/WesternDigital/744000162620199-intern-data-analytics",
+    "date": "2026-11-19",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "数据清洗",
+      "探索性分析",
+      "数据可视化",
+      "Python",
+      "SQL",
+      "Power BI",
+      "Tableau"
+    ],
+    "note": "在菲律宾工厂提取、清洗和探索生产数据，将工程报告自动化。要求能熟练使用 Python 或 SQL 并有分析或可视化实践；Power BI、Tableau 等工具经验优先。"
+  },
+  {
+    "id": "jd-backend-01",
+    "role": "backend",
+    "title": "蔚来 · 后端开发实习生(A106615B)",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_wistdc9wveyu",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "Python",
+      "FastAPI",
+      "RESTful API",
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "Git",
+      "Linux",
+      "Flask",
+      "Django",
+      "Redis",
+      "Docker"
+    ],
+    "note": "开发后端模块、联调接口并测试。要求熟练 Python、熟悉 FastAPI 和 RESTful API、能写基本 SQL，还需能检查和维护 AI 生成的代码；Flask、Django 属加分项。"
+  },
+  {
+    "id": "jd-backend-02",
+    "role": "backend",
+    "title": "千里科技 · Python开发实习生",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_shfozmuxfnhm",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "Python",
+      "FastAPI",
+      "面向对象",
+      "MySQL",
+      "索引",
+      "事务",
+      "SQL 优化",
+      "Redis",
+      "缓存",
+      "SQL"
+    ],
+    "note": "在数据管理平台实现后端模块并优化性能。要求 Python 和面向对象基础，能用 FastAPI 等框架；对 MySQL 索引、事务、查询优化及 Redis 常见场景要求了解。"
+  },
+  {
+    "id": "jd-backend-03",
+    "role": "backend",
+    "title": "IAV · 后端开发实习生（Java/Python双语言方向）",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_wsczlbyaq0sh",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "Python",
+      "Java",
+      "REST",
+      "接口设计",
+      "Django",
+      "FastAPI",
+      "Flask",
+      "SQL",
+      "慢查询",
+      "Redis",
+      "单元测试",
+      "PostgreSQL",
+      "MySQL",
+      "Git",
+      "Docker"
+    ],
+    "note": "参与业务系统接口、表结构和慢查询调优，配合联调及单测。Java 与 Python 要熟练掌握其中一门的核心特性，另一门也要有项目或系统学习经历；框架可走相应技术栈。"
+  },
+  {
+    "id": "jd-backend-04",
+    "role": "backend",
+    "title": "顽岩资产 · 投研系统开发实习生（python/golang）",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_mzdjyqaafzjw",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "Python",
+      "Go",
+      "微服务",
+      "消息队列",
+      "缓存",
+      "Docker"
+    ],
+    "note": "为投研与结算平台开发后端组件，支撑单体拆分为微服务。要求掌握至少一门语言，示例为 Python、Go；需要熟悉消息队列、缓存及 Docker 开发部署。"
+  },
+  {
+    "id": "jd-backend-05",
+    "role": "backend",
+    "title": "生数科技 · 后端开发实习生",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_1t57kghjquel",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "Python",
+      "Go",
+      "模型推理",
+      "任务调度",
+      "MySQL",
+      "PostgreSQL",
+      "Redis",
+      "缓存"
+    ],
+    "note": "开发和维护推理平台，处理算力调度、模型集成与链路时延。需熟练使用 Python、Go 等后端语言之一，有数据库、缓存使用经验。"
+  },
+  {
+    "id": "jd-backend-06",
+    "role": "backend",
+    "title": "Astranis · Software Engineer Backend Intern (Summer 2027)",
+    "platform": "Greenhouse",
+    "url": "https://job-boards.greenhouse.io/astranis/jobs/4705214006",
+    "date": "2026-09-22",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "Python",
+      "PostgreSQL",
+      "发布订阅",
+      "流处理",
+      "RabbitMQ",
+      "Flink",
+      "Kubernetes"
+    ],
+    "note": "为卫星指令系统开发可靠的后端及基础设施。要求熟练 Python，并有数据库、发布订阅和流处理经验；Postgres、RabbitMQ、Flink 是示例，Kubernetes 是加分项。"
+  },
+  {
+    "id": "jd-backend-07",
+    "role": "backend",
+    "title": "Verkada · Backend Software Engineering Intern 2027",
+    "platform": "Greenhouse",
+    "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
+    "date": "2026-08-25",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "Python",
+      "Go",
+      "接口设计",
+      "分布式系统",
+      "并发",
+      "Redis",
+      "DynamoDB",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "note": "为大规模设备流量设计分布式系统与接口，操作高并发键值存储及关系库。API 可用 Python 或 Go 实现；还要求有开发并发布产品的实习经历。"
+  },
+  {
+    "id": "jd-backend-08",
+    "role": "backend",
+    "title": "Agoda · [Summer Internship 2027] Back-end Internship BKK, GPT Tools",
+    "platform": "Greenhouse",
+    "url": "https://job-boards.greenhouse.io/agoda/jobs/8355555",
+    "date": "2026-11-06",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "Python",
+      "Kotlin",
+      "API",
+      "RAG",
+      "MCP",
+      "CI/CD",
+      "软件测试",
+      "Git"
+    ],
+    "note": "曼谷 GPT 工具组开发可扩展、能容错的服务和 API，工作涉及检索增强与持续交付。要求有 Python 和 Kotlin 实践，熟悉数据库及面向对象或函数式基础。"
+  },
+  {
+    "id": "jd-backend-09",
+    "role": "backend",
+    "title": "AiDASH · Software Engineering Intern, Backend",
+    "platform": "Greenhouse",
+    "url": "https://job-boards.greenhouse.io/aidashinc/jobs/4436057009",
+    "date": "2026-10-15",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "Python",
+      "Java",
+      "API",
+      "数据管道",
+      "REST",
+      "SQL",
+      "Git",
+      "单元测试"
+    ],
+    "note": "开发和测试后端 API，参与卫星与传感器数据的处理管道。Java 或 Python 均可，强调编程和计算机基础；REST、数据库、Git 及单元测试经历列为优先。"
+  },
+  {
+    "id": "jd-backend-10",
+    "role": "backend",
+    "title": "Bosch · Software Engineering Intern – Agentic AI Platform",
+    "platform": "SmartRecruiters",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854-software-engineering-intern-agentic-ai-platform",
+    "date": "2026-12-22",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "Python",
+      "API",
+      "分布式系统",
+      "Agent",
+      "RAG",
+      "自动化测试",
+      "日志",
+      "监控",
+      "Git",
+      "Docker"
+    ],
+    "note": "为企业智能体平台实现后端服务、连接器与测试，补充日志和追踪。要求扎实的 Python 和实际软件开发经历，了解 API 开发，并熟悉大模型应用与推理技术。"
+  },
+  {
+    "id": "jd-backend-11",
+    "role": "backend",
+    "title": "Tinder · Backend Engineer Intern",
+    "platform": "Lever",
+    "url": "https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3",
+    "date": "2026-11-06",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "Python",
+      "Java",
+      "Scala",
+      "数据结构",
+      "算法",
+      "分布式系统",
+      "AWS",
+      "单元测试",
+      "集成测试",
+      "Redis"
+    ],
+    "note": "扩展 Tinder 的服务平台，在 AWS 上运行分布式服务并编写单元及集成测试。要求数据结构、算法基础和至少一种熟练语言；Python 与 Java、Scala 等并列。"
+  },
+  {
+    "id": "jd-backend-12",
+    "role": "backend",
+    "title": "小红书 · 国际化后端开发- 实习生",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_jfje15zfxhqn",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "Python",
+      "Java",
+      "Go",
+      "分布式系统",
+      "数据迁移",
+      "MySQL",
+      "Redis",
+      "RPC",
+      "HTTP",
+      "ETL"
+    ],
+    "note": "参与国际化服务重构、数据迁移和稳定性建设。需要理解分布式系统与存储组件，熟悉 Java、Go、Python 之一；RPC 或 HTTP 服务开发经验优先。"
+  },
+  {
+    "id": "jd-ml-01",
+    "role": "ml",
+    "title": "杉数科技 · 算法实习生-机器学习方向",
+    "platform": "香港中文大学（深圳）就业网",
+    "url": "https://career.cuhk.edu.cn/job/view/id/469382",
+    "date": "2026-09-08",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "机器学习",
+      "分类",
+      "聚类",
+      "GBDT",
+      "XGBoost",
+      "Python",
+      "NumPy",
+      "pandas",
+      "scikit-learn",
+      "SQL",
+      "Java",
+      "Linux",
+      "MySQL",
+      "Hive",
+      "Spark"
+    ],
+    "note": "从业务数据建模并分析决策因素。要求能用 Python 科学计算栈独立实验，理解分类、聚类和树模型参数，熟练使用 SQL 和 Java；时序预测和 Spark 经验优先。"
+  },
+  {
+    "id": "jd-ml-02",
+    "role": "ml",
+    "title": "哔哩哔哩 · 推荐算法实习生",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_0fmv9rerfauf",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "推荐系统",
+      "Python",
+      "数据处理",
+      "机器学习",
+      "LLM",
+      "Agent",
+      "RAG"
+    ],
+    "note": "把社区非结构化内容转为推荐信号，结合用户行为分析分发问题。要求熟练 Python、能独立处理数据；大模型或智能体经历、推荐系统知识为优先项。"
+  },
+  {
+    "id": "jd-ml-03",
+    "role": "ml",
+    "title": "百度 · NLP算法工程师",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_shdu8xyb4dbg",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "搜索评估",
+      "NLP",
+      "向量检索",
+      "召回",
+      "排序",
+      "Python",
+      "C++",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "note": "为智能体搜索 API 构建评估集，定位失败案例并优化召回和排序。要求掌握 Python 或 C++，熟悉搜索流程和至少一种深度学习框架；有搜索或 RAG 项目优先。"
+  },
+  {
+    "id": "jd-ml-04",
+    "role": "ml",
+    "title": "冰智科技 · 算法实习生",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_wonrszmbpmnf",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "机器学习",
+      "时序建模",
+      "特征工程",
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "实验设计"
+    ],
+    "note": "用可穿戴时序数据和行为反馈做状态估计，验证模型并记录实验。要求有时序处理经验、熟练 Python，熟悉 PyTorch 或 TensorFlow 至少一种；可穿戴设备项目优先。"
+  },
+  {
+    "id": "jd-ml-05",
+    "role": "ml",
+    "title": "安维尔 · 算法实习生",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_eboflsyvbcx5",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "计算机视觉",
+      "目标检测",
+      "目标跟踪",
+      "图像分割",
+      "OpenCV",
+      "PyTorch",
+      "Python",
+      "C++"
+    ],
+    "note": "按业务需求设计算法、验证效果并集成到产品，方向包括跟踪与分割。要求熟悉图像处理、OpenCV、PyTorch 等；有小目标检测与识别经验者优先。"
+  },
+  {
+    "id": "jd-ml-06",
+    "role": "ml",
+    "title": "蔷薇科技 · 机器学习预训练研究员",
+    "platform": "实习僧",
+    "url": "https://www.shixiseng.com/intern/inn_19bcb3fzfskt",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "监督学习",
+      "特征工程",
+      "模型评估",
+      "R²",
+      "IC",
+      "Python",
+      "PyTorch",
+      "Transformer",
+      "Linux"
+    ],
+    "note": "研究高频金融数据上的预测模型及训练策略，用 R²、IC 等评价效果。面向硕博实习生，要求掌握监督学习、Python 和 PyTorch，熟悉 Linux；交易策略经历为加分。"
+  },
+  {
+    "id": "jd-ml-07",
+    "role": "ml",
+    "title": "Stripe · Master's Machine Learning Engineer, Intern",
+    "platform": "Stripe Careers",
+    "url": "https://stripe.com/careers/listing/master-s-machine-learning-engineer-intern/8333074?gh_jid=8333074",
+    "date": "2026-10-30",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "机器学习",
+      "监督学习",
+      "无监督学习",
+      "模型部署",
+      "Python",
+      "pandas",
+      "NumPy",
+      "scikit-learn"
+    ],
+    "note": "硕士实习覆盖模型设计、训练、改进和部署。要求有编程及机器学习实践，熟悉监督和无监督方法；Python、pandas、NumPy 与 scikit-learn 均在工具示例中。"
+  },
+  {
+    "id": "jd-ml-08",
+    "role": "ml",
+    "title": "Tinder · Machine Learning Engineer Intern",
+    "platform": "Lever",
+    "url": "https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72",
+    "date": "2026-11-06",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "机器学习",
+      "推荐系统",
+      "Python",
+      "数据结构",
+      "算法",
+      "模型部署",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "note": "把推荐、聊天或增长等产品问题转成模型并参与实现。要求熟练 Python、有建模实践并理解端到端流程；模型上线经验和深度学习框架经验属于加分。"
+  },
+  {
+    "id": "jd-ml-09",
+    "role": "ml",
+    "title": "Figma · PhD Intern, AI Applied Scientist (2027)",
+    "platform": "Greenhouse",
+    "url": "https://job-boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004",
+    "date": "2026-10-05",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "生成式 AI",
+      "机器学习",
+      "模型实验",
+      "Python",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "note": "围绕设计工具的生成式功能探索建模方法并比较方案。面向高年级博士生，重视论文成果、实际应用机器学习的项目经验和 Python 框架实践。"
+  },
+  {
+    "id": "jd-ml-10",
+    "role": "ml",
+    "title": "Samsung Research America · 2027 Spring/Summer Intern, Computer Vision",
+    "platform": "Greenhouse",
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002",
+    "date": "2026-11-23",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "计算机视觉",
+      "多模态检索",
+      "视觉语言模型",
+      "Python",
+      "PyTorch",
+      "Transformer"
+    ],
+    "note": "研究图像、视频或三维场景中的跨模态检索与问答，实现想法并记录实验。要求博士在读、有相关论文和 Python、PyTorch 等编程经历，具备所列研究方向之一的经验。"
+  },
+  {
+    "id": "jd-ml-11",
+    "role": "ml",
+    "title": "LinkedIn · AI/ML Engineer Intern, Master's - Summer 2027 (Mountain View, CA)",
+    "platform": "SmartRecruiters",
+    "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000162628808",
+    "date": "2026-11-20",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "机器学习",
+      "数据挖掘",
+      "信息检索",
+      "协同过滤",
+      "聚类",
+      "分类",
+      "SVM"
+    ],
+    "note": "硕士实习围绕文本、社交图及用户活动数据构建搜索与推荐平台。基础条件包括机器学习、数据挖掘或统计知识；聚类、协同过滤与 SVM 等分类方法列在优先条件里。"
+  },
+  {
+    "id": "jd-ml-12",
+    "role": "ml",
+    "title": "GoFundMe · Machine Learning Engineer Intern, Summer 2027",
+    "platform": "Greenhouse",
+    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8438752",
+    "date": "2026-12-02",
+    "checked": "2026-12-23",
+    "kind": "招聘",
+    "topics": [
+      "监督学习",
+      "模型评估",
+      "过拟合",
+      "数据泄漏",
+      "SQL",
+      "scikit-learn",
+      "A/B 测试",
+      "数据漂移",
+      "PyTorch",
+      "XGBoost",
+      "Docker"
+    ],
+    "note": "把分类或推荐等模型封装为服务，比较基线、设定离线及线上指标并监控漂移。要求有实际训练和评估经验，懂 SQL，能识别过拟合与泄漏；scikit-learn 是可用库之一。"
+  },
+  {
+    "id": "doc-join",
+    "role": "data",
+    "title": "SQLite SELECT：LEFT JOIN 中 ON 与 WHERE 的顺序",
+    "platform": "SQLite 官方文档",
+    "url": "https://www.sqlite.org/lang_select.html#whereclause",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "SQL",
+      "LEFT JOIN",
+      "JOIN",
+      "ON",
+      "WHERE",
+      "NULL"
+    ],
+    "note": "先按 ON 匹配，再给未匹配的左行补右侧 NULL，最后才应用 WHERE。若要保留未支付的用户，把右表的支付状态限制放在 ON 中；放在 WHERE 中会排除补空行。"
+  },
+  {
+    "id": "doc-count",
+    "role": "data",
+    "title": "SQLite 聚合：COUNT(*)、COUNT(X) 与 DISTINCT",
+    "platform": "SQLite 官方文档",
+    "url": "https://www.sqlite.org/lang_aggfunc.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "SQL",
+      "COUNT",
+      "COUNT(*)",
+      "COUNT(DISTINCT)",
+      "GROUP BY",
+      "去重",
+      "NULL"
+    ],
+    "note": "COUNT(*) 数分组内所有行；COUNT(X) 跳过 X 为 NULL 的行；COUNT(DISTINCT X) 对非空值去重后计数。左连接后统计匹配笔数要选真实记录中非空的右表键。"
+  },
+  {
+    "id": "doc-time",
+    "role": "data",
+    "title": "SQLite：日期、时间与修饰符",
+    "platform": "SQLite 官方文档",
+    "url": "https://www.sqlite.org/lang_datefunc.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "SQL",
+      "时间窗口",
+      "次日留存",
+      "队列分析",
+      "date",
+      "datetime"
+    ],
+    "note": "date 取日期，datetime 保留时分秒，修饰符从左往右执行。算次日留存时，先统一业务时区，再比较日期与次日；这和从注册时刻起算 24 小时不是同一个窗口。"
+  },
+  {
+    "id": "doc-fanout",
+    "role": "data",
+    "title": "PostgreSQL：多表连接的行数",
+    "platform": "PostgreSQL 官方文档",
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "SQL",
+      "多表聚合",
+      "对账",
+      "预聚合",
+      "表连接",
+      "分组聚合"
+    ],
+    "note": "内连接对每对匹配行都产生一行。同一订单有两笔支付、三件商品，只按订单号联接会得到六行。按订单对账时，可分别聚合到一单一行再连接，避免重复累加。"
+  },
+  {
+    "id": "doc-dedup",
+    "role": "data",
+    "title": "pandas.DataFrame.drop_duplicates：按键保留记录",
+    "platform": "pandas 官方文档",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "pandas",
+      "数据清洗",
+      "drop_duplicates",
+      "版本去重",
+      "去重"
+    ],
+    "note": "subset 指定判重列，不以索引判重。keep=\"last\" 取当前顺序的末次出现，不会自动比较版本时间；要保留最新版本，先排好时间和并列时的决胜字段。"
+  },
+  {
+    "id": "doc-num",
+    "role": "data",
+    "title": "pandas.to_numeric：无法解析的输入",
+    "platform": "pandas 官方文档",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.to_numeric.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "pandas",
+      "数据清洗",
+      "缺失值",
+      "数据质量",
+      "to_numeric"
+    ],
+    "note": "默认遇到无法解析的值会报错，errors=\"coerce\" 会将其转为缺失值。比较转换前后的缺失掩码，才能把原本缺失和解析失败分开统计。"
+  },
+  {
+    "id": "doc-merge",
+    "role": "data",
+    "title": "pandas.merge：空键与连接关系校验",
+    "platform": "pandas 官方文档",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.merge.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "pandas",
+      "merge",
+      "表连接",
+      "数据质量",
+      "缺失值"
+    ],
+    "note": "两侧缺失的连接键也可能彼此匹配，不同于 SQL 等号连接。事实表左连维表时，validate=\"many_to_one\" 会检查右表连接键是否唯一，但不能证明每个左键都能匹配。"
+  },
+  {
+    "id": "doc-group",
+    "role": "data",
+    "title": "pandas.DataFrame.groupby：缺失的分组键",
+    "platform": "pandas 官方文档",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.groupby.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "pandas",
+      "groupby",
+      "分组聚合",
+      "缺失值",
+      "对账"
+    ],
+    "note": "dropna=True 是默认值，分组键缺失的记录不进入分组。若渠道未知的订单也计入总数，可传 dropna=False 单列未知组，再核对分组与整体。"
+  },
+  {
+    "id": "doc-mean",
+    "role": "data",
+    "title": "pandas.Series.mean：平均值的分母",
+    "platform": "pandas 官方文档",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.Series.mean.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "pandas",
+      "缺失值",
+      "均值",
+      "mean"
+    ],
+    "note": "默认 skipna=True，求均值时排除缺失项。若把缺失补成零，这些记录会进入分母；是否应该补零取决于它代表未观测还是确实没有发生。"
+  },
+  {
+    "id": "doc-na",
+    "role": "data",
+    "title": "pandas.DataFrame.isna：识别缺失值",
+    "platform": "pandas 官方文档",
+    "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.isna.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "pandas",
+      "缺失值",
+      "数据清洗",
+      "isna"
+    ],
+    "note": "isna 按单元格标出 None、NaN 等缺失标记；已在表内的空字符串不会自动算作缺失。质检时要另行定义空白文本和业务占位符。"
+  },
+  {
+    "id": "doc-dict",
+    "role": "data",
+    "title": "Python：字典顺序与首次出现去重",
+    "platform": "Python 官方文档",
+    "url": "https://docs.python.org/3/library/stdtypes.html#dict",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "Python",
+      "保序去重",
+      "集合",
+      "字典",
+      "dict.fromkeys"
+    ],
+    "note": "Python 3.7 起，字典保留插入顺序是语言保证，更新已有键不会改变位置。元素可哈希时，list(dict.fromkeys(items)) 能保留首次出现的顺序；集合不承诺此顺序。"
+  },
+  {
+    "id": "doc-weight",
+    "role": "data",
+    "title": "NumPy：用 numpy.average 计算加权平均",
+    "platform": "NumPy 官方文档",
+    "url": "https://numpy.org/doc/stable/reference/generated/numpy.average.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "NumPy",
+      "业务指标",
+      "加权平均",
+      "指标波动",
+      "渠道结构"
+    ],
+    "note": "加权平均等于数值与权重乘积之和除以权重之和，权重和不能为零。合并互斥渠道的转化率时，用各自分母作权重；即使分渠道表现不变，流量占比变化也会改变整体结果。"
+  },
+  {
+    "id": "doc-trend",
+    "role": "data",
+    "title": "Matplotlib：在折线图上显示数据缺口",
+    "platform": "Matplotlib 官方文档",
+    "url": "https://matplotlib.org/stable/gallery/lines_bars_and_markers/masked_demo.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "Matplotlib",
+      "数据可视化",
+      "趋势",
+      "折线图",
+      "异常波动"
+    ],
+    "note": "直接删除缺测点会把前后的点连起来。保留时间位置，把缺测值设为 NaN 或使用掩码，会让折线在该处断开，读者就能区分数据缺口与连续变化。"
+  },
+  {
+    "id": "doc-errors",
+    "role": "backend",
+    "title": "Python：异常类型与处理范围",
+    "platform": "Python 官方文档",
+    "url": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "Python",
+      "异常处理",
+      "ValueError",
+      "参数校验",
+      "try",
+      "except"
+    ],
+    "note": "try 中发生异常后会跳过该块余下代码，执行首个匹配的 except；没有匹配则向外传播。解析数值可单独处理 ValueError，不宜把其他异常都报成参数错误。"
+  },
+  {
+    "id": "doc-param",
+    "role": "backend",
+    "title": "Python sqlite3：用占位符绑定查询值",
+    "platform": "Python 官方文档",
+    "url": "https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "Python",
+      "SQLite",
+      "SQL",
+      "sqlite3",
+      "参数化查询",
+      "占位符",
+      "记录归属"
+    ],
+    "note": "execute 可用问号配合参数序列，或用命名占位符配合字典绑定查询值。参数绑定不会自动检查记录归属；按用户查记录时，仍要用当前身份限定查询范围。"
+  },
+  {
+    "id": "doc-timeout",
+    "role": "backend",
+    "title": "Python asyncio.wait_for：超时与取消",
+    "platform": "Python 官方文档",
+    "url": "https://docs.python.org/3/library/asyncio-task.html#asyncio.wait_for",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "Python",
+      "asyncio",
+      "异步",
+      "超时",
+      "取消"
+    ],
+    "note": "默认情况下，wait_for 超时会请求取消被等待的任务，并等待取消完成。因此实际等待时间可能长于传入的 timeout，不能将其视为绝对的响应时间上限。"
+  },
+  {
+    "id": "doc-transaction",
+    "role": "backend",
+    "title": "SQLite：并发读写与写事务",
+    "platform": "SQLite 官方文档",
+    "url": "https://www.sqlite.org/lang_transaction.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "SQLite",
+      "SQL",
+      "事务",
+      "并发",
+      "锁"
+    ],
+    "note": "同一 SQLite 数据库可由不同连接同时读取，但同一时间只能有一个写事务。读事务升级为写事务时若遇到其他连接正在写，可能返回 SQLITE_BUSY。"
+  },
+  {
+    "id": "doc-index",
+    "role": "backend",
+    "title": "SQLite：解读 EXPLAIN QUERY PLAN",
+    "platform": "SQLite 官方文档",
+    "url": "https://www.sqlite.org/eqp.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "SQL",
+      "SQLite",
+      "索引",
+      "慢查询",
+      "查询优化",
+      "执行计划"
+    ],
+    "note": "计划中的 SEARCH 只访问一部分记录；SCAN 也可能按照索引次序遍历全部记录。要结合使用的索引和约束判断访问范围，不能只看是否出现索引名。"
+  },
+  {
+    "id": "doc-http",
+    "role": "backend",
+    "title": "RFC 9110 §9.2.2：HTTP 方法的幂等性",
+    "platform": "RFC Editor · IETF",
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "HTTP",
+      "REST",
+      "接口设计",
+      "幂等",
+      "PUT",
+      "DELETE",
+      "状态码"
+    ],
+    "note": "幂等比较的是重复相同请求与单次请求对服务器的预期作用，不要求每次响应状态码相同。PUT 和 DELETE 属于幂等方法；不能据此推断任意 POST 都可自动重试。"
+  },
+  {
+    "id": "doc-retry",
+    "role": "backend",
+    "title": "AWS：超时、重试与随机退避",
+    "platform": "AWS Builders’ Library",
+    "url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "HTTP",
+      "超时",
+      "重试",
+      "退避",
+      "幂等",
+      "抖动"
+    ],
+    "note": "超时只说明调用方没及时拿到结果，服务端可能已经产生副作用。对有副作用的调用先确认幂等保障，再限制重试次数，结合退避和随机抖动减少集中重试。"
+  },
+  {
+    "id": "doc-atomic",
+    "role": "backend",
+    "title": "PostgreSQL：事务的原子性与可见性",
+    "platform": "PostgreSQL 官方文档",
+    "url": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "SQL",
+      "事务",
+      "原子性",
+      "并发",
+      "库存",
+      "回滚"
+    ],
+    "note": "事务把多步操作作为一个整体提交或回滚，其他事务看不到未提交的中间状态。用于扣库存时，仍需在更新中检查余量并确认影响行数；仅有事务边界不能保证库存足够。"
+  },
+  {
+    "id": "doc-planner",
+    "role": "backend",
+    "title": "SQLite：多列索引的排序规则",
+    "platform": "SQLite 官方文档",
+    "url": "https://www.sqlite.org/queryplanner.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "SQL",
+      "SQLite",
+      "索引",
+      "多列索引",
+      "慢查询",
+      "查询优化"
+    ],
+    "note": "普通多列索引先按最左列排序，同值时再按下一列排序。多个等值条件由 AND 连接时可考虑联合索引，不能只看索引列数就断定查询一定更快。"
+  },
+  {
+    "id": "doc-semaphore",
+    "role": "backend",
+    "title": "Python asyncio.Semaphore：限制在途任务",
+    "platform": "Python 官方文档",
+    "url": "https://docs.python.org/3/library/asyncio-sync.html#semaphore",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "Python",
+      "asyncio",
+      "异步",
+      "并发",
+      "Semaphore"
+    ],
+    "note": "获取信号量时计数减一，为零时获取者等待，释放时计数加一。用 async with 包住需要限制的操作，约束的是同时执行的数量，不是每秒请求数；该对象不适合线程间同步。"
+  },
+  {
+    "id": "doc-stream",
+    "role": "backend",
+    "title": "Python：生成器的暂停与恢复",
+    "platform": "Python 官方文档",
+    "url": "https://docs.python.org/3/howto/functional.html#generators",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "Python",
+      "生成器",
+      "迭代器",
+      "yield",
+      "内存"
+    ],
+    "note": "生成器执行到 yield 时交出一个值并保存局部状态，下次迭代再恢复。逐项消费可以避免构造整批结果；如果下游仍用 list 收集全部元素，就不能据此保证内存占用很小。"
+  },
+  {
+    "id": "doc-leak",
+    "role": "ml",
+    "title": "scikit-learn：预处理与数据泄漏",
+    "platform": "scikit-learn 官方文档",
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html#data-leakage",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "机器学习",
+      "scikit-learn",
+      "数据泄漏",
+      "预处理",
+      "训练集",
+      "测试集",
+      "Pipeline"
+    ],
+    "note": "先拆分数据。缩放、特征选择等需要估计参数的步骤只在训练集拟合，测试集沿用已学到的变换；交叉验证时用 Pipeline 在每个训练折内重做拟合。"
+  },
+  {
+    "id": "doc-cv",
+    "role": "ml",
+    "title": "scikit-learn：按组交叉验证",
+    "platform": "scikit-learn 官方文档",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html#cross-validation-iterators-for-grouped-data",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "scikit-learn",
+      "交叉验证",
+      "分组抽样",
+      "泛化",
+      "数据泄漏",
+      "GroupKFold"
+    ],
+    "note": "GroupKFold 保证同一折的训练集和验证集不共享组。若目标是预测新用户，可按用户分组；只按标签分层平衡类别，不能避免同一用户出现在两侧。"
+  },
+  {
+    "id": "doc-metric",
+    "role": "ml",
+    "title": "scikit-learn：精确率、召回率与 F1",
+    "platform": "scikit-learn 官方文档",
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html#precision-recall-and-f-measures",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "scikit-learn",
+      "模型评估",
+      "分类模型",
+      "精确率",
+      "召回率",
+      "F1",
+      "混淆矩阵"
+    ],
+    "note": "指定正类后，精确率为 TP/(TP+FP)，召回率为 TP/(TP+FN)，F1 为 2TP/(2TP+FP+FN)。分母为零时需说明处理规则；多分类还要说明平均方式。"
+  },
+  {
+    "id": "doc-matrix",
+    "role": "ml",
+    "title": "scikit-learn：混淆矩阵的行列与类别顺序",
+    "platform": "scikit-learn 官方文档",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "scikit-learn",
+      "混淆矩阵",
+      "分类模型",
+      "模型评估"
+    ],
+    "note": "未归一化时，第 i 行第 j 列统计真实类别为 i、预测类别为 j 的样本数。二分类中先确认 labels 的次序，按负类、正类排列时右上角才是误报数。"
+  },
+  {
+    "id": "doc-svc",
+    "role": "ml",
+    "title": "scikit-learn：SVC 的 C 与 gamma",
+    "platform": "scikit-learn 官方文档",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "scikit-learn",
+      "支持向量机",
+      "SVM",
+      "SVC",
+      "正则化",
+      "核函数",
+      "RBF"
+    ],
+    "note": "C 必须为正，正则化强度与 C 成反比。gamma 是 RBF、多项式和 sigmoid 等核的系数，不是另一种 C；对线性核调 gamma 不起作用。"
+  },
+  {
+    "id": "doc-tscv",
+    "role": "ml",
+    "title": "scikit-learn：TimeSeriesSplit 的顺序与间隔",
+    "platform": "scikit-learn 官方文档",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "scikit-learn",
+      "时间序列",
+      "交叉验证",
+      "滚动验证",
+      "数据泄漏",
+      "TimeSeriesSplit"
+    ],
+    "note": "各折用较早的样本训练，再用后续样本验证。gap 指从训练集末端排除的样本数，并不直接表示天数。比较各折相同时长的表现时要注意采样是否等间隔。"
+  },
+  {
+    "id": "doc-scale",
+    "role": "ml",
+    "title": "scikit-learn：StandardScaler 的统计量",
+    "platform": "scikit-learn 官方文档",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "scikit-learn",
+      "标准化",
+      "预处理",
+      "特征工程",
+      "StandardScaler"
+    ],
+    "note": "默认按特征从训练样本估计均值和标准差，保存统计量供后续 transform 使用。新数据应沿用训练时的尺度，而不是重新用测试集的分布拟合。"
+  },
+  {
+    "id": "doc-reg",
+    "role": "ml",
+    "title": "scikit-learn：普通最小二乘线性回归",
+    "platform": "scikit-learn 官方文档",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "scikit-learn",
+      "线性回归",
+      "最小二乘",
+      "均方误差",
+      "MSE"
+    ],
+    "note": "LinearRegression 默认求使残差平方和最小的线性系数。样本数固定且非零时，最小化平方和与最小化均方误差的最优解相同；指定目标并不等于指定用梯度下降求解。"
+  },
+  {
+    "id": "doc-threshold",
+    "role": "ml",
+    "title": "scikit-learn：二分类分数与决策阈值",
+    "platform": "scikit-learn 官方文档",
+    "url": "https://scikit-learn.org/stable/modules/classification_threshold.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "scikit-learn",
+      "模型评估",
+      "阈值",
+      "召回率",
+      "误报",
+      "二分类"
+    ],
+    "note": "常规二分类预测以正类概率大于 0.5 或决策分数大于 0 判正。给定同一组分数，降低阈值会扩大或维持判正集合。可按误报和漏报成本在验证数据上选阈值，保留独立测试集。"
+  },
+  {
+    "id": "doc-overfit",
+    "role": "ml",
+    "title": "scikit-learn：用验证曲线识别过拟合",
+    "platform": "scikit-learn 官方文档",
+    "url": "https://scikit-learn.org/stable/modules/learning_curve.html#validation-curve",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "scikit-learn",
+      "过拟合",
+      "交叉验证",
+      "泛化",
+      "验证曲线",
+      "模型训练"
+    ],
+    "note": "改变一个超参数，同时比较训练分数和交叉验证分数。训练分数很高而验证分数明显较低是过拟合的线索。用验证结果调参后，最终泛化表现仍应另用测试集评估。"
+  },
+  {
+    "id": "doc-svm",
+    "role": "ml",
+    "title": "scikit-learn：支持向量机的特征尺度",
+    "platform": "scikit-learn 官方文档",
+    "url": "https://scikit-learn.org/stable/modules/svm.html#tips-on-practical-use",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "scikit-learn",
+      "支持向量机",
+      "SVM",
+      "标准化",
+      "特征缩放"
+    ],
+    "note": "支持向量机的结果会受特征尺度影响。可考虑标准化或把各列缩放到相近范围；预测时使用训练阶段学到的相同变换。"
+  },
+  {
+    "id": "doc-gradcn",
+    "role": "ml",
+    "title": "Google 机器学习速成课程：线性回归的梯度下降",
+    "platform": "Google 机器学习速成课程",
+    "url": "https://developers.google.cn/machine-learning/crash-course/linear-regression/gradient-descent?hl=zh-cn",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "线性回归",
+      "梯度下降",
+      "均方误差",
+      "MSE",
+      "模型训练"
+    ],
+    "note": "以均方误差为例，先用当前权重和偏置计算损失，再按损失对各参数的梯度反方向更新。反复迭代直到接近收敛；达到最小损失不等于训练误差为零。"
+  },
+  {
+    "id": "doc-rate",
+    "role": "ml",
+    "title": "Google 机器学习速成课程：学习率与收敛",
+    "platform": "Google 机器学习速成课程",
+    "url": "https://developers.google.cn/machine-learning/crash-course/linear-regression/hyperparameters?hl=zh-cn",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "梯度下降",
+      "线性回归",
+      "学习率",
+      "超参数",
+      "模型训练"
+    ],
+    "note": "基础梯度下降的参数改变量取决于学习率和对应梯度。学习率过小可能收敛很慢，过大则可能越过最低点并振荡；观察损失曲线有助于判断。"
+  },
+  {
+    "id": "doc-window",
+    "role": "data",
+    "title": "窗口函数与分区内编号",
+    "platform": "SQLite",
+    "url": "https://www.sqlite.org/windowfunctions.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "SQL",
+      "窗口函数",
+      "分组聚合"
+    ],
+    "note": "row_number() 依窗口中的排序编号；窗口的排序并不等价于最终结果顺序。先定义分区及稳定的排序规则，再选一行。"
+  },
+  {
+    "id": "doc-isolation",
+    "role": "backend",
+    "title": "事务隔离与并发更新",
+    "platform": "PostgreSQL",
+    "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "事务",
+      "并发",
+      "库存",
+      "原子性"
+    ],
+    "note": "在 PostgreSQL 的读已提交级别，如果行被另一事务先更新，等待结束后会对新版本重新判断 WHERE 条件。并发行为需按数据库与隔离级别区分。"
+  },
+  {
+    "id": "doc-gd",
+    "role": "ml",
+    "title": "损失曲面与梯度下降",
+    "platform": "动手学深度学习",
+    "url": "https://zh.d2l.ai/chapter_optimization/gd.html",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "技术文档",
+    "topics": [
+      "线性回归",
+      "梯度下降",
+      "学习率"
+    ],
+    "note": "沿负梯度更新时，学习率控制步长。更新过大可能越过谷底甚至发散，过小会收敛很慢。书中示例的稳定性上限依赖具体曲面。"
+  }
+]

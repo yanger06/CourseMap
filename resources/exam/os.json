@@ -1,0 +1,922 @@
+{
+  "appA.pdf": {
+    "parent": "os.chapter.process",
+    "id": "os.chapter.unix",
+    "title": "UNIX 进程",
+    "en": "UNIX processes",
+    "items": [
+      {
+        "id": "os.chapter.unix.1",
+        "page": 12,
+        "quote": "Processes are identified by their process identifier, an integer",
+        "difficulty": 1,
+        "zh": "UNIX 进程标识符的数据类型是？",
+        "en": "What type is a UNIX process identifier?",
+        "options": [
+          "Integer",
+          "Image",
+          "Floating point"
+        ],
+        "explanation": "PID 是整数形式的进程标识。"
+      },
+      {
+        "id": "os.chapter.unix.2",
+        "page": 12,
+        "quote": "fork creates a new process",
+        "difficulty": 1,
+        "zh": "创建新进程的调用是？",
+        "en": "Which call creates a new process?",
+        "options": [
+          "fork",
+          "execve",
+          "close"
+        ],
+        "explanation": "fork 创建子进程。"
+      },
+      {
+        "id": "os.chapter.unix.3",
+        "page": 12,
+        "quote": "execve is used after a fork to replace on of the two processes’s",
+        "difficulty": 1,
+        "zh": "要在进程中换用另一个程序映像，应调用什么？",
+        "en": "Which call replaces the program image?",
+        "options": [
+          "execve",
+          "fork",
+          "wait"
+        ],
+        "explanation": "execve 替换进程的程序映像。"
+      }
+    ]
+  },
+  "ch0.pdf": {
+    "parent": null,
+    "id": "os.chapter.guide",
+    "title": "课程复习导航",
+    "en": "Course orientation",
+    "items": [
+      {
+        "id": "os.chapter.guide.1",
+        "page": 5,
+        "quote": "CH.5 Process Synchronization",
+        "difficulty": 1,
+        "zh": "要查临界区与同步，应先读哪一章？",
+        "en": "Which chapter covers process synchronization?",
+        "options": [
+          "5",
+          "8",
+          "2"
+        ],
+        "explanation": "目录第 5 章是进程同步。"
+      },
+      {
+        "id": "os.chapter.guide.2",
+        "page": 5,
+        "quote": "CH.6 CPU Scheduling",
+        "difficulty": 1,
+        "zh": "要查 CPU 调度，应读哪一章？",
+        "en": "Where is CPU scheduling covered?",
+        "options": [
+          "6",
+          "4",
+          "1"
+        ],
+        "explanation": "第 6 章讲 CPU 调度。"
+      },
+      {
+        "id": "os.chapter.guide.3",
+        "page": 5,
+        "quote": "CH.8 Main Memory",
+        "difficulty": 1,
+        "zh": "主存管理在哪一章？",
+        "en": "Which chapter covers main memory?",
+        "options": [
+          "8",
+          "2",
+          "5"
+        ],
+        "explanation": "第 8 章为主存管理。"
+      }
+    ]
+  },
+  "ch13.pdf": {
+    "parent": "os.chapter.services",
+    "id": "os.chapter.io",
+    "title": "输入输出",
+    "en": "I/O systems",
+    "items": [
+      {
+        "id": "os.chapter.io.1",
+        "page": 5,
+        "quote": "Port – connection point for device",
+        "difficulty": 1,
+        "zh": "设备连接点称为什么？",
+        "en": "What is a device connection point called?",
+        "options": [
+          "Port",
+          "Page",
+          "Thread"
+        ],
+        "explanation": "端口是设备接入的连接点。"
+      },
+      {
+        "id": "os.chapter.io.2",
+        "page": 13,
+        "quote": "System call executes via trap to trigger kernel to execute",
+        "difficulty": 1,
+        "zh": "讲义中系统调用通过什么进入内核？",
+        "en": "What triggers kernel execution for a system call here?",
+        "options": [
+          "Trap",
+          "Cache line",
+          "File offset"
+        ],
+        "explanation": "通过陷入机制进入内核处理请求。"
+      },
+      {
+        "id": "os.chapter.io.3",
+        "page": 22,
+        "quote": "Programmable interval timer used for timings, periodic  \ninterrupts",
+        "difficulty": 1,
+        "zh": "哪种设备可以产生周期中断？",
+        "en": "What can generate periodic interrupts?",
+        "options": [
+          "Interval timer",
+          "Printer",
+          "Disk head"
+        ],
+        "explanation": "可编程间隔定时器能按周期触发中断。"
+      }
+    ]
+  },
+  "ch2.pdf": {
+    "parent": "os.chapter.intro",
+    "id": "os.chapter.services",
+    "title": "系统服务",
+    "en": "OS services",
+    "items": [
+      {
+        "id": "os.chapter.services.1",
+        "page": 5,
+        "quote": "File-system manipulation - The file system is of particular interest.",
+        "difficulty": 1,
+        "zh": "读写文件属于哪类服务？",
+        "en": "What service handles reading and writing files?",
+        "options": [
+          "File system",
+          "CPU scheduling",
+          "Paging"
+        ],
+        "explanation": "文件系统负责文件的读写与组织。"
+      },
+      {
+        "id": "os.chapter.services.2",
+        "page": 6,
+        "quote": "Resource allocation - When  multiple users or multiple jobs running",
+        "difficulty": 1,
+        "zh": "多作业之间分派有限资源属于什么功能？",
+        "en": "What distributes resources among concurrent jobs?",
+        "options": [
+          "Resource allocation",
+          "Parsing",
+          "Compilation"
+        ],
+        "explanation": "资源分配协调并发作业。"
+      },
+      {
+        "id": "os.chapter.services.3",
+        "page": 16,
+        "quote": "System-call interface maintains a table indexed according to",
+        "difficulty": 1,
+        "zh": "系统调用接口通常按什么查询调用表？",
+        "en": "What indexes the system-call table?",
+        "options": [
+          "Call number",
+          "File size",
+          "Clock rate"
+        ],
+        "explanation": "系统调用号对应内核服务。"
+      },
+      {
+        "id": "os.chapter.services.4",
+        "page": 16,
+        "quote": "System-call interface maintains a table indexed according to",
+        "difficulty": 2,
+        "zh": "简述系统调用接口如何定位并执行请求。",
+        "en": "How does the system-call interface dispatch a request?",
+        "options": [],
+        "explanation": "使用系统调用号；查找系统调用表；在内核中执行相应服务"
+      }
+    ]
+  },
+  "ch4.pdf": {
+    "parent": "os.chapter.process",
+    "id": "os.chapter.threads",
+    "title": "多线程",
+    "en": "Threads",
+    "items": [
+      {
+        "id": "os.chapter.threads.1",
+        "page": 5,
+        "quote": "separate threads",
+        "difficulty": 1,
+        "zh": "应用同时抓取数据与更新显示，可以用什么拆分任务？",
+        "en": "What can separate fetching and display tasks?",
+        "options": [
+          "Threads",
+          "Disk sectors",
+          "Page sizes"
+        ],
+        "explanation": "同一应用中的不同任务可以交给不同线程。"
+      },
+      {
+        "id": "os.chapter.threads.2",
+        "page": 8,
+        "quote": "Data dependency",
+        "difficulty": 1,
+        "zh": "并行任务需要前一个结果，体现了什么约束？",
+        "en": "What constrains a task needing another task’s result?",
+        "options": [
+          "Data dependency",
+          "File extension",
+          "Display resolution"
+        ],
+        "explanation": "依赖关系限制可并行执行的顺序。"
+      },
+      {
+        "id": "os.chapter.threads.3",
+        "page": 8,
+        "quote": "Balance",
+        "difficulty": 1,
+        "zh": "某个核心过忙而其余核心空闲，首先要改善什么？",
+        "en": "What should improve if one core is busy while others idle?",
+        "options": [
+          "Load balance",
+          "Screen size",
+          "Filename"
+        ],
+        "explanation": "改进负载分配可以减少空闲等待。"
+      }
+    ]
+  },
+  "ch5.pdf": {
+    "parent": "os.chapter.threads",
+    "id": "os.chapter.sync",
+    "title": "同步与互斥",
+    "en": "Synchronization",
+    "items": [
+      {
+        "id": "os.chapter.sync.1",
+        "page": 7,
+        "quote": "register1 = counter",
+        "difficulty": 2,
+        "zh": "共享计数器自增被拆为读、改、写时可能出现什么？",
+        "en": "What may arise from interleaved counter updates?",
+        "options": [
+          "Race condition",
+          "Disk seek",
+          "Page fault only"
+        ],
+        "explanation": "并发读写可能导致更新丢失。"
+      },
+      {
+        "id": "os.chapter.sync.2",
+        "page": 11,
+        "quote": "1.   Mutual Exclusion - If process Pi is executing in its critical",
+        "difficulty": 1,
+        "zh": "同一时刻只有一个进程进入相关临界区体现哪项要求？",
+        "en": "What allows just one process in a shared critical section?",
+        "options": [
+          "Mutual exclusion",
+          "Throughput",
+          "Paging"
+        ],
+        "explanation": "互斥阻止多个进程同时进入对应临界区。"
+      },
+      {
+        "id": "os.chapter.sync.3",
+        "page": 11,
+        "quote": "2.   Progress - If no process is executing in its critical section and",
+        "difficulty": 1,
+        "zh": "临界区空闲且有进程希望进入时，选择过程不应无限推迟，称为？",
+        "en": "Which property prevents indefinite postponement of entry selection?",
+        "options": [
+          "Progress",
+          "Fragmentation",
+          "Spooling"
+        ],
+        "explanation": "空闲且有请求时应推进下一进入者的选择。"
+      },
+      {
+        "id": "os.chapter.sync.4",
+        "page": 7,
+        "quote": "counter++ could be implemented as",
+        "difficulty": 3,
+        "zh": "解释共享计数器并发自增为什么可能丢失一次更新。",
+        "en": "Explain a lost update in concurrent increments.",
+        "options": [],
+        "explanation": "自增涉及读取、修改和写回；两个线程可能读取相同旧值；后一次写回可能覆盖前一次结果"
+      }
+    ]
+  },
+  "ch7.pdf": {
+    "parent": "os.chapter.sync",
+    "id": "os.chapter.deadlock",
+    "title": "死锁",
+    "en": "Deadlocks",
+    "items": [
+      {
+        "id": "os.chapter.deadlock.1",
+        "page": 5,
+        "quote": "Hold and wait: a process holding at least one resource is",
+        "difficulty": 1,
+        "zh": "进程占有资源又请求其他资源，对应什么条件？",
+        "en": "Which condition describes holding a resource while requesting another?",
+        "options": [
+          "Hold and wait",
+          "Preemption",
+          "Paging"
+        ],
+        "explanation": "占有并等待是死锁必要条件之一。"
+      },
+      {
+        "id": "os.chapter.deadlock.2",
+        "page": 5,
+        "quote": "No preemption: a resource can be released only voluntarily",
+        "difficulty": 1,
+        "zh": "资源只能由占有者主动释放，属于哪个条件？",
+        "en": "Which condition requires voluntary resource release?",
+        "options": [
+          "No preemption",
+          "Circular wait",
+          "Progress"
+        ],
+        "explanation": "不可抢占表示资源不能被强制夺走。"
+      },
+      {
+        "id": "os.chapter.deadlock.3",
+        "page": 12,
+        "quote": "if several instances per resource type, possibility of",
+        "difficulty": 2,
+        "zh": "每类资源可以有多个实例，分配图有环能否断言死锁？",
+        "en": "Does a cycle prove deadlock with multiple instances per type?",
+        "options": [
+          "Not necessarily",
+          "Always",
+          "Cycles impossible"
+        ],
+        "explanation": "多实例时有环只表示可能发生死锁。"
+      },
+      {
+        "id": "os.chapter.deadlock.4",
+        "page": 5,
+        "quote": "Circular wait: there exists a set {P0, P1, …, Pn} of waiting",
+        "difficulty": 2,
+        "zh": "列出发生死锁的四个必要条件。",
+        "en": "List the four necessary deadlock conditions.",
+        "options": [],
+        "explanation": "互斥；占有并等待；不可抢占；循环等待"
+      }
+    ]
+  },
+  "ch8.pdf": {
+    "parent": "os.chapter.intro",
+    "id": "os.chapter.memory",
+    "title": "主存管理",
+    "en": "Main memory",
+    "items": [
+      {
+        "id": "os.chapter.memory.1",
+        "page": 5,
+        "quote": "A pair of base and limit registers define the logical address space",
+        "difficulty": 1,
+        "zh": "哪对寄存器共同限定地址空间？",
+        "en": "Which registers delimit the address space?",
+        "options": [
+          "Base + limit",
+          "PC + IR",
+          "SP + LR"
+        ],
+        "explanation": "基址与界限寄存器配合进行范围检查。"
+      },
+      {
+        "id": "os.chapter.memory.2",
+        "page": 8,
+        "quote": "Compile time:  If memory location known a priori, absolute",
+        "difficulty": 1,
+        "zh": "预先知道装入位置时可在哪个阶段生成绝对代码？",
+        "en": "When can absolute code be generated if location is known beforehand?",
+        "options": [
+          "Compile time",
+          "After exit",
+          "Only on first call"
+        ],
+        "explanation": "编译时绑定要求预先掌握地址信息。"
+      },
+      {
+        "id": "os.chapter.memory.3",
+        "page": 12,
+        "quote": "Routine is not loaded until it is  \ncalled",
+        "difficulty": 1,
+        "zh": "动态装入通常何时载入例程？",
+        "en": "When is a dynamically loaded routine loaded?",
+        "options": [
+          "When called",
+          "At every tick",
+          "After exit"
+        ],
+        "explanation": "未调用的例程可以暂不占用主存。"
+      }
+    ]
+  },
+  "final-review.pdf": {
+    "parent": "os.chapter.virtual",
+    "id": "os.chapter.review",
+    "title": "操作系统复习",
+    "en": "Final review",
+    "items": [
+      {
+        "id": "os.chapter.review.1",
+        "page": 10,
+        "quote": "\u0000 User mode and kernel mode",
+        "difficulty": 1,
+        "zh": "双模式运行区分哪两个模式？",
+        "en": "Which modes are distinguished by dual-mode operation?",
+        "options": [
+          "User + kernel",
+          "Read + write",
+          "Fast + slow"
+        ],
+        "explanation": "两种运行权限帮助保护系统。"
+      },
+      {
+        "id": "os.chapter.review.2",
+        "page": 10,
+        "quote": "\u0000 Mode bit provided by hardware (e.g., CS register in CPU)",
+        "difficulty": 1,
+        "zh": "讲义用什么硬件标志区分执行模式？",
+        "en": "What hardware flag distinguishes modes?",
+        "options": [
+          "Mode bit",
+          "Dirty bit",
+          "Parity bit"
+        ],
+        "explanation": "模式位表示当前权限模式。"
+      },
+      {
+        "id": "os.chapter.review.3",
+        "page": 20,
+        "quote": "\u0000 Microkernel -Mach",
+        "difficulty": 1,
+        "zh": "讲义将 Mach 归为哪种结构？",
+        "en": "Which architecture is illustrated by Mach?",
+        "options": [
+          "Microkernel",
+          "Simple",
+          "Batch"
+        ],
+        "explanation": "Mach 是微内核结构的示例。"
+      }
+    ]
+  },
+  "复习提纲-2022秋-v2.pptx": {
+    "parent": "os.chapter.files",
+    "id": "os.chapter.outline",
+    "title": "复习提纲",
+    "en": "Revision outline",
+    "items": [
+      {
+        "id": "os.chapter.outline.1",
+        "page": 9,
+        "quote": "To introduce the critical-section problem, whose solutions can be used to ensure the consistency of shared data",
+        "difficulty": 1,
+        "zh": "临界区问题的解决方案要保护什么？",
+        "en": "What should critical-section solutions preserve?",
+        "options": [
+          "Shared data consistency",
+          "Disk speed",
+          "File names"
+        ],
+        "explanation": "同步是为了保护共享数据的一致性。"
+      },
+      {
+        "id": "os.chapter.outline.2",
+        "page": 8,
+        "quote": "Mutex Locks*",
+        "difficulty": 1,
+        "zh": "互斥锁和信号量属于哪个复习主题？",
+        "en": "Which topic includes mutexes and semaphores?",
+        "options": [
+          "Synchronization",
+          "Storage",
+          "Networking"
+        ],
+        "explanation": "两者都属于进程同步工具。"
+      },
+      {
+        "id": "os.chapter.outline.3",
+        "page": 12,
+        "quote": "Deadlock Avoidance*",
+        "difficulty": 1,
+        "zh": "以下哪项是提纲中的死锁处理思路？",
+        "en": "Which deadlock strategy appears in the outline?",
+        "options": [
+          "Avoidance",
+          "Paging",
+          "Spooling"
+        ],
+        "explanation": "预防、避免、检测和恢复是不同处理思路。"
+      }
+    ]
+  },
+  "ch1.pdf": {
+    "parent": "os.chapter.guide",
+    "id": "os.chapter.intro",
+    "title": "系统导论",
+    "en": "OS introduction",
+    "items": [
+      {
+        "id": "os.chapter.intro.1",
+        "page": 5,
+        "quote": "A program that acts as an intermediary between a user of a",
+        "difficulty": 1,
+        "zh": "操作系统在用户与什么之间充当中介？",
+        "en": "What does an OS mediate access to?",
+        "options": [
+          "Hardware",
+          "Wallpaper",
+          "Document titles"
+        ],
+        "explanation": "操作系统连接用户和计算机硬件。"
+      },
+      {
+        "id": "os.chapter.intro.2",
+        "page": 5,
+        "quote": "Execute user programs and make solving user problems",
+        "difficulty": 1,
+        "zh": "以下哪项是操作系统的直接目标？",
+        "en": "Which is an OS goal?",
+        "options": [
+          "Run user programs",
+          "Design circuits",
+          "Write all apps"
+        ],
+        "explanation": "执行用户程序帮助完成实际任务。"
+      },
+      {
+        "id": "os.chapter.intro.3",
+        "page": 5,
+        "quote": "Use the computer hardware in an efficient manner",
+        "difficulty": 1,
+        "zh": "硬件资源管理追求什么？",
+        "en": "What is a hardware management goal?",
+        "options": [
+          "Efficient use",
+          "Maximum idle time",
+          "Always disable sharing"
+        ],
+        "explanation": "高效利用计算机硬件是基本目标。"
+      }
+    ]
+  },
+  "ch10.pdf": {
+    "parent": "os.chapter.memory",
+    "id": "os.chapter.disk",
+    "title": "磁盘调度",
+    "en": "Disk scheduling",
+    "items": [
+      {
+        "id": "os.chapter.disk.1",
+        "page": 22,
+        "quote": "disk, where the head movement is reversed and servicing",
+        "difficulty": 1,
+        "zh": "SCAN 到达磁盘一端后怎样继续服务？",
+        "en": "How does SCAN proceed at the end?",
+        "options": [
+          "Reverse direction",
+          "Stop forever",
+          "Random seek"
+        ],
+        "explanation": "磁头反向移动并继续处理请求。"
+      },
+      {
+        "id": "os.chapter.disk.2",
+        "page": 24,
+        "quote": "Provides a more uniform wait time than SCAN",
+        "difficulty": 1,
+        "zh": "相较 SCAN，C-SCAN 旨在使什么更均匀？",
+        "en": "What does C-SCAN aim to make more uniform?",
+        "options": [
+          "Waiting time",
+          "Block size",
+          "File length"
+        ],
+        "explanation": "循环扫描改善不同位置的等待时间分布。"
+      },
+      {
+        "id": "os.chapter.disk.3",
+        "page": 24,
+        "quote": "When it reaches the other end, however, it immediately  \nreturns to the beginning of the disk, without servicing any",
+        "difficulty": 1,
+        "zh": "C-SCAN 到达末端后如何处理？",
+        "en": "What happens at the end of a C-SCAN sweep?",
+        "options": [
+          "Return to start",
+          "Serve in reverse",
+          "Halt"
+        ],
+        "explanation": "返回起点后开始下一轮单向服务。"
+      },
+      {
+        "id": "os.chapter.disk.4",
+        "page": 24,
+        "quote": "C-SCAN",
+        "difficulty": 2,
+        "zh": "比较 SCAN 和 C-SCAN 的服务方向。",
+        "en": "Compare service directions in SCAN and C-SCAN.",
+        "options": [],
+        "explanation": "SCAN 往返都处理请求；C-SCAN 单向服务；回到起点时不沿途服务"
+      }
+    ]
+  },
+  "ch11.pdf": {
+    "parent": "os.chapter.services",
+    "id": "os.chapter.files",
+    "title": "文件接口",
+    "en": "File interfaces",
+    "items": [
+      {
+        "id": "os.chapter.files.1",
+        "page": 5,
+        "quote": "Identifier – unique tag (number) identifies file within file system",
+        "difficulty": 1,
+        "zh": "文件系统内唯一标识文件的是哪项属性？",
+        "en": "Which attribute uniquely tags a file here?",
+        "options": [
+          "Identifier",
+          "Type",
+          "Size"
+        ],
+        "explanation": "标识符用于区分不同文件。"
+      },
+      {
+        "id": "os.chapter.files.2",
+        "page": 7,
+        "quote": "Reposition within file - seek",
+        "difficulty": 1,
+        "zh": "重新定位文件读写位置使用什么操作？",
+        "en": "Which operation repositions the file offset?",
+        "options": [
+          "seek",
+          "delete",
+          "create"
+        ],
+        "explanation": "seek 调整文件位置。"
+      },
+      {
+        "id": "os.chapter.files.3",
+        "page": 4,
+        "quote": "Contiguous logical address space",
+        "difficulty": 1,
+        "zh": "课件将文件抽象成哪种地址空间？",
+        "en": "How is a file represented logically?",
+        "options": [
+          "Contiguous logical space",
+          "CPU registers",
+          "Process queue"
+        ],
+        "explanation": "文件的逻辑连续不要求物理块连续。"
+      }
+    ]
+  },
+  "ch12.pdf": {
+    "parent": "os.chapter.files",
+    "id": "os.chapter.vfs",
+    "title": "文件系统实现",
+    "en": "File implementation",
+    "items": [
+      {
+        "id": "os.chapter.vfs.1",
+        "page": 21,
+        "quote": "Linked allocation – each file a linked list of blocks",
+        "difficulty": 1,
+        "zh": "哪种分配方式把文件块连成链表？",
+        "en": "Which allocation links file blocks in a list?",
+        "options": [
+          "Linked",
+          "Indexed",
+          "Contiguous"
+        ],
+        "explanation": "链式分配在块中保存后继信息。"
+      },
+      {
+        "id": "os.chapter.vfs.2",
+        "page": 26,
+        "quote": "Each file has its own index block(s) of pointers to its data blocks",
+        "difficulty": 1,
+        "zh": "索引分配中集中保存数据块指针的结构是什么？",
+        "en": "What holds data block pointers in indexed allocation?",
+        "options": [
+          "Index block",
+          "CPU cache",
+          "File name"
+        ],
+        "explanation": "索引块集中存放指针。"
+      },
+      {
+        "id": "os.chapter.vfs.3",
+        "page": 16,
+        "quote": "inode, file, superblock, dentry",
+        "difficulty": 1,
+        "zh": "Linux VFS 示例中哪个是对象类型？",
+        "en": "Which is a Linux VFS object in this example?",
+        "options": [
+          "inode",
+          "Thread",
+          "Sector size"
+        ],
+        "explanation": "inode 是 VFS 对象之一。"
+      }
+    ]
+  },
+  "ch3.pdf": {
+    "parent": "os.chapter.services",
+    "id": "os.chapter.process",
+    "title": "进程状态",
+    "en": "Process states",
+    "items": [
+      {
+        "id": "os.chapter.process.1",
+        "page": 4,
+        "quote": "Process – a program in execution; process execution must",
+        "difficulty": 1,
+        "zh": "执行中的程序称为？",
+        "en": "What is a program in execution?",
+        "options": [
+          "Process",
+          "File",
+          "Register"
+        ],
+        "explanation": "进程描述正在执行的程序。"
+      },
+      {
+        "id": "os.chapter.process.2",
+        "page": 7,
+        "quote": "waiting:  The process is waiting for some event to occur",
+        "difficulty": 1,
+        "zh": "等待外部事件的进程处于哪一状态？",
+        "en": "What state awaits an external event?",
+        "options": [
+          "Waiting",
+          "Running",
+          "Terminated"
+        ],
+        "explanation": "进程需要事件发生才能继续。"
+      },
+      {
+        "id": "os.chapter.process.3",
+        "page": 7,
+        "quote": "running:  Instructions are being executed",
+        "difficulty": 1,
+        "zh": "正在执行指令时进程属于什么状态？",
+        "en": "What state is executing instructions?",
+        "options": [
+          "Running",
+          "Ready",
+          "Waiting"
+        ],
+        "explanation": "Running 表示正在占用处理器执行。"
+      },
+      {
+        "id": "os.chapter.process.4",
+        "page": 7,
+        "quote": "Process State",
+        "difficulty": 2,
+        "zh": "区分就绪、运行和等待状态。",
+        "en": "Distinguish ready, running and waiting.",
+        "options": [],
+        "explanation": "就绪等待分配 CPU；运行正在执行指令；等待需要某个事件先发生"
+      }
+    ]
+  },
+  "ch6.pdf": {
+    "parent": "os.chapter.process",
+    "id": "os.chapter.scheduler",
+    "title": "CPU 调度",
+    "en": "CPU scheduling",
+    "items": [
+      {
+        "id": "os.chapter.scheduler.1",
+        "page": 6,
+        "quote": "ready queue, and allocates the CPU to one of them",
+        "difficulty": 1,
+        "zh": "短期调度器从哪里选择下一个运行进程？",
+        "en": "Where does the short-term scheduler select a process?",
+        "options": [
+          "Ready queue",
+          "Disk cache",
+          "Page table"
+        ],
+        "explanation": "短期调度从就绪队列选择进程。"
+      },
+      {
+        "id": "os.chapter.scheduler.2",
+        "page": 8,
+        "quote": "Throughput – # of processes that complete their execution per",
+        "difficulty": 1,
+        "zh": "单位时间完成的进程数称为什么？",
+        "en": "What counts completed processes per time unit?",
+        "options": [
+          "Throughput",
+          "Latency",
+          "Turnaround time"
+        ],
+        "explanation": "吞吐量反映单位时间的完成数量。"
+      },
+      {
+        "id": "os.chapter.scheduler.3",
+        "page": 10,
+        "quote": "Waiting time for P1  = 0; P2  = 24; P3 = 27",
+        "difficulty": 2,
+        "zh": "三进程按 24、3、3 顺序同时到达，FCFS 下第三个等待多久？",
+        "en": "With FCFS bursts 24, 3, 3 and simultaneous arrival, how long does P3 wait?",
+        "options": [
+          "27",
+          "30",
+          "24"
+        ],
+        "explanation": "等待前两个进程完成，即 24+3。"
+      },
+      {
+        "id": "os.chapter.scheduler.4",
+        "page": 10,
+        "quote": "Average waiting time:  (0 + 24 + 27)/3 = 17",
+        "difficulty": 3,
+        "zh": "按讲义 FCFS 顺序计算三进程平均等待时间。",
+        "en": "Compute mean FCFS wait for bursts 24, 3 and 3 arriving together.",
+        "options": [],
+        "explanation": "首个等待 0；第二个等待 24；第三个等待 27；平均等待 17"
+      }
+    ]
+  },
+  "ch9.pdf": {
+    "parent": "os.chapter.memory",
+    "id": "os.chapter.virtual",
+    "title": "虚拟内存",
+    "en": "Virtual memory",
+    "items": [
+      {
+        "id": "os.chapter.virtual.1",
+        "page": 5,
+        "quote": "user logical memory from physical  \nmemory",
+        "difficulty": 1,
+        "zh": "虚拟内存把用户逻辑内存与什么分离？",
+        "en": "What is separated from logical memory?",
+        "options": [
+          "Physical memory",
+          "Program text",
+          "Source language"
+        ],
+        "explanation": "逻辑地址不直接等于物理地址。"
+      },
+      {
+        "id": "os.chapter.virtual.2",
+        "page": 5,
+        "quote": "Only part of the program needs to be in memory for execution",
+        "difficulty": 1,
+        "zh": "程序执行是否一定要把所有部分都装入内存？",
+        "en": "Must the whole program be resident for execution?",
+        "options": [
+          "No",
+          "Always",
+          "Only for single-threaded programs"
+        ],
+        "explanation": "虚拟内存支持部分驻留。"
+      },
+      {
+        "id": "os.chapter.virtual.3",
+        "page": 12,
+        "quote": "(v  in-memory – memory resident, i  not-in-memory)",
+        "difficulty": 1,
+        "zh": "按讲义页表图例，哪个标记表示页面在内存中？",
+        "en": "Which flag denotes a resident page in the slide?",
+        "options": [
+          "v",
+          "i",
+          "x"
+        ],
+        "explanation": "图例中 v 表示驻留，i 表示不在内存。"
+      },
+      {
+        "id": "os.chapter.virtual.4",
+        "page": 5,
+        "quote": "Logical address space can therefore be much larger than physical",
+        "difficulty": 2,
+        "zh": "为何逻辑地址空间可以大于物理内存？",
+        "en": "Why can logical address space exceed physical memory?",
+        "options": [],
+        "explanation": "逻辑与物理地址分离；执行只需部分程序驻留；不必同时装入全部内容"
+      }
+    ]
+  }
+}

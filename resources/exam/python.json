@@ -1,0 +1,224 @@
+{
+  "python.pdf": {
+    "parent": null,
+    "id": "python.chapter.python",
+    "title": "Python 编程",
+    "en": "Python programming",
+    "items": [
+      {
+        "id": "python.chapter.python.1",
+        "page": 1,
+        "quote": "列表 list 按位置保存元素，能修改，也能保留重复的借阅记录。",
+        "difficulty": 1,
+        "zh": "保留可变的有序重复记录，优先选什么？",
+        "en": "Which mutable collection keeps order and duplicates?",
+        "options": [
+          "list",
+          "set",
+          "tuple"
+        ],
+        "explanation": "列表允许重复并保留位置。"
+      },
+      {
+        "id": "python.chapter.python.2",
+        "page": 1,
+        "quote": "元组 tuple 的各位置不能重新赋值，适合表示一条记录，如 (单号, 工具号)。",
+        "difficulty": 1,
+        "zh": "哪种序列的元素位置不允许重新赋值？",
+        "en": "Which sequence forbids item reassignment?",
+        "options": [
+          "tuple",
+          "list",
+          "bytearray"
+        ],
+        "explanation": "元组的元素引用不能重新赋值。"
+      },
+      {
+        "id": "python.chapter.python.3",
+        "page": 1,
+        "quote": "集合 set 只保留不同的元素。字典 dict 把键映射到值，可用人名查借阅次数。",
+        "difficulty": 1,
+        "zh": "求不同读者数量应使用什么容器去重？",
+        "en": "Which collection removes duplicate readers?",
+        "options": [
+          "set",
+          "tuple",
+          "list"
+        ],
+        "explanation": "集合只保留不同元素。"
+      },
+      {
+        "id": "python.chapter.python.4",
+        "page": 1,
+        "quote": "集合 set 只保留不同的元素。字典 dict 把键映射到值，可用人名查借阅次数。",
+        "difficulty": 1,
+        "zh": "保存姓名到借阅次数的映射应选什么？",
+        "en": "Which structure maps names to counts?",
+        "options": [
+          "dict",
+          "tuple",
+          "set"
+        ],
+        "explanation": "字典用键索引对应的值。"
+      },
+      {
+        "id": "python.chapter.python.5",
+        "page": 1,
+        "quote": "直接用 set 去重，不保证按首次出现的顺序返回读者。",
+        "difficulty": 2,
+        "zh": "说明按首次出现顺序去重为什么不直接返回 set。",
+        "en": "Why avoid returning a set for first-seen deduplication?",
+        "options": [],
+        "explanation": "集合不保证首次出现顺序；可用 dict.fromkeys 保留插入顺序；再转为列表"
+      },
+      {
+        "id": "python.chapter.python.6",
+        "page": 1,
+        "quote": "它们要求键或元素可哈希。哈希分布良好时，查找的平均时间为 O(1)。",
+        "difficulty": 3,
+        "zh": "字典和集合的查找为什么通常较快，要求是什么？",
+        "en": "How do dictionaries and sets support fast lookup?",
+        "options": [],
+        "explanation": "元素或键必须可哈希；先按哈希定位再比较；哈希分布良好时平均 O(1)"
+      },
+      {
+        "id": "python.chapter.python.7",
+        "page": 2,
+        "quote": "把字符串转整数的操作放进 try，精确捕获 ValueError。",
+        "difficulty": 1,
+        "zh": "int('abc') 最适合捕获哪种异常？",
+        "en": "Which exception should handle int('abc')?",
+        "options": [
+          "ValueError",
+          "KeyError",
+          "IndexError"
+        ],
+        "explanation": "内容无法解释为整数，抛出 ValueError。"
+      },
+      {
+        "id": "python.chapter.python.8",
+        "page": 2,
+        "quote": "离开整个 try 语句前会执行 finally，适合用来释放已经获得的资源。",
+        "difficulty": 1,
+        "zh": "无论正常还是异常都要清理资源，应放在哪个分支？",
+        "en": "Which clause handles cleanup on success or error?",
+        "options": [
+          "finally",
+          "else",
+          "except only"
+        ],
+        "explanation": "finally 用于清理已获得的资源。"
+      },
+      {
+        "id": "python.chapter.python.9",
+        "page": 2,
+        "quote": "用 raise ... from err 保留原始原因。try 正常执行完毕才进入可选的 else。",
+        "difficulty": 1,
+        "zh": "转换异常类型时保留原始原因应使用什么？",
+        "en": "How can a new exception preserve its cause?",
+        "options": [
+          "raise ... from err",
+          "return 0",
+          "pass"
+        ],
+        "explanation": "显式异常链保留原始错误。"
+      },
+      {
+        "id": "python.chapter.python.10",
+        "page": 2,
+        "quote": "用 raise ... from err 保留原始原因。try 正常执行完毕才进入可选的 else。",
+        "difficulty": 1,
+        "zh": "try 内代码正常执行完成才进入哪个可选分支？",
+        "en": "Which optional clause runs after successful completion of try?",
+        "options": [
+          "else",
+          "except",
+          "raise"
+        ],
+        "explanation": "else 只在正常执行完毕后进入。"
+      },
+      {
+        "id": "python.chapter.python.11",
+        "page": 2,
+        "quote": "出错不等于借期",
+        "difficulty": 2,
+        "zh": "为什么不能用裸 except 返回 0 处理所有借期错误？",
+        "en": "Why avoid a bare except returning zero for invalid loan terms?",
+        "options": [],
+        "explanation": "可能吞掉意外异常；错误被伪装成合法数值；应捕获可处理的具体异常"
+      },
+      {
+        "id": "python.chapter.python.12",
+        "page": 2,
+        "quote": "若找不到，异常就沿调用栈向外传。校验借期时应区分格式错误与天数越界。",
+        "difficulty": 2,
+        "zh": "找不到匹配 except 时会发生什么？",
+        "en": "What happens if no local except clause matches?",
+        "options": [],
+        "explanation": "异常离开当前执行路径；沿调用栈向外传播；由外层匹配的处理器处理"
+      },
+      {
+        "id": "python.chapter.python.13",
+        "page": 3,
+        "quote": "迭代器 iterator 保存读取进度。next 取下一项，耗尽时抛出 StopIteration。",
+        "difficulty": 1,
+        "zh": "next(g) 在迭代器耗尽后抛出什么？",
+        "en": "What does next(g) raise on exhaustion?",
+        "options": [
+          "StopIteration",
+          "ValueError",
+          "KeyError"
+        ],
+        "explanation": "未提供默认值时 next 通过 StopIteration 表示耗尽。"
+      },
+      {
+        "id": "python.chapter.python.14",
+        "page": 3,
+        "quote": "调用 late 时先创建生成器，并不立刻遍历列表。第一次 next 才进入循环。",
+        "difficulty": 1,
+        "zh": "调用普通生成器函数后，何时开始执行函数体？",
+        "en": "When does a newly created generator start its body?",
+        "options": [
+          "First next()",
+          "At definition",
+          "On deletion"
+        ],
+        "explanation": "创建生成器时还未进入循环。"
+      },
+      {
+        "id": "python.chapter.python.15",
+        "page": 3,
+        "quote": "遇到 yield 就交出当前值并暂停。再次取值时，从暂停处继续执行。",
+        "difficulty": 1,
+        "zh": "遇到 yield 后再次取值会在哪里继续？",
+        "en": "Where does iteration resume after yield?",
+        "options": [
+          "After the yield",
+          "At function entry",
+          "At module entry"
+        ],
+        "explanation": "生成器会保存暂停处和局部状态。"
+      },
+      {
+        "id": "python.chapter.python.16",
+        "page": 3,
+        "quote": "暂停时保留局部变量",
+        "difficulty": 2,
+        "zh": "为什么生成器可以边读边算？",
+        "en": "Why can a generator process results incrementally?",
+        "options": [],
+        "explanation": "yield 交出单个结果；暂停时保留局部状态；无需先保存全部结果"
+      },
+      {
+        "id": "python.chapter.python.17",
+        "page": 3,
+        "quote": "已读完的迭代器",
+        "difficulty": 3,
+        "zh": "需要再次遍历生成结果时有哪些选择？",
+        "en": "How can you traverse generator results again?",
+        "options": [],
+        "explanation": "耗尽后不会自动重置；可复用输入时创建新生成器；一次性输入需要提前缓存"
+      }
+    ]
+  }
+}

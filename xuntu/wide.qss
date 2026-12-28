@@ -1,0 +1,18 @@
+
+/* 宽屏下提高字号和命中区域，保留表单及阅读器的行宽上限。 */
+QLabel { font-size: 16px; }
+QLabel#coverTitle { font-size: 52px; }
+QLabel#coverDetail { font-size: 20px; }
+QLabel#brand { font-size: 26px; }
+QLabel#wordmark, QLabel#smallMuted, QLabel#navSection { font-size: 14px; }
+QLabel#navSection { padding: 20px 14px 6px; }
+QLabel#pageTitle { font-size: 25px; }
+QLabel#pageHint, QLabel#accent { font-size: 15px; }
+QLabel#authTitle, QLabel#welcome, QLabel#heroTitle { font-size: 32px; }
+QLabel#sectionTitle { font-size: 20px; }
+QLabel#courseHighlight, QLabel#fieldTitle, QLabel#heroDetail { font-size: 17px; }
+QPushButton#navButton { padding: 13px 14px; font-size: 17px; }
+QPushButton#routeTool, QPushButton#routeBack, QPushButton#registerSwitch { padding: 10px 15px; font-size: 15px; }
+QPushButton#submit { min-height: 34px; font-size: 18px; }
+QPushButton#heroChoice { font-size: 16px; padding: 11px 18px; }
+QFrame#account QLineEdit { padding: 13px 12px; font-size: 17px; }

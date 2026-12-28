@@ -1,0 +1,41 @@
+[
+  {
+    "id": "data",
+    "title": "数据分析实习生",
+    "characters": 825,
+    "checked_on": "2026-12-27",
+    "type": "参考公开招聘方向独立编写的综合练习 JD，不是某个企业的完整招聘原文",
+    "source_scope": "BOSS 公开招聘列表可检索摘要；数据分析同时参考实习僧公开职位页。",
+    "authored_parts": "练习交付、业务样例和核对要求为本项目自行设计。",
+    "urls": [
+      "https://www.zhipin.com/zhaopin/a571043ce6dc48093nxz3tm5/",
+      "https://www.shixiseng.com/intern/inn_9va9pmkmjuzv?pcm=pc_SearchList"
+    ]
+  },
+  {
+    "id": "backend",
+    "title": "Python 后端工程师",
+    "characters": 877,
+    "checked_on": "2026-12-27",
+    "type": "参考公开招聘方向独立编写的综合练习 JD，不是某个企业的完整招聘原文",
+    "source_scope": "BOSS 公开招聘列表可检索摘要；数据分析同时参考实习僧公开职位页。",
+    "authored_parts": "练习交付、业务样例和核对要求为本项目自行设计。",
+    "urls": [
+      "https://www.zhipin.com/zhaopin/c7e64a837302202d0HB92Ni1/",
+      "https://www.zhipin.com/zhaopin/ae7868255d0e25bd1Hx529S6/"
+    ]
+  },
+  {
+    "id": "ml",
+    "title": "机器学习实习生",
+    "characters": 855,
+    "checked_on": "2026-12-27",
+    "type": "参考公开招聘方向独立编写的综合练习 JD，不是某个企业的完整招聘原文",
+    "source_scope": "BOSS 公开招聘列表可检索摘要；数据分析同时参考实习僧公开职位页。",
+    "authored_parts": "练习交付、业务样例和核对要求为本项目自行设计。",
+    "urls": [
+      "https://www.zhipin.com/zhaopin/568a1f4c3a682a410XJ73d65/",
+      "https://www.zhipin.com/zhaopin/44935096ede9448403B52ty9GA~~/"
+    ]
+  }
+]

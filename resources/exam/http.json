@@ -1,0 +1,210 @@
+{
+  "http.pptx": {
+    "parent": null,
+    "id": "http.chapter.web",
+    "title": "Web 与异步请求",
+    "en": "HTTP and asynchronous I/O",
+    "items": [
+      {
+        "id": "http.chapter.web.1",
+        "page": 1,
+        "quote": "用 GET 读取提醒，用 PUT 把它设为指定状态。",
+        "difficulty": 1,
+        "zh": "读取提醒使用哪个方法？",
+        "en": "Which method reads a reminder?",
+        "options": [
+          "GET",
+          "DELETE",
+          "PUT"
+        ],
+        "explanation": "GET 用于读取资源。"
+      },
+      {
+        "id": "http.chapter.web.2",
+        "page": 1,
+        "quote": "用 GET 读取提醒，用 PUT 把它设为指定状态。",
+        "difficulty": 1,
+        "zh": "按示例把提醒设为指定状态用什么？",
+        "en": "Which method sets a reminder to a specified state?",
+        "options": [
+          "PUT",
+          "GET",
+          "HEAD"
+        ],
+        "explanation": "PUT 在同一地址设置期望状态。"
+      },
+      {
+        "id": "http.chapter.web.3",
+        "page": 1,
+        "quote": "比较最终状态，而非响应字样",
+        "difficulty": 1,
+        "zh": "判断请求是否幂等应比较什么？",
+        "en": "What determines idempotence?",
+        "options": [
+          "Intended server effect",
+          "Response size",
+          "Request time"
+        ],
+        "explanation": "判断多次与一次的预期服务端效果是否相同。"
+      },
+      {
+        "id": "http.chapter.web.4",
+        "page": 1,
+        "quote": "201 Created",
+        "difficulty": 1,
+        "zh": "课件中首次创建提醒返回什么状态？",
+        "en": "Which status is returned on first creation here?",
+        "options": [
+          "201",
+          "204",
+          "404"
+        ],
+        "explanation": "创建新资源的示例返回 201。"
+      },
+      {
+        "id": "http.chapter.web.5",
+        "page": 1,
+        "quote": "架构风格。设计应用程序接口 API 时，可以把",
+        "difficulty": 1,
+        "zh": "REST 在讲义中的定位是？",
+        "en": "How is REST classified?",
+        "options": [
+          "Architectural style",
+          "Transport protocol",
+          "Database"
+        ],
+        "explanation": "REST 是架构风格，HTTP 是通信协议。"
+      },
+      {
+        "id": "http.chapter.web.6",
+        "page": 1,
+        "quote": "与执行一次相同。响应的状态码却可以不同。",
+        "difficulty": 2,
+        "zh": "重复请求响应码不同能否仍是幂等？为什么？",
+        "en": "Can different status codes still indicate idempotent behavior?",
+        "options": [],
+        "explanation": "可以；关键在预期服务端效果；创建后再设置同一状态可返回不同状态码"
+      },
+      {
+        "id": "http.chapter.web.7",
+        "page": 1,
+        "quote": "设置状态与切换状态",
+        "difficulty": 2,
+        "zh": "比较设置开启与切换开关的幂等性。",
+        "en": "Compare setting a switch on with toggling it.",
+        "options": [],
+        "explanation": "重复设为开启仍开启；切换两次回到原状态；切换一般不幂等"
+      },
+      {
+        "id": "http.chapter.web.8",
+        "page": 1,
+        "quote": "某张借单的到期提醒看作有独立地址的资源。",
+        "difficulty": 1,
+        "zh": "如何把借单提醒设计成可读写资源？",
+        "en": "How can a loan reminder become a readable, writable resource?",
+        "options": [],
+        "explanation": "为提醒分配独立地址；GET 用于读取；PUT 写入指定状态"
+      },
+      {
+        "id": "http.chapter.web.9",
+        "page": 2,
+        "quote": "网络操作，事件循环可转去处理其他就绪任务。",
+        "difficulty": 1,
+        "zh": "协程等待未完成的网络操作时，事件循环可以做什么？",
+        "en": "What can the event loop do during an awaited network operation?",
+        "options": [
+          "Run other ready tasks",
+          "Stop permanently",
+          "Shorten the cable"
+        ],
+        "explanation": "协程让出执行权，其他就绪任务可以运行。"
+      },
+      {
+        "id": "http.chapter.web.10",
+        "page": 2,
+        "quote": "单次超时不能超过余量，重试前的等待也计时。",
+        "difficulty": 1,
+        "zh": "总期限 1000 ms，已请求 400 ms、退避 100 ms，还剩多少？",
+        "en": "From 1000 ms, subtract 400 ms of work and 100 ms of backoff. What remains?",
+        "options": [
+          "500 ms",
+          "600 ms",
+          "900 ms"
+        ],
+        "explanation": "退避也计入总时限。"
+      },
+      {
+        "id": "http.chapter.web.11",
+        "page": 2,
+        "quote": "再加随机抖动，避免多个客户端同时重试。",
+        "difficulty": 1,
+        "zh": "怎样避免多个客户端同时重试？",
+        "en": "What reduces synchronized retries?",
+        "options": [
+          "Jitter",
+          "Fixed identical delay",
+          "No delay"
+        ],
+        "explanation": "加入随机抖动可错开重试时刻。"
+      },
+      {
+        "id": "http.chapter.web.12",
+        "page": 2,
+        "quote": "的请求，先确认服务端支持幂等键再自动重试。",
+        "difficulty": 1,
+        "zh": "创建借单前要安全自动重试，课件建议先检查什么？",
+        "en": "What should be supported for safe automatic creation retries here?",
+        "options": [
+          "Idempotency key",
+          "Larger screen",
+          "Shorter URL"
+        ],
+        "explanation": "幂等键帮助服务端识别重复请求。"
+      },
+      {
+        "id": "http.chapter.web.13",
+        "page": 2,
+        "quote": "单次超时不能超过余量，重试前的等待也计时。",
+        "difficulty": 2,
+        "zh": "单次超时上限应受什么约束？",
+        "en": "What limits the timeout for one attempt?",
+        "options": [
+          "Remaining budget",
+          "Original file size",
+          "Retry count only"
+        ],
+        "explanation": "每轮都应按剩余总时限设置上限。"
+      },
+      {
+        "id": "http.chapter.web.14",
+        "page": 2,
+        "quote": "并发请求能重叠等待，但不会缩短单次传输。",
+        "difficulty": 2,
+        "zh": "异步并发为何能缩短总等待却不一定缩短单次传输？",
+        "en": "How can concurrency reduce elapsed time without speeding one transfer?",
+        "options": [],
+        "explanation": "等待时可切换任务；多个等待可以重叠；单次传输耗时不一定改变"
+      },
+      {
+        "id": "http.chapter.web.15",
+        "page": 2,
+        "quote": "超时不代表服务端没有执行",
+        "difficulty": 2,
+        "zh": "请求超时后直接重试创建操作有何风险？",
+        "en": "What is the risk of blindly retrying a timed-out create?",
+        "options": [],
+        "explanation": "服务端可能已完成请求；再次发送可能重复创建；应确认幂等支持"
+      },
+      {
+        "id": "http.chapter.web.16",
+        "page": 2,
+        "quote": "遇到 503 等暂时故障，可逐次加倍等待时间，",
+        "difficulty": 3,
+        "zh": "说明应对临时故障的退避策略。",
+        "en": "Describe backoff for transient failures.",
+        "options": [],
+        "explanation": "逐次增加等待；加入随机抖动；限制尝试次数和总时间"
+      }
+    ]
+  }
+}

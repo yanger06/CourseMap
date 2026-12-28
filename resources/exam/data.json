@@ -1,0 +1,210 @@
+{
+  "data.pdf": {
+    "parent": null,
+    "id": "data.chapter.analytics",
+    "title": "数据清洗与图表",
+    "en": "Cleaning and visualization",
+    "items": [
+      {
+        "id": "data.chapter.analytics.1",
+        "page": 1,
+        "quote": "示例用 pd 表示 Pandas。按上报时间排序，用 drop_duplicates 按 id 去重。",
+        "difficulty": 1,
+        "zh": "保留每笔借单最新版本前，应先按什么排序？",
+        "en": "What should rows be sorted by before keeping the latest revision?",
+        "options": [
+          "Report time",
+          "Duration",
+          "Name"
+        ],
+        "explanation": "先按上报时间升序排列，最后一条才是最新版本。"
+      },
+      {
+        "id": "data.chapter.analytics.2",
+        "page": 1,
+        "quote": "keep=\"last\" 保留每组的最后一条。用 to_numeric 把文本转换为数值时，",
+        "difficulty": 1,
+        "zh": "升序排列后保留每组最后记录，用哪个参数？",
+        "en": "Which keep setting selects the last row in each group?",
+        "options": [
+          "last",
+          "first",
+          "False"
+        ],
+        "explanation": "keep 选择保留的重复记录。"
+      },
+      {
+        "id": "data.chapter.analytics.3",
+        "page": 1,
+        "quote": "指定 errors=\"coerce\" 可把无法解析的时长转成缺失值，方便回查原记录。",
+        "difficulty": 1,
+        "zh": "to_numeric 将无法解析的时长转为缺失值应使用什么？",
+        "en": "Which errors setting coerces invalid numeric data to missing values?",
+        "options": [
+          "coerce",
+          "raise",
+          "ignore"
+        ],
+        "explanation": "coerce 将无效输入标成缺失值。"
+      },
+      {
+        "id": "data.chapter.analytics.4",
+        "page": 1,
+        "quote": "示例用 pd 表示 Pandas。按上报时间排序，用 drop_duplicates 按 id 去重。",
+        "difficulty": 1,
+        "zh": "按单号去重使用哪个 Pandas 方法？",
+        "en": "Which method removes duplicate loan IDs?",
+        "options": [
+          "drop_duplicates",
+          "dropna",
+          "fillna"
+        ],
+        "explanation": "可用 subset 指定单号作为去重依据。"
+      },
+      {
+        "id": "data.chapter.analytics.5",
+        "page": 1,
+        "quote": "缺失时长直接填 0 会让本例的平均值从 3 小时降到 1.5 小时。",
+        "difficulty": 2,
+        "zh": "一条 3 小时、一条缺失，若缺失填零平均数会变成多少？",
+        "en": "With one 3-hour record and one missing, what mean follows zero filling?",
+        "options": [
+          "1.5",
+          "3",
+          "0"
+        ],
+        "explanation": "填零后均值为 (3+0)/2。"
+      },
+      {
+        "id": "data.chapter.analytics.6",
+        "page": 1,
+        "quote": "未知时长并不等于",
+        "difficulty": 2,
+        "zh": "为什么不能随意把未知时长填为零？",
+        "en": "Why avoid replacing unknown durations with zero?",
+        "options": [],
+        "explanation": "未知不等于零；会改变统计量；应说明有效样本数和缺失原因"
+      },
+      {
+        "id": "data.chapter.analytics.7",
+        "page": 1,
+        "quote": "先选版本，再转换数值",
+        "difficulty": 2,
+        "zh": "概述课件中清洗借单版本的顺序。",
+        "en": "Describe the order of loan revision cleanup.",
+        "options": [],
+        "explanation": "按时间排序；按 id 保留最新版本；转换为数值并标记无法解析的项"
+      },
+      {
+        "id": "data.chapter.analytics.8",
+        "page": 1,
+        "quote": "更正时长，因此重复的 id 代表多个版本，不能把它们全部计入总时长。",
+        "difficulty": 1,
+        "zh": "相同 id 有多条更正记录时直接求和有何问题？",
+        "en": "Why not sum all reports for repeated loan IDs?",
+        "options": [],
+        "explanation": "一行代表一次上报；同一借单可能有多个版本；全部相加会重复统计"
+      },
+      {
+        "id": "data.chapter.analytics.9",
+        "page": 2,
+        "quote": "比较类别大小，用共用零基线的条形图。条长正比于数值，便于比较差额。",
+        "difficulty": 1,
+        "zh": "比较各站数量差额最合适的图形是？",
+        "en": "What chart compares category counts on a common zero baseline?",
+        "options": [
+          "Bar chart",
+          "Line chart",
+          "Scatter plot"
+        ],
+        "explanation": "共同零基线使条长可比较。"
+      },
+      {
+        "id": "data.chapter.analytics.10",
+        "page": 2,
+        "quote": "观察连续月份的趋势，用按时间排列的折线图。研究两项数值的关系，",
+        "difficulty": 1,
+        "zh": "呈现连续月份趋势优先用什么？",
+        "en": "What best shows trends over consecutive months?",
+        "options": [
+          "Line chart",
+          "Pie chart",
+          "Single number"
+        ],
+        "explanation": "按时间排序的折线适于看变化。"
+      },
+      {
+        "id": "data.chapter.analytics.11",
+        "page": 2,
+        "quote": "可用散点图。给仪表板上的图表标出单位和分母，方便读者复算结论。",
+        "difficulty": 1,
+        "zh": "考察两个连续变量的关系应选什么？",
+        "en": "Which plot explores two numeric variables?",
+        "options": [
+          "Scatter plot",
+          "Pie chart",
+          "Stacked labels"
+        ],
+        "explanation": "散点图保留数值对。"
+      },
+      {
+        "id": "data.chapter.analytics.12",
+        "page": 2,
+        "quote": "逾期笔数反映跟进工作量；逾期率是逾期笔数除以同期到期总笔数，",
+        "difficulty": 2,
+        "zh": "逾期率的分母是什么？",
+        "en": "What is the overdue rate denominator?",
+        "options": [
+          "Loans due in period",
+          "Overdue only",
+          "All readers"
+        ],
+        "explanation": "应以同一时期到期的总笔数为分母。"
+      },
+      {
+        "id": "data.chapter.analytics.13",
+        "page": 2,
+        "quote": "本月：甲站 20 笔中逾期 6 笔，乙站 50 笔中有 8 笔。",
+        "difficulty": 2,
+        "zh": "乙站 50 笔逾期 8 笔，逾期率为？",
+        "en": "8 out of 50 loans are overdue. What is the rate?",
+        "options": [
+          "16%",
+          "8%",
+          "25%"
+        ],
+        "explanation": "8 除以 50 等于 16%。"
+      },
+      {
+        "id": "data.chapter.analytics.14",
+        "page": 2,
+        "quote": "逾期笔数反映跟进工作量；逾期率是逾期笔数除以同期到期总笔数，",
+        "difficulty": 2,
+        "zh": "为何逾期笔数与逾期率的排名可能相反？",
+        "en": "Why can counts and rates rank stations differently?",
+        "options": [],
+        "explanation": "笔数反映工作量；比率按到期总笔数归一；站点规模可能不同"
+      },
+      {
+        "id": "data.chapter.analytics.15",
+        "page": 2,
+        "quote": "可用散点图。给仪表板上的图表标出单位和分母，方便读者复算结论。",
+        "difficulty": 2,
+        "zh": "为便于复算，图表应标出哪些信息？",
+        "en": "What should charts label to help readers recompute rates?",
+        "options": [],
+        "explanation": "标出统计单位；注明分母；说明指标口径"
+      },
+      {
+        "id": "data.chapter.analytics.16",
+        "page": 2,
+        "quote": "样本少时比例波动大，最好同时看几个月的走势，不宜仅凭一个月下结论。",
+        "difficulty": 3,
+        "zh": "为什么不宜只看小站某个月的比率？",
+        "en": "Why avoid judging a small station by one month’s rate?",
+        "options": [],
+        "explanation": "小样本波动大；应同时查看样本规模；结合多月趋势判断"
+      }
+    ]
+  }
+}

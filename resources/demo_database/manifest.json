@@ -1,0 +1,39 @@
+{
+  "format": "coursemap-sqlite-gzip-parts-v1",
+  "database_bytes": 201134080,
+  "database_sha256": "6eb94d2e1525d11efff44dc3b7d5c2ad91a44b85a89173e5379a5d9ee51a8bdd",
+  "compressed_bytes": 154799283,
+  "counts": {
+    "users": 1,
+    "courses": 10,
+    "jobs": 3,
+    "learning_records": 20,
+    "interviews": 4,
+    "document_sources": 83,
+    "review_records": 18,
+    "coach_learning_catalog": 12
+  },
+  "parts": [
+    {
+      "file": "database.sqlite3.gz.part001",
+      "bytes": 41943040,
+      "sha256": "ac4883649dd32358792b759336acaaf0e8caa0e0510fe18d1d46d9aac552437e"
+    },
+    {
+      "file": "database.sqlite3.gz.part002",
+      "bytes": 41943040,
+      "sha256": "0207421f2b9caf15fc8b5c0ab0c790df0cea167b920db63eb6ba0c9d45c1ca3d"
+    },
+    {
+      "file": "database.sqlite3.gz.part003",
+      "bytes": 41943040,
+      "sha256": "c2f2d2fa38cd671138fadaeb16844b22718203e20d09920809a06b0ae89523eb"
+    },
+    {
+      "file": "database.sqlite3.gz.part004",
+      "bytes": 28970163,
+      "sha256": "34a4e4b116cc8eed87ad26069f7a90da9b2d8106bf813c679e6856fe6a572ea2"
+    }
+  ],
+  "demo_username": "test"
+}

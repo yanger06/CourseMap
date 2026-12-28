@@ -1,0 +1,225 @@
+[
+  {
+    "id": "data-joins",
+    "role": "data",
+    "source_id": "data-029",
+    "point_id": "sql.join",
+    "kind": "direct",
+    "case_id": "fanout",
+    "skills": [
+      "SQL",
+      "JOIN",
+      "GROUP BY",
+      "多表",
+      "外连接"
+    ],
+    "title": "先定粒度，再做多表汇总",
+    "objective": "给定订单和订单明细，说明连接前后每行代表什么，并核对金额是否被重复累计。",
+    "lesson": "先分别写出两张表的主键及关联基数。两侧都是明细时，先按目标键聚合一侧或两侧，再关联；用连接前后的行数和金额总和对账。",
+    "check": "一笔 100 元订单有两条明细，连接后直接求订单金额会得到多少？你会在哪一步汇总？"
+  },
+  {
+    "id": "data-missing",
+    "role": "data",
+    "source_id": "data-028",
+    "point_id": "data.cleaning",
+    "kind": "direct",
+    "case_id": "missing",
+    "skills": [
+      "Pandas",
+      "数据清洗",
+      "缺失值",
+      "数据预处理"
+    ],
+    "title": "区分缺失、真实零和无效值",
+    "objective": "画出含缺失值的最小样例，说明为什么不能把所有缺失值都当作零。",
+    "lesson": "先检查缺失分布和数据类型，再按变量含义决定保留缺失、填补或剔除。分别报告有效样本数与缺失率，比较处理前后的指标。",
+    "check": "3 次访问有成交额 0、20、未知。按已知记录求均值是多少？若把未知当 0，又是多少？"
+  },
+  {
+    "id": "data-retention",
+    "role": "data",
+    "source_id": "data-030",
+    "point_id": "sql.join",
+    "kind": "extension",
+    "case_id": "retention",
+    "skills": [
+      "留存",
+      "时间窗口",
+      "指标口径",
+      "用户留存"
+    ],
+    "title": "用 SQL 定义队列和次日留存",
+    "objective": "明确首访日、分母、复访条件和观察截止时间，用一个小表手算留存。",
+    "lesson": "先复习按用户聚合和 LEFT JOIN，再把首访同日的用户定义为一个队列。先保留整个可观察队列，再按用户去重统计次日复访。观察期未结束的队列应排除或单独标记。",
+    "check": "同组 4 人有完整观察期，其中 1 人次日访问 3 次。谁进入分母？次日留存是多少？"
+  },
+  {
+    "id": "data-experiment",
+    "role": "data",
+    "source_id": "data-031",
+    "point_id": "data.visualization",
+    "kind": "extension",
+    "case_id": "weighted",
+    "skills": [
+      "A/B测试",
+      "归因分析",
+      "指标波动",
+      "渠道分析"
+    ],
+    "title": "从分组指标走到 A/B 实验",
+    "objective": "写出一个可比较的实验方案：随机化单位、主指标、护栏指标和观察窗口。",
+    "lesson": "先理解分组指标的分母与总体加权。实验按预先指定的单位随机分流，同口径比较组间差异，报告样本量和不确定性；避免看到结果后更换指标。",
+    "check": "整体留存增加，但各渠道留存估计都下降。先检查什么？只看上线前后能否归因？"
+  },
+  {
+    "id": "backend-index",
+    "role": "backend",
+    "source_id": "backend-006",
+    "point_id": "sql.index",
+    "kind": "direct",
+    "case_id": "index",
+    "skills": [
+      "索引",
+      "慢查询",
+      "查询优化",
+      "MySQL",
+      "数据库"
+    ],
+    "title": "用查询形状解释复合索引",
+    "objective": "给定等值过滤和范围过滤，提出一个候选索引，并说明如何验证它是否减少扫描。",
+    "lesson": "先找等值条件、范围和排序要求，再比较候选列顺序。用执行计划和有代表性的数据验证；返回行数、回表开销和数据分布都影响取舍。",
+    "check": "对 WHERE tenant_id = ? AND created_at >= ?，先尝试哪个列顺序？还要观察执行计划里的什么？"
+  },
+  {
+    "id": "backend-stream",
+    "role": "backend",
+    "source_id": "backend-007",
+    "point_id": "python.functions",
+    "kind": "direct",
+    "case_id": "stream",
+    "skills": [
+      "生成器",
+      "迭代器",
+      "yield"
+    ],
+    "title": "用生成器处理一次性数据流",
+    "objective": "说明生成器何时执行、何时耗尽，并给出既需要计数又要处理记录的实现思路。",
+    "lesson": "yield 暂停并保留执行状态。同一生成器耗尽后不能重新遍历；可单次遍历同时累计，或重新创建迭代器，有界时才考虑物化。",
+    "check": "若先 sum(1 for row in rows) 再遍历同一个生成器，第二次会得到什么？如何改成一遍？"
+  },
+  {
+    "id": "backend-idempotency",
+    "role": "backend",
+    "source_id": "backend-012",
+    "point_id": "http.async",
+    "kind": "extension",
+    "case_id": "retry",
+    "skills": [
+      "幂等",
+      "重试",
+      "异步",
+      "异步任务",
+      "超时",
+      "消息队列",
+      "Kafka"
+    ],
+    "title": "给异步重试加上幂等边界",
+    "objective": "设计稳定的请求键、重试预算和效果核对方法，解释为什么超时不代表服务端没执行。",
+    "lesson": "从课内超时和请求响应引入。区分传输失败与写入结果未知；重复提交使用同一业务键，并让去重与写入保持原子性。有限次退避重试前要明确总时限。",
+    "check": "扣款已提交但响应丢了。改用新请求键再试会怎样？怎么用原键查验结果？"
+  },
+  {
+    "id": "backend-cache",
+    "role": "backend",
+    "source_id": "backend-004",
+    "point_id": "sql.transaction",
+    "kind": "extension",
+    "case_id": "stock",
+    "skills": [
+      "Redis",
+      "缓存",
+      "缓存一致性"
+    ],
+    "title": "从事务提交走到缓存一致性",
+    "objective": "画出并发读写时序，指出缓存变旧的窗口，并说明失效和回填策略。",
+    "lesson": "事务只覆盖数据库内的变更，不会自动同步缓存。数据库写入成功后再使缓存失效，并设计失效失败补偿；对并发回填检查版本或允许短暂陈旧并写清边界。",
+    "check": "读请求先读到旧值，写请求随后提交并清缓存，读请求最后把旧值放回。哪里出现了竞态？"
+  },
+  {
+    "id": "ml-metrics",
+    "role": "ml",
+    "source_id": "ml-009",
+    "point_id": "ml.evaluation",
+    "kind": "direct",
+    "case_id": "metrics",
+    "skills": [
+      "模型评估",
+      "精确率",
+      "召回率",
+      "F1",
+      "混淆矩阵",
+      "分类模型"
+    ],
+    "title": "手算分类指标并解释业务代价",
+    "objective": "从混淆矩阵手算精确率和召回率，指出误报和漏报分别影响谁。",
+    "lesson": "精确率的分母是预测为正的样本数；召回率的分母是真实为正的样本数。先说清正类和业务代价，再比较阈值下的结果。",
+    "check": "TP=8、FP=2、FN=12，精确率、召回率分别是多少？漏报代价高时应重点看哪项？"
+  },
+  {
+    "id": "ml-overfit",
+    "role": "ml",
+    "source_id": "ml-008",
+    "point_id": "ml.overfit",
+    "kind": "direct",
+    "case_id": "overfit",
+    "skills": [
+      "过拟合",
+      "正则化",
+      "交叉验证",
+      "数据泄漏",
+      "泛化"
+    ],
+    "title": "区分过拟合与数据泄漏",
+    "objective": "看训练、验证结果判断可能的偏差，再说明如何在每个训练折内拟合预处理。",
+    "lesson": "训练成绩高而验证低时，先检查划分是否正确，再对比基线和学习曲线。标准化、填补和特征选择只在训练折上拟合，再变换验证折。",
+    "check": "如果在全量数据上先标准化再交叉验证，哪里提前用到了验证数据？"
+  },
+  {
+    "id": "ml-auc",
+    "role": "ml",
+    "source_id": "ml-009",
+    "point_id": "ml.evaluation",
+    "kind": "extension",
+    "case_id": "threshold",
+    "skills": [
+      "AUC",
+      "ROC",
+      "阈值",
+      "模型效果评估",
+      "模型评测"
+    ],
+    "title": "从混淆矩阵走到 ROC-AUC",
+    "objective": "说清阈值变化如何移动 ROC 上的点，以及为什么 AUC 不能直接给出上线阈值。",
+    "lesson": "在每个阈值下从混淆矩阵计算真正率和假正率，再扫过阈值得到 ROC。AUC 衡量总体排序表现；实际阈值还需考察业务代价和测试数据分布。",
+    "check": "AUC 相同的两个模型，在给定假正率下的召回率一定相同吗？你还要对比什么？"
+  },
+  {
+    "id": "ml-boosting",
+    "role": "ml",
+    "source_id": "ml-009",
+    "point_id": "ml.overfit",
+    "kind": "extension",
+    "case_id": "overfit",
+    "skills": [
+      "XGBoost",
+      "随机森林",
+      "集成学习",
+      "LightGBM"
+    ],
+    "title": "从单模型泛化走到树模型集成",
+    "objective": "对比独立训练多棵树和顺序纠错的集成方式，设计公平的验证对照。",
+    "lesson": "先用训练与验证差距判断过拟合。随机森林聚合带随机性的树；梯度提升逐轮拟合损失函数的负梯度。固定划分和指标，比较基线、调参后验证表现和最终留出集。",
+    "check": "训练分数持续变好而验证分数在第 70 轮后持续下降，你会用哪组数据决定停止？"
+  }
+]

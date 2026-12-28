@@ -1,0 +1,1306 @@
+[
+  {
+    "id": "data-001",
+    "role": "data",
+    "title": "数分实习：订单汇总与组内前五",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/558d5d5c60ff421ca0eaac229f24fe01",
+    "date": "2025-10-26",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "表连接",
+      "分组聚合",
+      "窗口函数",
+      "Excel"
+    ],
+    "note": "自述现场从订单与用户两表算分组交易额，再找各组靠前的用户；另问连接差异和窗口函数。未交代并列处理，Excel 只问使用经历。"
+  },
+  {
+    "id": "data-002",
+    "role": "data",
+    "title": "日常实习一面：Python 函数和数据分层",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/8b08d08fedb54ee3a80350d134d5d283",
+    "date": "2024-11-06",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "Python",
+      "SQL",
+      "MySQL",
+      "数据分层"
+    ],
+    "note": "作者把函数问题理解为介绍常用库，回忆还被问到 SQL 语句和数据分层。函数与库的意图存在歧义，不能认定考了 Pandas。"
+  },
+  {
+    "id": "data-003",
+    "role": "data",
+    "title": "数分实习一面：从异动归因到选评估指标",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/9e67d52397ac4824ad755ad917034e18",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "Python",
+      "指标异动",
+      "数据清洗",
+      "特征工程",
+      "模型评估"
+    ],
+    "note": "自述先谈过往指标与异动，再手写 SQL；项目部分从标签、特征追到评估指标的选择理由。未给 SQL 题干，页首标有编辑。"
+  },
+  {
+    "id": "data-004",
+    "role": "data",
+    "title": "战略分析实习：技术笔试与业务面",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353158121382158336",
+    "date": "2021-07-21",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "业务分析",
+      "机器学习",
+      "项目复盘"
+    ],
+    "note": "作者按两次面试复盘，一面含实习项目、模型和 SQL 笔试，二面侧重业务讨论；未列具体题目，两轮合计一条。"
+  },
+  {
+    "id": "data-005",
+    "role": "data",
+    "title": "数分实习：连续登录与海量数据处理",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353148210451521536",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "连续登录",
+      "数据倾斜",
+      "决策树",
+      "项目复盘"
+    ],
+    "note": "自述在给出最长连续登录思路后，被追问数据量很大时怎么办，另被问及数据倾斜。没有可核验的实现，编辑时间不作发布日期。"
+  },
+  {
+    "id": "data-006",
+    "role": "data",
+    "title": "数分实习一面：从取数到业务价值",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353157766787309568",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "数据获取",
+      "项目复盘",
+      "业务分析"
+    ],
+    "note": "作者记录了技术一面的候场和问答：先厘清团队分工，再问研究项目的数据来源、结论及企业用途。未列工具和评分，页首已编辑。"
+  },
+  {
+    "id": "data-007",
+    "role": "data",
+    "title": "暑期数分：怎样判断线上服务是否健康",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353157870650859520",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "业务指标",
+      "业务分析",
+      "项目复盘"
+    ],
+    "note": "自述电话一面从实习经历转向医疗服务健康度与交通场景评价，随后另有 HR 面。未给指标定义或答案，帖子有多次更新。"
+  },
+  {
+    "id": "data-008",
+    "role": "data",
+    "title": "数分实习：指标波动与模型效果",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353157652731600896",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "指标异动",
+      "A/B测试",
+      "随机森林",
+      "聚类",
+      "模型评估"
+    ],
+    "note": "作者回忆口头 SQL 作答不顺，也谈到异动分析、实验和如何衡量模型效果。未记录 SQL 题干与追问次序，页首已编辑。"
+  },
+  {
+    "id": "data-009",
+    "role": "data",
+    "title": "暑期数分：沉默用户、缺失值与续费下降",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/763104092129357824",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "窗口函数",
+      "Pandas",
+      "缺失值",
+      "A/B测试",
+      "指标异动"
+    ],
+    "note": "作者记述一面从单日沉默量扩展到逐日统计，二面问排名差别、Pandas 查空值和实验显著性；续费排查无果后还有追问。部分字段记不清，统计回答未核准。"
+  },
+  {
+    "id": "data-010",
+    "role": "data",
+    "title": "暑期数分一面：匹配质量与连续签到",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/8c551228926b49299d5e98a43cb6fb4c",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "连续签到",
+      "业务指标",
+      "倾向得分匹配",
+      "指标异动",
+      "聚类"
+    ],
+    "note": "作者按投递进程回忆多场面试。只取首段新闻业务一面：如何定义长期价值、检查匹配后两群是否相似，以及统计连续签到用户。其他公司不拆计。"
+  },
+  {
+    "id": "data-011",
+    "role": "data",
+    "title": "数分实习：现场 SQL 与实习规划",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/1a1a67d7b7d64e3c88c5e2c346959802",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "实习复盘"
+    ],
+    "note": "作者明确为数据分析实习，回忆三道现场 SQL 的完成情况及对过往实习的询问。没有题干，不据此标记窗口或连接；日期仅见月日且已编辑。"
+  },
+  {
+    "id": "data-012",
+    "role": "data",
+    "title": "数分实习三轮：产品形态与功能渗透率",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/65437943295c43e7b4cc0a84ade967a3",
+    "date": "2024-11-16",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "A/B测试",
+      "指标异动",
+      "业务分析",
+      "项目复盘"
+    ],
+    "note": "按轮次记录用时：一面口述 SQL、比较内容布局，二面分析侧栏功能渗透下降，三面谈以往业务痛点。未给实验细节，第三轮面试官职级仅为推测。"
+  },
+  {
+    "id": "data-013",
+    "role": "data",
+    "title": "日常实习：观看时长排名与搜索评价",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/ec33120c103544c1bdb9f7139e395bcb",
+    "date": "2023-08-31",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "分组排名",
+      "指标异动",
+      "业务指标"
+    ],
+    "note": "作者回忆一面按用户找观看最久的内容类别，并分析人均时长下降；二面谈搜索评价时收到从用户类型和功能目的出发的建议。未给同分规则。"
+  },
+  {
+    "id": "data-014",
+    "role": "data",
+    "title": "数分实习：课程实验与项目表达",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/f61b238c0d974b9bab0ba1fccbe21b64",
+    "date": "2023-03-08",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "A/B测试",
+      "SQL",
+      "概率",
+      "指标异动",
+      "项目复盘"
+    ],
+    "note": "作者自评按时间线讲项目过长，面试涉及课程实验、概率与异动。所列复习方法属于作者事后反思，非面试官要求；SQL 无题干。"
+  },
+  {
+    "id": "data-015",
+    "role": "data",
+    "title": "风控数分一面：从投诉表到满意度指标",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/30090410ec9043bda0091b523f7f857c",
+    "date": "2023-02-25",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "Python",
+      "DataFrame",
+      "业务指标",
+      "指标异动"
+    ],
+    "note": "作者回忆写完查询后，要从投诉记录构造满意度指标，再解释风控指标下滑。自述面试在 2022 年，细节有遗忘；没明确指定 DataFrame 所属库。"
+  },
+  {
+    "id": "data-016",
+    "role": "data",
+    "title": "数分实习：移动平均与新功能效果",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/19f366611ac04fb2b8cc5400c19362d3",
+    "date": "2023-06-07",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "MySQL",
+      "窗口函数",
+      "业务指标"
+    ],
+    "note": "作者回顾从常用数据库函数问到移动平均，再问新功能如何评估；自评业务分析准备不足。未交代窗口长度，也未明说要用实验。"
+  },
+  {
+    "id": "data-017",
+    "role": "data",
+    "title": "数分业务面：多条件统计与排序函数",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/b248894c81da4120a27b1cd8355fca33",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "Excel",
+      "条件聚合",
+      "SQL",
+      "窗口函数"
+    ],
+    "note": "作者记录没能辨清单条件与多条件的统计函数，另被问 SQL 排序与窗口。明确有电话沟通在先，但作者不确定业务面是第几轮。"
+  },
+  {
+    "id": "data-018",
+    "role": "data",
+    "title": "日常实习：分群迁移与漏斗显著性",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/453578519537254400",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "分组聚合",
+      "窗口函数",
+      "转化率",
+      "用户分群",
+      "假设检验"
+    ],
+    "note": "一面有分组后开窗和条件聚合，二面追问活跃分层变化及漏斗末段提升是否显著。作者反思忽略跨组流动，这不是平台给出的唯一解释。"
+  },
+  {
+    "id": "data-019",
+    "role": "data",
+    "title": "数分实习一面：需求扩张与运力估算",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/469215859542671360",
+    "date": "2023-03-25",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "业务分析",
+      "规模估算",
+      "业务指标"
+    ],
+    "note": "作者回忆需求扩大后是否需等比例增配运力，再问平台利益不变时怎么提高司机收入。用出行情境类比售后成本是作者推断，不作公司意图。"
+  },
+  {
+    "id": "data-020",
+    "role": "data",
+    "title": "国际业务实习：视频长短与完播口径",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353159318222610432",
+    "date": "2022-03-11",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "Python",
+      "业务指标",
+      "指标异动",
+      "渠道分析"
+    ],
+    "note": "作者回忆二面先定义完播，再被问不同时长的视频能否用同一判准；另有多入口流量下降归因。一面仅口述了部分 SQL 思路，未给完整语句。"
+  },
+  {
+    "id": "data-021",
+    "role": "data",
+    "title": "日常实习：点击前三与新客使用时长",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353157417183682560",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "分组排名",
+      "指标异动",
+      "用户增长",
+      "A/B测试"
+    ],
+    "note": "一面从点击和内容映射求每人热门类别，随后要求按产品模块细分新客时长下降，并为改动设计实验。作者自述二面细节记不全，未确认团队归属。"
+  },
+  {
+    "id": "data-022",
+    "role": "data",
+    "title": "日常实习一面：次日留存与业务解释",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353157414704848896",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "留存率",
+      "日期函数",
+      "窗口函数",
+      "项目复盘"
+    ],
+    "note": "作者自述一面讲了用户调研项目和报表指标，在次日留存计算上答偏。帖子未给可直接复算的口径或标准查询；只标记一面内容。"
+  },
+  {
+    "id": "data-023",
+    "role": "data",
+    "title": "数据平台实习：累计求和与排名差别",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/361148737471754240",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "窗口函数",
+      "SQL优化",
+      "数据可视化"
+    ],
+    "note": "作者回忆首轮从可视化项目转到累计求和，二轮问优化及几种排名函数差别。标题为数分，正文指数据平台方向，未给具体执行计划。"
+  },
+  {
+    "id": "data-024",
+    "role": "data",
+    "title": "数分实习一面：链路异常与活动效果",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353156375637336064",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "业务指标",
+      "漏斗分析",
+      "指标异动",
+      "活动评估"
+    ],
+    "note": "作者记录一面围绕本人曾搭建的指标体系展开，再问如何定位页面链路异常和评估营销。未写具体指标值，不能推断实验设计。"
+  },
+  {
+    "id": "data-025",
+    "role": "data",
+    "title": "风控数分暑期：实习深挖与门店估算",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/492152af54c64dd9b069373cc8c35655",
+    "date": "2023-04-23",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "项目复盘",
+      "规模估算"
+    ],
+    "note": "作者回忆短面试中既被追问实习，又被要求估算城市门店数；反问改进处未获具体面评。无解法细节，不外推风控建模要求。"
+  },
+  {
+    "id": "data-026",
+    "role": "data",
+    "title": "暑期数分：预算拆解与分析落地",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/477919136677437440",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "指标异动",
+      "规模估算",
+      "业务分析",
+      "项目复盘"
+    ],
+    "note": "作者记述先谈运力预测，再估年度采购额，被要求细化假设；后续面试问如何推动分析结论落地。文中公式是个人尝试，非核准答案。"
+  },
+  {
+    "id": "data-027",
+    "role": "data",
+    "title": "暑期数分：课程项目中的个人职责",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/2950d14a4a8245dea4ceba8201eb8923",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "数据库",
+      "项目复盘",
+      "业务分析"
+    ],
+    "note": "自述一面从数据库课程问到项目分工及业务认知，二面追到项目困难和作者认为关键的分析环节。只有工具使用讨论，不能据此添加 SQL 编程题。"
+  },
+  {
+    "id": "backend-001",
+    "role": "backend",
+    "title": "平台后端一面：工作流选型与异步补偿",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/09f9ba57c3e3439daa4aae8eed3962df",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "项目复盘",
+      "工作流",
+      "事务",
+      "异步处理",
+      "SQL"
+    ],
+    "note": "作者回忆先追问原有功能为何不够，再讨论事务补偿和同步重试的取舍；另有日志 SQL。岗位兼有数据处理，不是纯数分或 Python 专岗。"
+  },
+  {
+    "id": "backend-002",
+    "role": "backend",
+    "title": "后端实习一面：锁实现和索引举例",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/c5efd83a24dc4e6fbeae01dd661536c7",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "分布式锁",
+      "数据库索引",
+      "TCP",
+      "二叉树"
+    ],
+    "note": "作者回忆从项目的锁逻辑追到为何没选现成实现，还问联合索引和连接过程。简历与讨论偏 Java、Go，作者提及自学 Python 不算面试考点。"
+  },
+  {
+    "id": "backend-003",
+    "role": "backend",
+    "title": "云后端实习：调度、竞态和项目排查",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/fe16473f153a4ab5b3171ac760664b80",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "并发",
+      "协程",
+      "死锁",
+      "项目复盘",
+      "Python",
+      "Go"
+    ],
+    "note": "作者复盘一面与二面的调度、死锁问题；提及遇过竞态后被追问设计和调试。三面比较语言场景，不能据此认定 Python 为主栈。"
+  },
+  {
+    "id": "backend-004",
+    "role": "backend",
+    "title": "暑期后端：幂等与缓存一致性",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/6f766873150846ab91721e2d197ba6d0",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "幂等性",
+      "缓存一致性",
+      "分布式事务",
+      "RPC",
+      "Java"
+    ],
+    "note": "多公司合帖仅取第一家：从项目幂等到缓存一致性，二面又谈 RPC，作者自评答偏了层次。未透露完整组件设计，不作为实现依据。"
+  },
+  {
+    "id": "backend-005",
+    "role": "backend",
+    "title": "暑期后端二面：重写服务的验收标准",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/83837ffe16254bfeb6caecb316a94aff",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "项目复盘",
+      "网络编程",
+      "多线程",
+      "内存管理",
+      "C++"
+    ],
+    "note": "作者记录从已有框架为何还自写服务，问到怎样衡量效果及与原实现比较。为 C++ 实习；提到其他框架仅用于比较，并非考其用法。"
+  },
+  {
+    "id": "backend-006",
+    "role": "backend",
+    "title": "后端实习一面：索引失效与快照读",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/461145867672616960",
+    "date": "2023-03-03",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "数据库索引",
+      "MVCC",
+      "TCP",
+      "进程通信"
+    ],
+    "note": "作者复盘一面在项目优化后讨论扫描方式、快照读和连接机制，反问涉及 Go 栈。对索引题原意有保留，仅据一面叙述，不采站外题库。"
+  },
+  {
+    "id": "ml-001",
+    "role": "ml",
+    "title": "算法实习：模型改进与业务收益",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/462beebc28a14ec29f1635c9e483def8",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "特征工程",
+      "模型评估",
+      "损失函数",
+      "缺失值",
+      "SQL"
+    ],
+    "note": "作者回忆先解释预测改进的价值与取数正确性，二面跟进数据填充依据。自述面试在 2025 年 10 月，页首只有月日，未将面试日当发布日。"
+  },
+  {
+    "id": "ml-002",
+    "role": "ml",
+    "title": "机器学习暑期：序列模型选型与复杂度",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/4039a618ce71459cb2a7c8bd3c12a753",
+    "date": "2024-04-18",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "数据处理",
+      "模型选型",
+      "LSTM",
+      "Transformer",
+      "强化学习"
+    ],
+    "note": "作者谈项目采用的序列模型，被问为何这样选，并比较另一架构及时间复杂度。未交代输入规模、测量或结论。"
+  },
+  {
+    "id": "ml-003",
+    "role": "ml",
+    "title": "机器学习实习：从建模受阻转到卷积尺寸",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353155011372851200",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "概率",
+      "极大似然",
+      "卷积神经网络",
+      "梯度下降",
+      "过拟合",
+      "SQL"
+    ],
+    "note": "作者回忆一面建模未过后转问卷积输出尺寸，技术复面又围绕优化方法，后续谈过拟合。只见回忆，缺具体张量参数和判分依据。"
+  },
+  {
+    "id": "ml-004",
+    "role": "ml",
+    "title": "框架实习：算子实现与网络搭建",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/738696660653551616",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "GPU",
+      "CUDA",
+      "PyTorch",
+      "多层感知机"
+    ],
+    "note": "作者记录两轮用时，一面考矩阵运算与存储冲突，二面涉及用框架实现多层网络。偏系统与框架开发，不能当作训练评估岗样本。"
+  },
+  {
+    "id": "data-028",
+    "role": "data",
+    "title": "暑期数分：从缺失值到聚类评价",
+    "platform": "CSDN",
+    "url": "https://blog.csdn.net/some_apples/article/details/105590860",
+    "date": "2020-04-17",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "缺失值",
+      "聚类",
+      "特征选择",
+      "SQL",
+      "表连接",
+      "Python",
+      "生成器"
+    ],
+    "note": "作者按三轮时间回忆；一面从缺失处理追问聚类初始化、距离及效果判断，又要求写出左连接结果并谈生成器。只取首轮，旧版 Python 提问不能当成现行接口。"
+  },
+  {
+    "id": "data-029",
+    "role": "data",
+    "title": "数分实习：读懂 SQL 背后的业务",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/d4c45e0884494888bb099e16154562fe",
+    "date": "2025-07-29",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "表连接",
+      "窗口函数",
+      "业务分析",
+      "数据可视化",
+      "项目复盘"
+    ],
+    "note": "作者在实习结束后回忆：问过基础语法后，现场要反推一段查询的业务意图，再根据图表分析。作者自评读代码吃力；对图表具体指标记忆不确切，未给原查询。"
+  },
+  {
+    "id": "data-030",
+    "role": "data",
+    "title": "日常数分一面：购买记录与七日留存",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/37d648e95b344062a5301d3da622a0fd",
+    "date": "2023-08-03",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "留存率",
+      "业务指标"
+    ],
+    "note": "作者自述第一道 SQL 限时未完成，面后求解：从购买时间记录辨认新用户，计算之后的留存。未明确是第七日还是七日内，也未给出首购以外的注册信息；评论不作答案。"
+  },
+  {
+    "id": "data-031",
+    "role": "data",
+    "title": "日常数分：留存变化能否归因于策略",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353157419230502912",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "留存率",
+      "A/B测试",
+      "业务指标",
+      "辛普森悖论"
+    ],
+    "note": "一面问留存上升能否归因于策略；二面作者提议做广告实验后，被追问如何度量用户体验，自述没想好。帖子还谈到分组变化与总体的差别，未给可检验的因果设计。"
+  },
+  {
+    "id": "data-032",
+    "role": "data",
+    "title": "暑期数分：预测目标与变量选择",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353158037089230848",
+    "date": "2021-06-24",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "项目复盘",
+      "特征选择",
+      "假设检验",
+      "A/B测试",
+      "指标异动",
+      "SQL"
+    ],
+    "note": "作者按一面、二面和人事面回顾，先被追问为何预测此指标及重做时如何调整，二面再谈变量选择、检验与项目标签。SQL 仅有提及，没有具体题干。"
+  },
+  {
+    "id": "data-033",
+    "role": "data",
+    "title": "数分实习一面：从资料汇集到业务比较",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/1d49a5be31e74d65b6f60a3a9af33a6d",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "业务分析",
+      "数据获取",
+      "项目复盘",
+      "SQL",
+      "Linux"
+    ],
+    "note": "作者回忆视频一面要汇总行业招标信息并分析竞争优势，自述只说了前半，漏掉与自身能力的比较。SQL 仅口头问熟悉程度；页首只有月日。"
+  },
+  {
+    "id": "data-034",
+    "role": "data",
+    "title": "平台数分实习：两轮 SQL 与投流选择",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/626081985827528704",
+    "date": "2024-05-31",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "项目复盘",
+      "业务分析"
+    ],
+    "note": "作者回忆两轮都在项目讨论后考 SQL，二面接着问资源有限时怎样挑选投流对象。排名、左连接与聚合是作者认为可用的解法，未见原题或评分反馈，不据此标为指定函数。"
+  },
+  {
+    "id": "data-035",
+    "role": "data",
+    "title": "数分实习：特征取舍和频次统计",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/f4386a2e6c504da98bf6834b6c4a357b",
+    "date": "2024-03-05",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "特征工程",
+      "决策树",
+      "随机森林",
+      "SQL",
+      "Python",
+      "Pandas",
+      "NumPy"
+    ],
+    "note": "合帖仅取末段数据分析实习，不计运营面。作者先回忆无效特征处理与树模型比较，再讲常用 Python 库时提及 Pandas、NumPy，随后被问如何取频次。库名由作者提出，未指定使用哪个函数。"
+  },
+  {
+    "id": "backend-007",
+    "role": "backend",
+    "title": "多栈实习一面：服务拆分与 Python 中间件",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/8d12b9de8e4044fc92837ed902cd56f0",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "Python",
+      "Django",
+      "中间件",
+      "装饰器",
+      "生成器",
+      "垃圾回收",
+      "微服务"
+    ],
+    "note": "作者按约面到录用的时间复盘，业务面从服务划分和中间件问到 Python 回收机制、Django 使用经历与语言特性。也有前端及 Java 内容，只取服务端部分；未注明是 Python 专岗。"
+  },
+  {
+    "id": "ml-005",
+    "role": "ml",
+    "title": "推荐实习：点击率预估为何选深度模型",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353157881417637888",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "模型选型",
+      "样本比例",
+      "AUC",
+      "DeepFM",
+      "XGBoost",
+      "在线训练"
+    ],
+    "note": "作者分轮回忆：一面从树模型追到分裂点，二面先问点击数据的规模和正负比例，再问何不先试树模型，以及在线和离线训练的区别。作者自述缺上线经验，未给实验对照。"
+  },
+  {
+    "id": "ml-006",
+    "role": "ml",
+    "title": "推荐实习：蒸馏效果和模型规模取舍",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/96e83cb264644f80833ae21f45267c31",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "推荐召回",
+      "知识蒸馏",
+      "Transformer",
+      "归一化",
+      "模型选型"
+    ],
+    "note": "作者反思未讲清业务逻辑，回顾召回、蒸馏效果和注意力问题；在说明模型大小后还需解释资源消耗。未交代轮次、具体模型和评测结果，页首只见月日。"
+  },
+  {
+    "id": "backend-008",
+    "role": "backend",
+    "title": "后端二面：并行消费时订单状态倒退",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/930121730377474048",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "Kafka",
+      "消息有序性",
+      "幂等性",
+      "项目复盘"
+    ],
+    "note": "作者在提示下逐步解释多个实例消费订单消息时怎样避免状态倒退。按键分区、版本控制与幂等是作者列出的思路，不是面试官指定的三种答案。"
+  },
+  {
+    "id": "backend-009",
+    "role": "backend",
+    "title": "后端一面：线程池拆分与充值赠额",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/1cf76a70672a4b7f86db1ec773189121",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "RPC",
+      "线程池",
+      "幂等性",
+      "原子性"
+    ],
+    "note": "作者回忆已有 RPC 线程池仍要拆分的理由及释放时机，还被问充值赠额怎样保证幂等与原子性。自述最后算法未写出，未给充值实现。"
+  },
+  {
+    "id": "backend-010",
+    "role": "backend",
+    "title": "全栈实习：消息防重与失败补偿",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/954451244314042368",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "Outbox",
+      "幂等性",
+      "消息补偿",
+      "线程池"
+    ],
+    "note": "作者复盘两轮及收到后端实习录用通知的过程。只取一面从 Outbox 选型追问防重、出错补偿与重复消费的部分。并非纯后端面试，补偿方式未限定为重试。"
+  },
+  {
+    "id": "backend-011",
+    "role": "backend",
+    "title": "广告后端：待重试消息超过队列容量",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/933056720308305920",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "消息队列",
+      "重试",
+      "死信队列",
+      "MySQL",
+      "事务"
+    ],
+    "note": "作者回忆首轮比较事务相关日志并讨论执行中断，二面追问待重试消息超过死信队列容量时怎样设计。自述二面算法未完成，未给队列方案。"
+  },
+  {
+    "id": "backend-012",
+    "role": "backend",
+    "title": "后端一面：任务重试与宕机恢复",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/924334862113198080",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "异步任务",
+      "重试",
+      "任务去重",
+      "乐观锁",
+      "Kafka"
+    ],
+    "note": "作者回顾八月的一面及面后感受，列出任务丢失、重复入队和执行、自动重试如何触发及宕机后租约恢复。未记录个人解法，防重复不直接视为明确问了幂等。"
+  },
+  {
+    "id": "backend-013",
+    "role": "backend",
+    "title": "后端实习：搜索组件与并发容器",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353148856684716032",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "Elasticsearch",
+      "Java",
+      "并发",
+      "CAS"
+    ],
+    "note": "作者按约面过程回忆，项目先问实际使用的搜索功能，再谈 Java 并发容器与 CAS。自述搜索组件准备不足，事后整理不作现场答案。"
+  },
+  {
+    "id": "backend-014",
+    "role": "backend",
+    "title": "日常后端：线程变量泄漏与分布式锁",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/aed45eb13f8d4a829dcb8c1713d85c5b",
+    "date": "2025-11-19",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "Java",
+      "ThreadLocal",
+      "内存泄漏",
+      "Redis",
+      "分布式锁"
+    ],
+    "note": "作者从项目中如何使用 ThreadLocal 讲到泄漏风险，又被问 Redis 锁的获取和释放。自述在 Java 内存模型的连续追问中卡住，未附项目代码。"
+  },
+  {
+    "id": "backend-015",
+    "role": "backend",
+    "title": "后端三轮：索引判断与令牌桶实现",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353157800417239040",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SQL",
+      "数据库索引",
+      "Redis",
+      "限流",
+      "令牌桶"
+    ],
+    "note": "作者回顾三轮连面及收到录用的过程：首轮给 SQL 判断联合索引使用情况，二面谈更新日志，三面从限流策略追到令牌桶实现。部分细节已记不清。"
+  },
+  {
+    "id": "backend-016",
+    "role": "backend",
+    "title": "后端一面：容器实现与平衡树",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353156156254265344",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "C++",
+      "容器",
+      "二叉树",
+      "平衡树"
+    ],
+    "note": "作者说熟悉 C++ 后被问容器差异和 map 底层，坦言只会使用后换题，又谈树的遍历及保持平衡的必要性。不是 Python 岗位证据。"
+  },
+  {
+    "id": "backend-017",
+    "role": "backend",
+    "title": "暑期后台：运行环境与向量索引规模",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/949072652134522880",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "Java",
+      "并发",
+      "向量检索",
+      "项目复盘"
+    ],
+    "note": "作者说使用 JDK 17 后被追问选型理由，项目还问向量索引规模和文本如何切块。自述止于二面，切块指文档处理，并非训练集划分。"
+  },
+  {
+    "id": "backend-018",
+    "role": "backend",
+    "title": "暑期后端终面：协议取舍与并发集合",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/608345820378697728",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "WebSocket",
+      "TCP",
+      "UDP",
+      "Java",
+      "并发"
+    ],
+    "note": "作者自述答错 WebSocket 所用的传输层协议，随后被问 TCP 与 UDP 的取舍。虽因课程谈过模型评估，后续回到 Java 并发集合，按后端计。"
+  },
+  {
+    "id": "backend-019",
+    "role": "backend",
+    "title": "Java 实习一面：数据库查询与高可用",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353154383179358208",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "Java",
+      "SQL",
+      "数据库索引",
+      "B+树",
+      "高可用"
+    ],
+    "note": "作者按春招记录与回忆整理多家面试，仅取第一家一面。由排序、分组问到索引底层和数据库高可用；作者标出自己不熟的部分，未提供部署方案。"
+  },
+  {
+    "id": "backend-020",
+    "role": "backend",
+    "title": "日常后端：并发有序性与消息丢失",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/263d3c2f204f4da8aee34c037cc0bdb5",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "CAS",
+      "Java",
+      "Redis",
+      "Kafka"
+    ],
+    "note": "作者记录一面从 CAS 原理追到能否保证有序性，以及有序集合如何确定排名、消息如何避免丢失。末尾提到拒绝但未说明哪方决定，问题多为简列。"
+  },
+  {
+    "id": "ml-007",
+    "role": "ml",
+    "title": "暑期算法：视觉语言模型与传统算法选讲",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/cfd562b1ac564d91b18e40ef635f2be2",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "SVM",
+      "K-means",
+      "Transformer",
+      "模型微调"
+    ],
+    "note": "作者分两轮回顾研究中的位置编码和注意力，传统算法部分可在 SVM 和 K-means 中选一个讲，二面又比较微调方法。并非两项都要求推导。"
+  },
+  {
+    "id": "ml-008",
+    "role": "ml",
+    "title": "数学算法实习：过拟合与树模型效率",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/683015380188622848",
+    "date": "2024-11-04",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "正则化",
+      "过拟合",
+      "决策树",
+      "Python"
+    ],
+    "note": "作者回忆正则化、学习因子与树模型效率。谈文本分类的 K 值时本人转而用支持向量机和决策树回答；聚类是事后猜测，未据此认定指定算法。"
+  },
+  {
+    "id": "ml-009",
+    "role": "ml",
+    "title": "营销算法二面：集成模型与指标解释",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/576808699889528832",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "随机森林",
+      "XGBoost",
+      "集成学习",
+      "AUC",
+      "假设检验"
+    ],
+    "note": "作者自述混淆了集成方法，随后被追问随机森林与 XGBoost 原理是否相同，还要向业务方解释 P 值和 AUC。交叉验证只见于个人反思。"
+  },
+  {
+    "id": "ml-010",
+    "role": "ml",
+    "title": "自动驾驶算法：聚类选型与分类器比较",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/572143191365844992",
+    "date": "2024-01-03",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "DBSCAN",
+      "聚类",
+      "SVM",
+      "多层感知机"
+    ],
+    "note": "作者等待二面时回顾，为何自写聚类而不用已有方法，接着谈 DBSCAN、SVM 与单层 MLP的效果比较。未交代数据条件，不能推断两种模型等价。"
+  },
+  {
+    "id": "ml-011",
+    "role": "ml",
+    "title": "视觉实习一面：图像分割与聚类降维",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353154853826404352",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "图像分割",
+      "过拟合",
+      "归一化",
+      "降维"
+    ],
+    "note": "作者回顾论文复现和 RGB-D 分割项目，还被问拟合不足与过拟合、归一化和大规模聚类为何降维。自述随后收到二面邀请，未给实验结果。"
+  },
+  {
+    "id": "ml-012",
+    "role": "ml",
+    "title": "机器学习一面：树模型差异与空间约束",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353156052638179328",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "XGBoost",
+      "随机森林",
+      "GBDT",
+      "二叉树"
+    ],
+    "note": "作者先比较三类树模型，随后写树转双向链表。使用辅助数组后被追问能否省去额外空间，自述未想出更优做法；未细述模型回答。"
+  },
+  {
+    "id": "ml-013",
+    "role": "ml",
+    "title": "暑期机器学习：归一化对不同模型的影响",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/ae99d8425ea04122be5e005aafd2b801",
+    "date": "2023-05-18",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "归一化",
+      "树模型",
+      "神经网络",
+      "过拟合"
+    ],
+    "note": "作者称项目与岗位相关度较低，面试没有深挖项目，转而比较归一化对树模型和神经网络的作用，再问如何防止过拟合。未记录具体编程题。"
+  },
+  {
+    "id": "ml-014",
+    "role": "ml",
+    "title": "算法实习一面：回归指标间的关系",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353159348102832128",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "概率分布",
+      "激活函数",
+      "注意力机制",
+      "回归",
+      "模型评估"
+    ],
+    "note": "作者觉得模型和概率分布问得比项目深入，还需说明回归评价指标之间的关系。本人意外没有编程题，未列具体指标名。"
+  },
+  {
+    "id": "ml-015",
+    "role": "ml",
+    "title": "日常算法二面：偏好优化与重要性采样",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/7ec453ed7f72428fbcc22c5bd467324f",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "GRPO",
+      "DPO",
+      "重要性采样",
+      "注意力机制",
+      "梯度消失"
+    ],
+    "note": "作者比较两轮项目追问深度，自述未答出 DPO 公式，另被问重要性采样、交叉注意力及梯度异常的影响。未给标准推导。"
+  },
+  {
+    "id": "ml-016",
+    "role": "ml",
+    "title": "算法实习一面：搜索树编码与分类基础",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/e5f61e1760d9405c85fa2b3b0300d3a1",
+    "date": "2023-03-25",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "二叉树",
+      "逻辑回归",
+      "神经网络",
+      "激活函数",
+      "过拟合"
+    ],
+    "note": "作者先写搜索树和中序遍历，因无法本地运行而在面试官帮助下排错。两个项目之后转问分类模型与过拟合，仅列知识点，未给详细问法。"
+  },
+  {
+    "id": "ml-017",
+    "role": "ml",
+    "title": "感知实习：负样本选择与困难案例分析",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/feed/main/detail/ab672b4aa7404849902b1ad7afa5ba1f",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "目标检测",
+      "YOLO",
+      "负样本",
+      "误差分析"
+    ],
+    "note": "多家合帖只取感知岗讨论检测模型的一面。作者认为自己用损失函数回答负样本筛选偏题，另讲如何保存、复核异常样本。属于个人思路，未验证改进效果。"
+  },
+  {
+    "id": "ml-018",
+    "role": "ml",
+    "title": "强化学习实习：数据集与论文贡献",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353156371854073856",
+    "date": "2020-04-24",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "训练集",
+      "验证集",
+      "测试集",
+      "正则化",
+      "强化学习"
+    ],
+    "note": "作者按三轮回顾，首轮提到训练、验证和测试集，随后被问两篇论文各自解决什么问题、哪些实现由本人完成。未说明按用户或其他实体分组。"
+  },
+  {
+    "id": "ml-019",
+    "role": "ml",
+    "title": "春招算法实习：从分类器比较追到对偶问题",
+    "platform": "牛客",
+    "url": "https://www.nowcoder.com/discuss/353154938979164160",
+    "date": "",
+    "checked": "2026-12-23",
+    "kind": "亲历",
+    "topics": [
+      "逻辑回归",
+      "SVM",
+      "对偶问题",
+      "归一化",
+      "XGBoost"
+    ],
+    "note": "合帖只取首家一面。作者比较逻辑回归和 SVM 后提到对偶，随即被要求展开，自述从函数间隔和几何间隔讲起。未给完整推导或评价。"
+  }
+]

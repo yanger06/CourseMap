@@ -1,0 +1,982 @@
+{
+  "Block1.0-ModuleIntroduction_v3.pdf": {
+    "parent": null,
+    "id": "embedded.chapter.project",
+    "title": "嵌入式项目导论",
+    "en": "Project overview",
+    "items": [
+      {
+        "id": "embedded.chapter.project.1",
+        "page": 14,
+        "quote": "data acquisition using interrupt and  \nDMA",
+        "difficulty": 1,
+        "zh": "本项目用什么机制采集激光雷达数据？",
+        "en": "Which mechanisms acquire LiDAR data in this project?",
+        "options": [
+          "Interrupt + DMA",
+          "Manual entry",
+          "File polling"
+        ],
+        "explanation": "中断提供事件通知，DMA 负责搬运数据。"
+      },
+      {
+        "id": "embedded.chapter.project.2",
+        "page": 14,
+        "quote": "• Built a FreeRTOS pipeline for LiDAR",
+        "difficulty": 1,
+        "zh": "承担项目任务流水线的系统是？",
+        "en": "Which system runs the project pipeline?",
+        "options": [
+          "FreeRTOS",
+          "Linux",
+          "Windows"
+        ],
+        "explanation": "示例使用 FreeRTOS 管理任务。"
+      },
+      {
+        "id": "embedded.chapter.project.3",
+        "page": 14,
+        "quote": "mapping and OLED display",
+        "difficulty": 1,
+        "zh": "示例将地图显示在哪类设备上？",
+        "en": "What device displays the map?",
+        "options": [
+          "OLED",
+          "UART",
+          "ADC"
+        ],
+        "explanation": "OLED 是图形输出设备。"
+      }
+    ]
+  },
+  "Block1.1-IntroductionToEmbeddedSystems.pdf": {
+    "parent": "embedded.chapter.project",
+    "id": "embedded.chapter.foundations",
+    "title": "嵌入式系统基础",
+    "en": "Embedded systems",
+    "items": [
+      {
+        "id": "embedded.chapter.foundations.1",
+        "page": 5,
+        "quote": "• Application-specific computer system",
+        "difficulty": 1,
+        "zh": "嵌入式系统通常针对什么设计？",
+        "en": "What is an embedded system typically designed for?",
+        "options": [
+          "A specific application",
+          "Every desktop workload",
+          "Storage only"
+        ],
+        "explanation": "它面向特定应用，常嵌入更大系统。"
+      },
+      {
+        "id": "embedded.chapter.foundations.2",
+        "page": 6,
+        "quote": "• Wheel rotation indicator",
+        "difficulty": 1,
+        "zh": "自行车码表用哪个输入测量行驶距离？",
+        "en": "Which bike computer input helps measure distance?",
+        "options": [
+          "Wheel rotation",
+          "Mode key",
+          "LCD"
+        ],
+        "explanation": "轮子转数与轮周长共同决定距离。"
+      },
+      {
+        "id": "embedded.chapter.foundations.3",
+        "page": 6,
+        "quote": "• Power and energy",
+        "difficulty": 1,
+        "zh": "电池供电时最直接的续航约束是？",
+        "en": "Which constraint directly affects battery life?",
+        "options": [
+          "Power consumption",
+          "Font name",
+          "Menu order"
+        ],
+        "explanation": "功耗影响给定电量下的使用时长。"
+      },
+      {
+        "id": "embedded.chapter.foundations.4",
+        "page": 5,
+        "quote": "• Often with real-time computing constraints",
+        "difficulty": 2,
+        "zh": "概括嵌入式系统的典型特点。",
+        "en": "Describe typical features of an embedded system.",
+        "options": [],
+        "explanation": "针对特定应用；通常集成到更大系统；常受实时性约束"
+      }
+    ]
+  },
+  "Block1.2-ARMCortexM4Architecture.pdf": {
+    "parent": "embedded.chapter.foundations",
+    "id": "embedded.chapter.registers",
+    "title": "Cortex-M4 寄存器",
+    "en": "Processor registers",
+    "items": [
+      {
+        "id": "embedded.chapter.registers.1",
+        "page": 5,
+        "quote": "• R13: Stack Pointer (SP)",
+        "difficulty": 1,
+        "zh": "哪个寄存器用作栈指针？",
+        "en": "Which register serves as the stack pointer?",
+        "options": [
+          "R13",
+          "R1",
+          "R14"
+        ],
+        "explanation": "R13 即 SP，指示当前栈位置。"
+      },
+      {
+        "id": "embedded.chapter.registers.2",
+        "page": 6,
+        "quote": "• The LR is used to store the return address of a subroutine or a function call",
+        "difficulty": 1,
+        "zh": "保存子程序返回地址的寄存器是？",
+        "en": "Which register holds a subroutine return address?",
+        "options": [
+          "LR",
+          "SP",
+          "R0"
+        ],
+        "explanation": "R14 是链接寄存器 LR。"
+      },
+      {
+        "id": "embedded.chapter.registers.3",
+        "page": 5,
+        "quote": "• R0 – R12: general purpose registers",
+        "difficulty": 1,
+        "zh": "以下哪个属于通用寄存器？",
+        "en": "Which is a general-purpose register here?",
+        "options": [
+          "R7",
+          "SP",
+          "PC"
+        ],
+        "explanation": "R0 至 R12 为通用寄存器。"
+      }
+    ]
+  },
+  "Block1.3-UnderstandingARMAssemblyLanguage.pdf": {
+    "parent": "embedded.chapter.registers",
+    "id": "embedded.chapter.loadstore",
+    "title": "ARM 访存",
+    "en": "ARM memory access",
+    "items": [
+      {
+        "id": "embedded.chapter.loadstore.1",
+        "page": 6,
+        "quote": "LDRB  \nLoad Byte",
+        "difficulty": 1,
+        "zh": "读取无符号字节用哪条指令？",
+        "en": "Which instruction loads an unsigned byte?",
+        "options": [
+          "LDRB",
+          "LDRH",
+          "STR"
+        ],
+        "explanation": "LDRB 载入一个字节并零扩展。"
+      },
+      {
+        "id": "embedded.chapter.loadstore.2",
+        "page": 6,
+        "quote": "LDRSH  \nLoad Signed Halfword",
+        "difficulty": 2,
+        "zh": "读取有符号半字并符号扩展用什么？",
+        "en": "Which instruction sign-extends a loaded halfword?",
+        "options": [
+          "LDRSH",
+          "LDRB",
+          "STR"
+        ],
+        "explanation": "LDRSH 按有符号半字加载。"
+      },
+      {
+        "id": "embedded.chapter.loadstore.3",
+        "page": 3,
+        "quote": "• Memory access in Cortex-M can be described as “Load, Modify and Store” model.",
+        "difficulty": 1,
+        "zh": "按访存模型，修改寄存器值后怎样写回内存？",
+        "en": "What follows modification to write back to memory?",
+        "options": [
+          "Store",
+          "Load",
+          "Branch"
+        ],
+        "explanation": "加载后在寄存器中修改，再存储到内存。"
+      }
+    ]
+  },
+  "Block1.4-MixedCandAssemblyLanguage.pdf": {
+    "parent": "embedded.chapter.loadstore",
+    "id": "embedded.chapter.calling",
+    "title": "混合编程",
+    "en": "C and assembly",
+    "items": [
+      {
+        "id": "embedded.chapter.calling.1",
+        "page": 17,
+        "quote": "A function is called using BL or BLX",
+        "difficulty": 1,
+        "zh": "哪一指令可调用函数并记录返回地址？",
+        "en": "Which instruction calls a function and saves a return address?",
+        "options": [
+          "BL",
+          "ADD",
+          "STR"
+        ],
+        "explanation": "BL 在跳转时更新 LR。"
+      },
+      {
+        "id": "embedded.chapter.calling.2",
+        "page": 17,
+        "quote": "A function usually returns using BX LR",
+        "difficulty": 1,
+        "zh": "常见的汇编函数返回写法是？",
+        "en": "Which instruction commonly returns to the caller?",
+        "options": [
+          "BX LR",
+          "BL LR",
+          "ADD R0"
+        ],
+        "explanation": "BX LR 跳到保存的返回地址。"
+      },
+      {
+        "id": "embedded.chapter.calling.3",
+        "page": 19,
+        "quote": "• r4 is a callee-saved register under AAPCS. That means:",
+        "difficulty": 2,
+        "zh": "AAPCS 中函数修改 r4 后应由谁恢复？",
+        "en": "Who restores r4 if a function changes it?",
+        "options": [
+          "Callee",
+          "Caller",
+          "Timer"
+        ],
+        "explanation": "r4 属于被调用者保存的寄存器。"
+      },
+      {
+        "id": "embedded.chapter.calling.4",
+        "page": 17,
+        "quote": "If a function calls another function, it must save and restore  \nLR",
+        "difficulty": 3,
+        "zh": "嵌套调用时为何要保存 LR？",
+        "en": "Why preserve LR across a nested call?",
+        "options": [],
+        "explanation": "LR 存有外层返回地址；新的链接跳转会覆盖 LR；返回前需恢复原地址"
+      }
+    ]
+  },
+  "Block1.5-CodingDay_v2.pdf": {
+    "parent": "embedded.chapter.loadstore",
+    "id": "embedded.chapter.debug",
+    "title": "访存调试",
+    "en": "Load and store lab",
+    "items": [
+      {
+        "id": "embedded.chapter.debug.1",
+        "page": 3,
+        "quote": "STR  \nr1,[r0]",
+        "difficulty": 1,
+        "zh": "示例 STR 指令中哪个寄存器提供目标地址？",
+        "en": "Which register supplies the store address?",
+        "options": [
+          "r0",
+          "r1",
+          "r2"
+        ],
+        "explanation": "方括号中的 r0 保存目标地址。"
+      },
+      {
+        "id": "embedded.chapter.debug.2",
+        "page": 3,
+        "quote": "LDRB r2,[r0]",
+        "difficulty": 1,
+        "zh": "示例中哪个寄存器接收字节载入结果？",
+        "en": "Which register receives the byte load?",
+        "options": [
+          "r2",
+          "r3",
+          "r4"
+        ],
+        "explanation": "LDRB 的第一个操作数是目标寄存器。"
+      },
+      {
+        "id": "embedded.chapter.debug.3",
+        "page": 3,
+        "quote": "LDRH r3,[r0]",
+        "difficulty": 2,
+        "zh": "r3 接收多少位的原始数据？",
+        "en": "How many source bits does the load into r3 read?",
+        "options": [
+          "16",
+          "8",
+          "32"
+        ],
+        "explanation": "LDRH 从内存读取半字。"
+      }
+    ]
+  },
+  "Block2.1-GPIO.pdf": {
+    "parent": "embedded.chapter.foundations",
+    "id": "embedded.chapter.gpio",
+    "title": "GPIO 配置",
+    "en": "GPIO",
+    "items": [
+      {
+        "id": "embedded.chapter.gpio.1",
+        "page": 7,
+        "quote": "• Each GPIO port has 16 I/Os",
+        "difficulty": 1,
+        "zh": "课件中一个 GPIO 端口有几个引脚位置？",
+        "en": "How many I/O positions are in a port?",
+        "options": [
+          "16",
+          "8",
+          "32"
+        ],
+        "explanation": "端口含 16 个 I/O 位。"
+      },
+      {
+        "id": "embedded.chapter.gpio.2",
+        "page": 16,
+        "quote": "• GPIOx_MODER: configures each bit as input or output or other",
+        "difficulty": 1,
+        "zh": "配置引脚输入输出模式用哪个寄存器？",
+        "en": "Which register selects the pin mode?",
+        "options": [
+          "MODER",
+          "OTYPER",
+          "OSPEEDR"
+        ],
+        "explanation": "MODER 指定引脚功能模式。"
+      },
+      {
+        "id": "embedded.chapter.gpio.3",
+        "page": 16,
+        "quote": "• GPIOx_OTYPER: output type configuration (push-pull or open-drain)",
+        "difficulty": 1,
+        "zh": "推挽与开漏由哪个寄存器选择？",
+        "en": "Which register selects push-pull versus open-drain?",
+        "options": [
+          "OTYPER",
+          "MODER",
+          "IDR"
+        ],
+        "explanation": "OTYPER 设置输出类型。"
+      },
+      {
+        "id": "embedded.chapter.gpio.4",
+        "page": 7,
+        "quote": "• Input states: floating, pull-up/down, analog",
+        "difficulty": 2,
+        "zh": "分别举例说明 GPIO 输入和输出配置选项。",
+        "en": "Name GPIO input and output configuration options.",
+        "options": [],
+        "explanation": "输入可以浮空、上拉或下拉；输出类型包括推挽和开漏"
+      }
+    ]
+  },
+  "Block2.2-EXTI.pdf": {
+    "parent": "embedded.chapter.gpio",
+    "id": "embedded.chapter.exti",
+    "title": "外部中断",
+    "en": "EXTI",
+    "items": [
+      {
+        "id": "embedded.chapter.exti.1",
+        "page": 3,
+        "quote": "Polling",
+        "difficulty": 1,
+        "zh": "不断读取按键状态的方法叫什么？",
+        "en": "What repeatedly checks a switch in software?",
+        "options": [
+          "Polling",
+          "DMA",
+          "PWM"
+        ],
+        "explanation": "轮询依靠软件重复检查。"
+      },
+      {
+        "id": "embedded.chapter.exti.2",
+        "page": 3,
+        "quote": "• Wasteful of CPU time - the faster a",
+        "difficulty": 1,
+        "zh": "提高轮询频率会增加什么开销？",
+        "en": "What cost grows with more frequent polling?",
+        "options": [
+          "CPU time",
+          "Pin count",
+          "ADC resolution"
+        ],
+        "explanation": "更频繁的检查会占用更多 CPU 时间。"
+      },
+      {
+        "id": "embedded.chapter.exti.3",
+        "page": 6,
+        "quote": "• Provides efficient event-based processing rather than polling.",
+        "difficulty": 1,
+        "zh": "按键偶尔触发，应优先采用哪种事件机制减少空检查？",
+        "en": "Which mechanism avoids repeated checks for rare switch events?",
+        "options": [
+          "Interrupt",
+          "Busy wait",
+          "Tight loop"
+        ],
+        "explanation": "外部中断在事件到来时通知处理器。"
+      },
+      {
+        "id": "embedded.chapter.exti.4",
+        "page": 6,
+        "quote": "• Provides efficient event-based processing rather than polling.",
+        "difficulty": 2,
+        "zh": "比较轮询和中断如何检测按键。",
+        "en": "Contrast polling and interrupts for button detection.",
+        "options": [],
+        "explanation": "轮询由软件主动检查；中断由事件触发；等待稀疏事件时中断减少无效检查"
+      }
+    ]
+  },
+  "Block2.3-Timer(PWM_InputCapture_Interrupt) (1).pdf": {
+    "parent": "embedded.chapter.gpio",
+    "id": "embedded.chapter.pwm",
+    "title": "定时器与 PWM",
+    "en": "PWM timers",
+    "items": [
+      {
+        "id": "embedded.chapter.pwm.1",
+        "page": 27,
+        "quote": "the inverted  \nversion of PWM",
+        "difficulty": 1,
+        "zh": "相同条件下 PWM 模式 2 与模式 1 的参考输出关系是？",
+        "en": "How does PWM mode 2 compare to mode 1?",
+        "options": [
+          "Inverted",
+          "Identical",
+          "Twice the period"
+        ],
+        "explanation": "在相同参数下两种模式的参考电平相反。"
+      },
+      {
+        "id": "embedded.chapter.pwm.2",
+        "page": 27,
+        "quote": "• Up-counting mode,  ARR = 6",
+        "difficulty": 2,
+        "zh": "图中向上计数从 0 到 ARR=6，一个完整周期含几个计数位置？",
+        "en": "How many counts are in an up-cycle from 0 through 6?",
+        "options": [
+          "7",
+          "6",
+          "5"
+        ],
+        "explanation": "包括零，因此是 ARR 加 1。"
+      },
+      {
+        "id": "embedded.chapter.pwm.3",
+        "page": 28,
+        "quote": "Low if counter < CCR",
+        "difficulty": 2,
+        "zh": "按图中比较规则，计数值小于 CCR 时输出什么？",
+        "en": "In the illustrated mode, what is output below CCR?",
+        "options": [
+          "Low",
+          "High",
+          "Undefined"
+        ],
+        "explanation": "计数值小于阈值时输出低电平。"
+      }
+    ]
+  },
+  "Block2.4-ADC(Interrupt_DMA).pdf": {
+    "parent": "embedded.chapter.gpio",
+    "id": "embedded.chapter.dma",
+    "title": "ADC 与 DMA",
+    "en": "Sampling and DMA",
+    "items": [
+      {
+        "id": "embedded.chapter.dma.1",
+        "page": 7,
+        "quote": "ADCCLK = PCLK2 / 4 = 84 MHz / 4 = 21 MHz",
+        "difficulty": 2,
+        "zh": "84 MHz 时钟经四分频是多少？",
+        "en": "What is 84 MHz divided by four?",
+        "options": [
+          "21 MHz",
+          "42 MHz",
+          "336 MHz"
+        ],
+        "explanation": "输入时钟除以分频系数得到 21 MHz。"
+      },
+      {
+        "id": "embedded.chapter.dma.2",
+        "page": 32,
+        "quote": "Direct Memory Access (DMA)",
+        "difficulty": 1,
+        "zh": "哪种机制允许外设与内存之间搬运数据而无需 CPU 逐字复制？",
+        "en": "What transfers peripheral data without per-word CPU copying?",
+        "options": [
+          "DMA",
+          "PWM",
+          "GPIO"
+        ],
+        "explanation": "DMA 控制器执行数据传输。"
+      },
+      {
+        "id": "embedded.chapter.dma.3",
+        "page": 33,
+        "quote": "• 8 streams for each DMA controller, up to 8",
+        "difficulty": 1,
+        "zh": "讲义中每个 DMA 控制器有多少条流？",
+        "en": "How many streams does each illustrated DMA controller support?",
+        "options": [
+          "8",
+          "2",
+          "16"
+        ],
+        "explanation": "每个控制器包含 8 条流。"
+      },
+      {
+        "id": "embedded.chapter.dma.4",
+        "page": 32,
+        "quote": "• This keeps CPU resources free for other operations.",
+        "difficulty": 2,
+        "zh": "为什么连续采样常搭配 DMA？",
+        "en": "Why use DMA for continuous sampling?",
+        "options": [],
+        "explanation": "外设数据可直接传到内存；CPU 不必逐个复制样本；释放处理时间执行其他工作"
+      }
+    ]
+  },
+  "Block2.5-CodingDay_v3.pdf": {
+    "parent": "embedded.chapter.pwm",
+    "id": "embedded.chapter.motor",
+    "title": "电机控制实验",
+    "en": "Motor control lab",
+    "items": [
+      {
+        "id": "embedded.chapter.motor.1",
+        "page": 3,
+        "quote": "• Push Buttons: Implement interrupt-based handling of two buttons to control the MC520 motor's Forward and",
+        "difficulty": 1,
+        "zh": "实验中两个按键通过什么机制处理？",
+        "en": "How are the two buttons handled?",
+        "options": [
+          "Interrupts",
+          "Polling only",
+          "ADC"
+        ],
+        "explanation": "按键采用中断方式控制正反转。"
+      },
+      {
+        "id": "embedded.chapter.motor.2",
+        "page": 3,
+        "quote": "• Timer PWM: Configure TIM4_CH1 (PB6) to generate a 20 kHz hardware PWM signal to drive the MC520 motor",
+        "difficulty": 1,
+        "zh": "实验中哪一路定时器输出电机 PWM？",
+        "en": "Which timer channel drives motor PWM?",
+        "options": [
+          "TIM4_CH1",
+          "TIM3_CH2",
+          "TIM2_CH3"
+        ],
+        "explanation": "任务指定 TIM4 通道 1。"
+      },
+      {
+        "id": "embedded.chapter.motor.3",
+        "page": 3,
+        "quote": "• Timer PWM: Configure TIM4_CH1 (PB6) to generate a 20 kHz hardware PWM signal to drive the MC520 motor",
+        "difficulty": 2,
+        "zh": "20 kHz PWM 的周期是多少？",
+        "en": "What is the period at 20 kHz?",
+        "options": [
+          "50 μs",
+          "20 μs",
+          "5 ms"
+        ],
+        "explanation": "周期等于频率的倒数。"
+      }
+    ]
+  },
+  "Block3.1-SerialCommunication.pdf": {
+    "parent": "embedded.chapter.foundations",
+    "id": "embedded.chapter.serial",
+    "title": "串行通信",
+    "en": "Serial communication",
+    "items": [
+      {
+        "id": "embedded.chapter.serial.1",
+        "page": 4,
+        "quote": "• Cost and weight: more wires needed, larger connectors needed",
+        "difficulty": 1,
+        "zh": "相对并行总线，串行传输可减少什么？",
+        "en": "What can serial transmission reduce?",
+        "options": [
+          "Wires",
+          "Data values",
+          "Clock accuracy"
+        ],
+        "explanation": "逐位传输减少同时传送多位所需的线路。"
+      },
+      {
+        "id": "embedded.chapter.serial.2",
+        "page": 6,
+        "quote": "• Synchronous: an explicit clock signal is along with the data signal",
+        "difficulty": 1,
+        "zh": "哪种串行方式随数据传递显式时钟？",
+        "en": "Which serial mode sends an explicit clock?",
+        "options": [
+          "Synchronous",
+          "Asynchronous",
+          "Neither"
+        ],
+        "explanation": "同步串行通信有时钟信号。"
+      },
+      {
+        "id": "embedded.chapter.serial.3",
+        "page": 7,
+        "quote": "• Transmitter must add start bit (always same value) to indicate start of each data frame",
+        "difficulty": 1,
+        "zh": "异步帧的起始时刻通过什么标志识别？",
+        "en": "What marks the beginning of an asynchronous frame?",
+        "options": [
+          "Start bit",
+          "Parity bit",
+          "Stop bit"
+        ],
+        "explanation": "接收端用起始位的边沿建立采样时序。"
+      }
+    ]
+  },
+  "Block3.2-USART.pdf": {
+    "parent": "embedded.chapter.serial",
+    "id": "embedded.chapter.usart",
+    "title": "USART 帧格式",
+    "en": "USART framing",
+    "items": [
+      {
+        "id": "embedded.chapter.usart.1",
+        "page": 9,
+        "quote": "• Typical UART data packet is 8 bits (or 9 bits), no parity bit (N) and 1 stop bit (8N1).",
+        "difficulty": 1,
+        "zh": "8N1 中的 1 表示什么？",
+        "en": "What does the 1 in 8N1 denote?",
+        "options": [
+          "One stop bit",
+          "One data bit",
+          "One parity bit"
+        ],
+        "explanation": "8N1 含 8 个数据位、无校验、1 个停止位。"
+      },
+      {
+        "id": "embedded.chapter.usart.2",
+        "page": 9,
+        "quote": "• The TX pin is low during the start bit and high during the stop bit.",
+        "difficulty": 1,
+        "zh": "UART 起始位为哪一电平？",
+        "en": "What is the UART start-bit level?",
+        "options": [
+          "Low",
+          "High",
+          "Floating"
+        ],
+        "explanation": "课件中的起始位为低电平。"
+      },
+      {
+        "id": "embedded.chapter.usart.3",
+        "page": 12,
+        "quote": "TC = Transmission Complete (1: transmission is complete)",
+        "difficulty": 1,
+        "zh": "要判断整帧发送完成应关注哪个标志？",
+        "en": "Which flag reports transmission completion?",
+        "options": [
+          "TC",
+          "TXE",
+          "RXNE"
+        ],
+        "explanation": "TC 表示发送完成，TXE 不能替代它判断末位已送出。"
+      },
+      {
+        "id": "embedded.chapter.usart.4",
+        "page": 9,
+        "quote": "• Typical UART data packet is 8 bits (or 9 bits), no parity bit (N) and 1 stop bit (8N1).",
+        "difficulty": 2,
+        "zh": "解释 8N1 并计算每帧含起始位的总位数。",
+        "en": "Decode 8N1 and count bits per frame including start.",
+        "options": [],
+        "explanation": "8 个数据位；无奇偶校验；一个停止位；加一个起始位共 10 位"
+      }
+    ]
+  },
+  "Block3.3-I2C.pdf": {
+    "parent": "embedded.chapter.serial",
+    "id": "embedded.chapter.i2c",
+    "title": "I²C 总线",
+    "en": "I²C bus",
+    "items": [
+      {
+        "id": "embedded.chapter.i2c.1",
+        "page": 8,
+        "quote": "• SDA (Serial data): Transmits actual",
+        "difficulty": 1,
+        "zh": "哪根线传送地址和数据位？",
+        "en": "Which I2C line carries addresses and data?",
+        "options": [
+          "SDA",
+          "SCL",
+          "NSS"
+        ],
+        "explanation": "SDA 为串行数据线。"
+      },
+      {
+        "id": "embedded.chapter.i2c.2",
+        "page": 8,
+        "quote": "• SCL (Serial clock): Synchronises the data.",
+        "difficulty": 1,
+        "zh": "哪根线负责同步？",
+        "en": "Which I2C line synchronizes transfers?",
+        "options": [
+          "SCL",
+          "SDA",
+          "MOSI"
+        ],
+        "explanation": "SCL 是串行时钟线。"
+      },
+      {
+        "id": "embedded.chapter.i2c.3",
+        "page": 11,
+        "quote": "• 7-bit (or 10-bit) I2C slave addressing",
+        "difficulty": 1,
+        "zh": "讲义列出的 I²C 从设备地址长度是？",
+        "en": "Which I2C address widths are shown?",
+        "options": [
+          "7 / 10",
+          "4 / 8",
+          "16 / 32"
+        ],
+        "explanation": "课件给出 7 位和 10 位地址格式。"
+      },
+      {
+        "id": "embedded.chapter.i2c.4",
+        "page": 27,
+        "quote": "This is usually called the “Repeated START” (RS).",
+        "difficulty": 3,
+        "zh": "I²C 组合传输如何在不先发 STOP 的情况下切换方向？",
+        "en": "How does a combined I2C transfer change direction without STOP?",
+        "options": [],
+        "explanation": "发送重复起始信号；重新发送设备地址；更新读写方向位"
+      }
+    ]
+  },
+  "Block3.4-SPI.pdf": {
+    "parent": "embedded.chapter.serial",
+    "id": "embedded.chapter.spi",
+    "title": "SPI 总线",
+    "en": "SPI bus",
+    "items": [
+      {
+        "id": "embedded.chapter.spi.1",
+        "page": 3,
+        "quote": "• MISO: Master In / Slave Out data. In the general",
+        "difficulty": 1,
+        "zh": "主机接收从机数据使用哪根线？",
+        "en": "Which line carries data back to the SPI master?",
+        "options": [
+          "MISO",
+          "MOSI",
+          "SCK"
+        ],
+        "explanation": "MISO 意为主入从出。"
+      },
+      {
+        "id": "embedded.chapter.spi.2",
+        "page": 3,
+        "quote": "• MOSI: Master Out / Slave In data. In the general",
+        "difficulty": 1,
+        "zh": "主机向从机发送数据用哪根线？",
+        "en": "Which line carries data from the SPI master?",
+        "options": [
+          "MOSI",
+          "MISO",
+          "NSS"
+        ],
+        "explanation": "MOSI 意为主出从入。"
+      },
+      {
+        "id": "embedded.chapter.spi.3",
+        "page": 6,
+        "quote": "No addressing, uses chip select",
+        "difficulty": 1,
+        "zh": "常规 SPI 用什么信号选择从设备？",
+        "en": "What selects a conventional SPI slave?",
+        "options": [
+          "NSS",
+          "SDA",
+          "SCL"
+        ],
+        "explanation": "使用独立片选信号，而非 I²C 式地址选择。"
+      },
+      {
+        "id": "embedded.chapter.spi.4",
+        "page": 6,
+        "quote": "Full-duplex, Half-duplex, Simplex",
+        "difficulty": 2,
+        "zh": "比较典型四线 SPI 与双线 I²C 的选设备方式和双工能力。",
+        "en": "Compare slave selection and duplex modes for SPI and I2C.",
+        "options": [],
+        "explanation": "SPI 常用片选；I²C 使用设备地址；四线 SPI 可全双工；普通 I²C 为半双工"
+      }
+    ]
+  },
+  "Block3.5-CodingDay.pdf": {
+    "parent": "embedded.chapter.usart",
+    "id": "embedded.chapter.sensor",
+    "title": "传感器集成",
+    "en": "Sensor integration",
+    "items": [
+      {
+        "id": "embedded.chapter.sensor.1",
+        "page": 3,
+        "quote": "RPLIDAR C1 - UART and DMA: Configure UART to operate the RPLIDAR C1 in Standard Scan mode. Calculate the required",
+        "difficulty": 1,
+        "zh": "实验要求激光雷达使用哪种扫描模式？",
+        "en": "Which scan mode does the lab specify?",
+        "options": [
+          "Standard Scan",
+          "Sleep",
+          "Standby"
+        ],
+        "explanation": "按实验要求启用标准扫描。"
+      },
+      {
+        "id": "embedded.chapter.sensor.2",
+        "page": 3,
+        "quote": "RPLIDAR C1 - UART and DMA: Configure UART to operate the RPLIDAR C1 in Standard Scan mode. Calculate the required",
+        "difficulty": 1,
+        "zh": "项目中激光雷达使用哪种串行接口？",
+        "en": "Which interface connects the LiDAR?",
+        "options": [
+          "UART",
+          "SPI",
+          "USB"
+        ],
+        "explanation": "采用 UART 接口并结合 DMA 传输。"
+      },
+      {
+        "id": "embedded.chapter.sensor.3",
+        "page": 4,
+        "quote": "MPU6500",
+        "difficulty": 1,
+        "zh": "项目图中哪一个器件是惯性测量单元？",
+        "en": "Which device is the IMU?",
+        "options": [
+          "MPU6500",
+          "HC-04",
+          "RPLIDAR C1"
+        ],
+        "explanation": "MPU6500 用于惯性测量。"
+      }
+    ]
+  },
+  "Block4.5-CodingDay-Part1.pdf": {
+    "parent": "embedded.chapter.exti",
+    "id": "embedded.chapter.queues",
+    "title": "实时任务与队列",
+    "en": "RTOS queues",
+    "items": [
+      {
+        "id": "embedded.chapter.queues.1",
+        "page": 3,
+        "quote": "period Producer task and an event-driven Consumer",
+        "difficulty": 1,
+        "zh": "示例生产者采用什么激活方式？",
+        "en": "What drives the producer in this design?",
+        "options": [
+          "Fixed period",
+          "Random input",
+          "Manual start only"
+        ],
+        "explanation": "生产者按固定周期运行。"
+      },
+      {
+        "id": "embedded.chapter.queues.2",
+        "page": 3,
+        "quote": "period Producer task and an event-driven Consumer",
+        "difficulty": 1,
+        "zh": "消费者由什么激活？",
+        "en": "What activates the consumer?",
+        "options": [
+          "Event",
+          "Fixed 1 Hz timer",
+          "Reset only"
+        ],
+        "explanation": "消费者由事件驱动。"
+      },
+      {
+        "id": "embedded.chapter.queues.3",
+        "page": 3,
+        "quote": "task communicating through a message queue.",
+        "difficulty": 1,
+        "zh": "两个任务通过什么传递消息？",
+        "en": "How do these tasks exchange messages?",
+        "options": [
+          "Message queue",
+          "Stack pointer",
+          "PWM"
+        ],
+        "explanation": "消息队列连接生产者与消费者。"
+      }
+    ]
+  },
+  "Block4.5-CodingDay-Part2.pdf": {
+    "parent": "embedded.chapter.queues",
+    "id": "embedded.chapter.rtos",
+    "title": "实时调度实验",
+    "en": "Real-time scheduling",
+    "items": [
+      {
+        "id": "embedded.chapter.rtos.1",
+        "page": 6,
+        "quote": "Task Scheduling: Configure a 1 ms RTOS tick and appropriate",
+        "difficulty": 2,
+        "zh": "1 ms 的系统节拍在 10 ms 内有几次？",
+        "en": "How many 1 ms ticks span 10 ms?",
+        "options": [
+          "10",
+          "100",
+          "1"
+        ],
+        "explanation": "10 ms 除以 1 ms 得到 10 个节拍。"
+      },
+      {
+        "id": "embedded.chapter.rtos.2",
+        "page": 6,
+        "quote": "Message Queues: Use Q_Lidar to transfer DMA block",
+        "difficulty": 1,
+        "zh": "哪条队列传送 DMA 块描述符？",
+        "en": "Which queue carries DMA block descriptors?",
+        "options": [
+          "Q_Lidar",
+          "Q_Cmd",
+          "Q_Path"
+        ],
+        "explanation": "雷达数据缓冲区通过 Q_Lidar 描述。"
+      },
+      {
+        "id": "embedded.chapter.rtos.3",
+        "page": 6,
+        "quote": "Q_Path for waypoint transfer. Ensure valid message ownership,",
+        "difficulty": 1,
+        "zh": "要传输路径点应选择哪条队列？",
+        "en": "Which queue transfers waypoints?",
+        "options": [
+          "Q_Path",
+          "Q_Lidar",
+          "Q_Cmd"
+        ],
+        "explanation": "路径点通过 Q_Path 传输。"
+      }
+    ]
+  }
+}

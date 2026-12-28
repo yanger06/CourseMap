@@ -1,0 +1,13 @@
+{
+  "provider": "offline",
+  "model": "qwen2.5:1.5b",
+  "timeout": 30,
+  "temperature": 0.2,
+  "top_k": 3,
+  "course_root": "resources/courses",
+  "training_file": "resources/train.json",
+  "window_width": 1260,
+  "window_height": 820,
+  "cloud_base": "https://api.deepseek.com",
+  "cloud_model": "deepseek-flash"
+}

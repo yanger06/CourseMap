@@ -1,0 +1,171 @@
+{
+  "course_id": "database",
+  "nodes": [
+    {
+      "id": "db.intro",
+      "title": "导论",
+      "en": "Introduction",
+      "chapters": [
+        "1.1"
+      ],
+      "anchor": null,
+      "topics": []
+    },
+    {
+      "id": "db.relational",
+      "title": "关系模型与代数",
+      "en": "Relational model and algebra",
+      "chapters": [
+        "1.2"
+      ],
+      "anchor": null,
+      "topics": []
+    },
+    {
+      "id": "db.er",
+      "title": "ER 建模",
+      "en": "ER modelling",
+      "chapters": [
+        "1.3"
+      ],
+      "anchor": null,
+      "topics": []
+    },
+    {
+      "id": "db.design",
+      "title": "逻辑设计",
+      "en": "Logical database design",
+      "chapters": [
+        "1.4"
+      ],
+      "anchor": null,
+      "topics": []
+    },
+    {
+      "id": "db.sql",
+      "title": "SQL 基础",
+      "en": "SQL basics",
+      "chapters": [
+        "2.1"
+      ],
+      "anchor": null,
+      "topics": [
+        "db.distinct",
+        "db.alias",
+        "db.like",
+        "db.average",
+        "db.having",
+        "db.group"
+      ]
+    },
+    {
+      "id": "db.left_join",
+      "title": "SQL JOIN",
+      "en": "SQL joins",
+      "chapters": [
+        "2.2"
+      ],
+      "anchor": "if left table has no match",
+      "topics": [
+        "db.natural",
+        "db.cross",
+        "db.full",
+        "db.inner",
+        "db.outer",
+        "db.query",
+        "db.counts"
+      ]
+    },
+    {
+      "id": "db.method",
+      "title": "设计方法",
+      "en": "Design methodology",
+      "chapters": [
+        "2.3"
+      ],
+      "anchor": "tailored to specific DBMS",
+      "topics": [
+        "db.requirements",
+        "db.physical",
+        "db.integrity",
+        "db.logical"
+      ]
+    },
+    {
+      "id": "db.functional_dependency",
+      "title": "函数依赖",
+      "en": "Functional dependency",
+      "chapters": [
+        "2.4"
+      ],
+      "anchor": "Functional dependency describes relationship",
+      "topics": []
+    },
+    {
+      "id": "db.normalization",
+      "title": "规范化与第三范式",
+      "en": "Normalization and 3NF",
+      "chapters": [
+        "2.4"
+      ],
+      "anchor": "Based on the concept of transitive dependency",
+      "topics": [
+        "db.3nf",
+        "db.1nf",
+        "db.anomaly"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "db.intro",
+      "to": "db.relational",
+      "type": "prerequisite"
+    },
+    {
+      "from": "db.intro",
+      "to": "db.er",
+      "type": "prerequisite"
+    },
+    {
+      "from": "db.er",
+      "to": "db.design",
+      "type": "prerequisite"
+    },
+    {
+      "from": "db.relational",
+      "to": "db.sql",
+      "type": "prerequisite"
+    },
+    {
+      "from": "db.sql",
+      "to": "db.left_join",
+      "type": "prerequisite"
+    },
+    {
+      "from": "db.design",
+      "to": "db.method",
+      "type": "prerequisite"
+    },
+    {
+      "from": "db.relational",
+      "to": "db.functional_dependency",
+      "type": "prerequisite"
+    },
+    {
+      "from": "db.functional_dependency",
+      "to": "db.normalization",
+      "type": "prerequisite"
+    },
+    {
+      "from": "db.method",
+      "to": "db.normalization",
+      "type": "prerequisite"
+    },
+    {
+      "from": "db.relational",
+      "to": "db.er",
+      "type": "related"
+    }
+  ]
+}

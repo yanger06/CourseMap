@@ -1,0 +1,1132 @@
+{
+  "1.1- EBU6512U Introduction to Cloud Computing-Student Version.pdf": {
+    "parent": null,
+    "id": "cloud.chapter.intro",
+    "title": "云服务基础",
+    "en": "Cloud services",
+    "items": [
+      {
+        "id": "cloud.chapter.intro.1",
+        "page": 26,
+        "quote": "• Started with the concept of “Utility Computing” by John McCarthy in 1961",
+        "difficulty": 1,
+        "zh": "把计算资源比作水电供应的理念是？",
+        "en": "Which model compares computing to public utilities?",
+        "options": [
+          "Utility computing",
+          "Edge computing",
+          "Batch processing"
+        ],
+        "explanation": "按需使用计算资源，类似使用公共设施。"
+      },
+      {
+        "id": "cloud.chapter.intro.2",
+        "page": 35,
+        "quote": "• High Scalable",
+        "difficulty": 1,
+        "zh": "突发流量需要迅速增加资源，利用了公有云的哪种特性？",
+        "en": "Which public cloud feature supports a surge in workload?",
+        "options": [
+          "Scalability",
+          "Locality",
+          "Fixed capacity"
+        ],
+        "explanation": "可扩展性使服务能承载更多负载。"
+      },
+      {
+        "id": "cloud.chapter.intro.3",
+        "page": 35,
+        "quote": "• Poor Customizable",
+        "difficulty": 2,
+        "zh": "需要深度定制基础设施时，应特别评估公有云的哪项局限？",
+        "en": "Which limitation matters for highly bespoke infrastructure?",
+        "options": [
+          "Limited customization",
+          "No networking",
+          "No storage"
+        ],
+        "explanation": "共享的标准化服务可能限制个性化配置。"
+      },
+      {
+        "id": "cloud.chapter.intro.4",
+        "page": 26,
+        "quote": "Computing of the future will be organised and used as public utilities such as telephone,",
+        "difficulty": 2,
+        "zh": "用水电供应类比解释效用计算。",
+        "en": "Explain utility computing using a public utility analogy.",
+        "options": [],
+        "explanation": "由服务方提供计算资源；使用者按需要取得服务，不必各自建设全部基础设施"
+      }
+    ]
+  },
+  "1.2- EBU6512U SLA and Virtualizationg-Student Version.pdf": {
+    "parent": "cloud.chapter.intro",
+    "id": "cloud.chapter.sla",
+    "title": "服务协议与虚拟化",
+    "en": "SLA and virtualization",
+    "items": [
+      {
+        "id": "cloud.chapter.sla.1",
+        "page": 3,
+        "quote": "SLA: Service Level Agreement",
+        "difficulty": 1,
+        "zh": "SLA 的完整名称是？",
+        "en": "What does SLA stand for?",
+        "options": [
+          "Service Level Agreement",
+          "Server Load Allocation",
+          "Storage Link Access"
+        ],
+        "explanation": "SLA 约定服务水平。"
+      },
+      {
+        "id": "cloud.chapter.sla.2",
+        "page": 3,
+        "quote": "requester/subscriber (customer) who will be the user of these resources or",
+        "difficulty": 1,
+        "zh": "云服务协议通常由提供商与谁订立？",
+        "en": "Who contracts with a cloud provider under an SLA?",
+        "options": [
+          "Customer",
+          "CPU scheduler",
+          "Hypervisor"
+        ],
+        "explanation": "服务请求者或订阅者是协议另一方。"
+      },
+      {
+        "id": "cloud.chapter.sla.3",
+        "page": 24,
+        "quote": "Support for hardware  \nextensions",
+        "difficulty": 2,
+        "zh": "讲义对照表中哪种虚拟化方案支持硬件扩展？",
+        "en": "Which option supports hardware extensions in the comparison?",
+        "options": [
+          "HVM",
+          "PV",
+          "Neither"
+        ],
+        "explanation": "对照表在硬件扩展一行将 HVM 标为 Yes。"
+      }
+    ]
+  },
+  "1.3- EBU6512U The Economics of Cloud Computing-Student Version.pdf": {
+    "parent": "cloud.chapter.intro",
+    "id": "cloud.chapter.costs",
+    "title": "云成本模型",
+    "en": "Cloud economics",
+    "items": [
+      {
+        "id": "cloud.chapter.costs.1",
+        "page": 11,
+        "quote": "capital  \nexpenses",
+        "difficulty": 1,
+        "zh": "企业一次性购置服务器通常属哪类支出？",
+        "en": "How is an upfront server purchase typically classified?",
+        "options": [
+          "CapEx",
+          "OpEx",
+          "Service credit"
+        ],
+        "explanation": "购置长期资产属于资本性支出。"
+      },
+      {
+        "id": "cloud.chapter.costs.2",
+        "page": 11,
+        "quote": "expenses in addition to operational expenditures on variable operational costs as shown in",
+        "difficulty": 1,
+        "zh": "持续运行设备的日常开支属于哪一类？",
+        "en": "How are recurring operating costs classified?",
+        "options": [
+          "OpEx",
+          "CapEx",
+          "SLA"
+        ],
+        "explanation": "运营支出随日常业务持续发生。"
+      },
+      {
+        "id": "cloud.chapter.costs.3",
+        "page": 13,
+        "quote": "Exercise: Use the AWS Pricing Calculator to Estimate the Cost of EC2 and S3",
+        "difficulty": 2,
+        "zh": "部署 EC2 前，课件建议用什么工具估算费用？",
+        "en": "Which tool estimates EC2 costs before deployment?",
+        "options": [
+          "AWS Pricing Calculator",
+          "CUDA",
+          "HDFS"
+        ],
+        "explanation": "费用估算工具可在实际部署前评估预算。"
+      }
+    ]
+  },
+  "1.4- EBU6512U Cloud Scalability-Student Version.pdf": {
+    "parent": "cloud.chapter.intro",
+    "id": "cloud.chapter.scaling",
+    "title": "横向与纵向扩展",
+    "en": "Scalability",
+    "items": [
+      {
+        "id": "cloud.chapter.scaling.1",
+        "page": 3,
+        "quote": "order to handle more workload without major changes to",
+        "difficulty": 1,
+        "zh": "系统通过增加资源承受更多工作量，这描述了什么？",
+        "en": "What property allows more resources to support more work?",
+        "options": [
+          "Scalability",
+          "Durability",
+          "Isolation"
+        ],
+        "explanation": "可扩展系统无需大幅重构即可承接更大负载。"
+      },
+      {
+        "id": "cloud.chapter.scaling.2",
+        "page": 15,
+        "quote": "speedup factor, S, of using the n-processor system over the",
+        "difficulty": 3,
+        "zh": "固定 20% 串行部分，无限增加处理器时理想加速比上限是？",
+        "en": "What is the ideal speedup limit with a 20% serial fraction?",
+        "options": [
+          "5",
+          "20",
+          "0.2"
+        ],
+        "explanation": "令处理器数趋于无穷，加速比趋于 1/0.2。"
+      },
+      {
+        "id": "cloud.chapter.scaling.3",
+        "page": 15,
+        "quote": "• Amdahl’s Law (also known as Amdahl’s Argument)",
+        "difficulty": 1,
+        "zh": "用哪个定律估算串行比例对并行加速的限制？",
+        "en": "Which law models the serial bottleneck in parallel speedup?",
+        "options": [
+          "Amdahl",
+          "Little",
+          "Ohm"
+        ],
+        "explanation": "Amdahl 定律分别考虑串行和可并行部分。"
+      },
+      {
+        "id": "cloud.chapter.scaling.4",
+        "page": 15,
+        "quote": "speedup factor, S, of using the n-processor system over the",
+        "difficulty": 3,
+        "zh": "为什么处理器翻倍不一定使耗时减半？",
+        "en": "Why might twice as many processors not halve runtime?",
+        "options": [],
+        "explanation": "串行部分无法均摊；只有可并行部分的理想耗时随处理器数下降；串行比例限制最终加速比"
+      }
+    ]
+  },
+  "1.5- EBU6512U Cloud Security and Trust-Student Version.pdf": {
+    "parent": "cloud.chapter.sla",
+    "id": "cloud.chapter.security",
+    "title": "云安全目标",
+    "en": "Cloud security goals",
+    "items": [
+      {
+        "id": "cloud.chapter.security.1",
+        "page": 5,
+        "quote": "and cloud systems are not tampered with or changed along",
+        "difficulty": 1,
+        "zh": "核对传输中内容是否被修改，检查的是？",
+        "en": "Which property concerns unauthorized changes in transit?",
+        "options": [
+          "Integrity",
+          "Availability",
+          "Elasticity"
+        ],
+        "explanation": "完整性要求内容未被擅自篡改。"
+      },
+      {
+        "id": "cloud.chapter.security.2",
+        "page": 5,
+        "quote": "• Data Confidentiality",
+        "difficulty": 1,
+        "zh": "只有获准人员可查看数据，对应哪一目标？",
+        "en": "Which goal limits disclosure to authorized readers?",
+        "options": [
+          "Confidentiality",
+          "Throughput",
+          "Availability"
+        ],
+        "explanation": "保密性限制信息的可见范围。"
+      },
+      {
+        "id": "cloud.chapter.security.3",
+        "page": 4,
+        "quote": "involving multiple distributed cloud computing layers (SaaS, PaaS, IaaS)",
+        "difficulty": 1,
+        "zh": "云安全控制覆盖哪些服务层？",
+        "en": "Which service layers need security controls?",
+        "options": [
+          "SaaS + PaaS + IaaS",
+          "SaaS only",
+          "IaaS only"
+        ],
+        "explanation": "不同服务层都需要相应控制。"
+      },
+      {
+        "id": "cloud.chapter.security.4",
+        "page": 5,
+        "quote": "Data Integrity and Confidentiality",
+        "difficulty": 2,
+        "zh": "比较数据完整性与保密性，各举一个检查目标。",
+        "en": "Contrast integrity and confidentiality with a check for each.",
+        "options": [],
+        "explanation": "完整性关注内容未被擅改；保密性关注只有获准主体可读取"
+      }
+    ]
+  },
+  "2.1- EBU6512U Introduction to GPU-Student Version.pdf": {
+    "parent": "cloud.chapter.intro",
+    "id": "cloud.chapter.gpu",
+    "title": "GPU 架构",
+    "en": "GPU architecture",
+    "items": [
+      {
+        "id": "cloud.chapter.gpu.1",
+        "page": 3,
+        "quote": "• GPU stands for Graphics Processing Unit",
+        "difficulty": 1,
+        "zh": "GPU 的全称是什么？",
+        "en": "What does GPU stand for?",
+        "options": [
+          "Graphics Processing Unit",
+          "General Program Utility",
+          "Global Peripheral Unit"
+        ],
+        "explanation": "GPU 最初侧重图形和图像数据处理。"
+      },
+      {
+        "id": "cloud.chapter.gpu.2",
+        "page": 6,
+        "quote": "• Host interface provides the communication link",
+        "difficulty": 1,
+        "zh": "CPU 与 GPU 间的通信由哪一接口连接？",
+        "en": "What provides the communication link between CPU and GPU?",
+        "options": [
+          "Host interface",
+          "Frame buffer",
+          "Display panel"
+        ],
+        "explanation": "主机接口承担两者之间的通信。"
+      },
+      {
+        "id": "cloud.chapter.gpu.3",
+        "page": 6,
+        "quote": "• It receives commands from the CPU and also obtain",
+        "difficulty": 1,
+        "zh": "主机接口从哪个组件接收命令？",
+        "en": "Which component sends commands to the host interface?",
+        "options": [
+          "CPU",
+          "Monitor",
+          "Texture"
+        ],
+        "explanation": "主机端 CPU 向图形设备提交命令。"
+      }
+    ]
+  },
+  "2.2- EBU6512U GPU Programming using CUDA-Student Version.pdf": {
+    "parent": "cloud.chapter.gpu",
+    "id": "cloud.chapter.cuda",
+    "title": "CUDA 线程组织",
+    "en": "CUDA execution",
+    "items": [
+      {
+        "id": "cloud.chapter.cuda.1",
+        "page": 3,
+        "quote": "• CUDA is a general-purpose parallel programming platform and",
+        "difficulty": 1,
+        "zh": "CUDA 主要用于哪种计算方式？",
+        "en": "What type of programming does CUDA target?",
+        "options": [
+          "Parallel",
+          "Serial only",
+          "Markup"
+        ],
+        "explanation": "CUDA 通过多线程利用 GPU 的并行计算能力。"
+      },
+      {
+        "id": "cloud.chapter.cuda.2",
+        "page": 6,
+        "quote": "kernel_function_name<<<number_of_blocks, number_of_threads>>>(param1,",
+        "difficulty": 2,
+        "zh": "核函数启动配置中第一个数量指定什么？",
+        "en": "What does the first kernel launch dimension specify?",
+        "options": [
+          "Blocks",
+          "Bytes",
+          "Registers"
+        ],
+        "explanation": "第一个维度指定网格中的线程块数量。"
+      },
+      {
+        "id": "cloud.chapter.cuda.3",
+        "page": 6,
+        "quote": "• The number of CUDA threads that will execute the kernel for a given",
+        "difficulty": 3,
+        "zh": "启动配置为 4 个块，每块 64 个线程，一共启动多少线程？",
+        "en": "How many threads are launched by four blocks of 64 threads?",
+        "options": [
+          "256",
+          "68",
+          "64"
+        ],
+        "explanation": "总线程数为块数乘以每块线程数。"
+      },
+      {
+        "id": "cloud.chapter.cuda.4",
+        "page": 6,
+        "quote": "kernel call is defined using the following execution configuration syntax",
+        "difficulty": 2,
+        "zh": "说明一维 CUDA 网格中块数、每块线程数与总线程数的关系。",
+        "en": "Relate the grid and block sizes to the launched thread count.",
+        "options": [],
+        "explanation": "网格包含若干线程块；每块包含指定数量的线程；总数为两者乘积"
+      }
+    ]
+  },
+  "2.3- EBU6512U Advanced GPU Programming using CUDA-Student Version.pdf": {
+    "parent": "cloud.chapter.cuda",
+    "id": "cloud.chapter.memory",
+    "title": "主机与设备内存",
+    "en": "CUDA memory",
+    "items": [
+      {
+        "id": "cloud.chapter.memory.1",
+        "page": 3,
+        "quote": "• Device pointers point to GPU memory",
+        "difficulty": 1,
+        "zh": "设备指针通常指向哪一侧的内存？",
+        "en": "Where does a device pointer point in the separate-memory model?",
+        "options": [
+          "GPU",
+          "CPU",
+          "Disk"
+        ],
+        "explanation": "设备指针指向设备内存。"
+      },
+      {
+        "id": "cloud.chapter.memory.2",
+        "page": 3,
+        "quote": "May not be dereferenced in host code",
+        "difficulty": 2,
+        "zh": "在独立内存模型下，主机代码能直接解引用普通设备指针吗？",
+        "en": "Can host code dereference an ordinary device-only pointer?",
+        "options": [
+          "No",
+          "Always",
+          "Only after a loop"
+        ],
+        "explanation": "能传递地址并不意味着可以在主机端直接访问数据。"
+      },
+      {
+        "id": "cloud.chapter.memory.3",
+        "page": 3,
+        "quote": "• Host pointers point to CPU memory",
+        "difficulty": 1,
+        "zh": "在讲义的分离模型中，普通主机指针指向哪里？",
+        "en": "Where does an ordinary host pointer point?",
+        "options": [
+          "CPU memory",
+          "GPU registers",
+          "GPU shared memory"
+        ],
+        "explanation": "主机端地址属于 CPU 可访问的内存空间。"
+      }
+    ]
+  },
+  "2.4- EBU6512U Enterprise Design Patterns and AWS VPC Designs-Student Version.pdf": {
+    "parent": "cloud.chapter.sla",
+    "id": "cloud.chapter.architecture",
+    "title": "云架构设计",
+    "en": "Cloud architecture",
+    "items": [
+      {
+        "id": "cloud.chapter.architecture.1",
+        "page": 6,
+        "quote": "MVC - Model View Controller",
+        "difficulty": 1,
+        "zh": "MVC 中负责呈现界面的组件是哪一项？",
+        "en": "Which MVC component presents the interface?",
+        "options": [
+          "View",
+          "Model",
+          "Controller"
+        ],
+        "explanation": "视图负责呈现，可独立调整展示形式。"
+      },
+      {
+        "id": "cloud.chapter.architecture.2",
+        "page": 13,
+        "quote": "• Subnets consist of range of IP addresses in a CIDR (Classless Inter-Domain",
+        "difficulty": 1,
+        "zh": "哪种表示法用于标注子网地址范围？",
+        "en": "Which notation expresses subnet address ranges?",
+        "options": [
+          "CIDR",
+          "MVC",
+          "JSON"
+        ],
+        "explanation": "CIDR 用地址和前缀长度描述网络范围。"
+      },
+      {
+        "id": "cloud.chapter.architecture.3",
+        "page": 13,
+        "quote": "Internet Gateway",
+        "difficulty": 1,
+        "zh": "讲义中公有子网连接互联网要经过哪一组件？",
+        "en": "Which gateway connects the public subnet to the Internet?",
+        "options": [
+          "Internet Gateway",
+          "GPU",
+          "NameNode"
+        ],
+        "explanation": "还需配置相应路由和访问权限。"
+      }
+    ]
+  },
+  "2.5- EBU6512U Serverles Applications and Monitoring-Student Version.pdf": {
+    "parent": "cloud.chapter.architecture",
+    "id": "cloud.chapter.serverless",
+    "title": "无服务器与监控",
+    "en": "Serverless and monitoring",
+    "items": [
+      {
+        "id": "cloud.chapter.serverless.1",
+        "page": 3,
+        "quote": "it uses servers that are automatically provisioned based on",
+        "difficulty": 1,
+        "zh": "Serverless 中由谁负责底层服务器的自动配置？",
+        "en": "Who provisions the underlying servers for serverless apps?",
+        "options": [
+          "Provider",
+          "End user",
+          "Browser"
+        ],
+        "explanation": "服务器仍存在，由平台按需配置。"
+      },
+      {
+        "id": "cloud.chapter.serverless.2",
+        "page": 7,
+        "quote": "telemetry — metrics, logs, and traces — from cloud resources,",
+        "difficulty": 1,
+        "zh": "以下哪组是可观测性的遥测数据？",
+        "en": "Which group represents telemetry signals?",
+        "options": [
+          "Metrics + logs + traces",
+          "CPU + GPU + RAM",
+          "GET + PUT + POST"
+        ],
+        "explanation": "指标、日志和链路追踪提供互补信息。"
+      },
+      {
+        "id": "cloud.chapter.serverless.3",
+        "page": 7,
+        "quote": "The continuous collection, analysis, and visualisation of",
+        "difficulty": 2,
+        "zh": "监控系统需要怎样采集数据？",
+        "en": "What collection pattern supports continuous monitoring?",
+        "options": [
+          "Continuously",
+          "Only at launch",
+          "Only after retirement"
+        ],
+        "explanation": "持续采集便于及时了解系统状态。"
+      },
+      {
+        "id": "cloud.chapter.serverless.4",
+        "page": 3,
+        "quote": "run them without you having to provision and maintain  \nany servers.",
+        "difficulty": 2,
+        "zh": "无服务器是否意味着应用不需要服务器？请说明原因。",
+        "en": "Does serverless mean no servers are used? Explain.",
+        "options": [],
+        "explanation": "仍有底层服务器；平台按应用需求自动配置；使用者不必自行维护服务器"
+      }
+    ]
+  },
+  "3.1-Introduction-Lecture2026.27.pdf": {
+    "parent": "cloud.chapter.intro",
+    "id": "cloud.chapter.bigdata",
+    "title": "大数据与并行",
+    "en": "Big data",
+    "items": [
+      {
+        "id": "cloud.chapter.bigdata.1",
+        "page": 7,
+        "quote": "Petabyte scale",
+        "difficulty": 1,
+        "zh": "PB 级数据主要体现哪个 V？",
+        "en": "Which V describes petabyte scale?",
+        "options": [
+          "Volume",
+          "Velocity",
+          "Veracity"
+        ],
+        "explanation": "Volume 指数据规模。"
+      },
+      {
+        "id": "cloud.chapter.bigdata.2",
+        "page": 7,
+        "quote": "Sensor  \nThroughput",
+        "difficulty": 1,
+        "zh": "传感器数据持续高速到达，最相关的特征是？",
+        "en": "Which V describes a high arrival rate?",
+        "options": [
+          "Velocity",
+          "Variety",
+          "Volume"
+        ],
+        "explanation": "Velocity 关注产生与处理速度。"
+      },
+      {
+        "id": "cloud.chapter.bigdata.3",
+        "page": 7,
+        "quote": "Unclean  \nImprecise",
+        "difficulty": 1,
+        "zh": "不准确的数据主要影响哪个特征？",
+        "en": "Which V concerns imprecise data?",
+        "options": [
+          "Veracity",
+          "Variety",
+          "Velocity"
+        ],
+        "explanation": "Veracity 关注数据可信程度。"
+      }
+    ]
+  },
+  "3.2-Hadoop-Lecture2026.27.pdf": {
+    "parent": "cloud.chapter.bigdata",
+    "id": "cloud.chapter.hadoop",
+    "title": "Hadoop 架构",
+    "en": "Hadoop architecture",
+    "items": [
+      {
+        "id": "cloud.chapter.hadoop.1",
+        "page": 6,
+        "quote": "• Data is replicated to support fault tolerance",
+        "difficulty": 1,
+        "zh": "Hadoop 保存多个副本主要为了什么？",
+        "en": "What is the main benefit of replication here?",
+        "options": [
+          "Fault tolerance",
+          "Compression",
+          "Sorting"
+        ],
+        "explanation": "副本在节点失效时提供冗余。"
+      },
+      {
+        "id": "cloud.chapter.hadoop.2",
+        "page": 6,
+        "quote": "• Computation is sent to data, rather than vice-versa",
+        "difficulty": 2,
+        "zh": "数据本地性倾向于移动什么？",
+        "en": "What should move toward the data?",
+        "options": [
+          "Computation",
+          "Entire dataset",
+          "Data center"
+        ],
+        "explanation": "把计算安排在数据附近可以减少网络传输。"
+      },
+      {
+        "id": "cloud.chapter.hadoop.3",
+        "page": 9,
+        "quote": "slice of data",
+        "difficulty": 1,
+        "zh": "在一片输入上执行一次 Mapper 的逻辑工作叫什么？",
+        "en": "What logical unit runs a mapper on a data slice?",
+        "options": [
+          "Task",
+          "Job",
+          "Cluster"
+        ],
+        "explanation": "Job 包含多个 Task，一次具体尝试称为 Task Attempt。"
+      },
+      {
+        "id": "cloud.chapter.hadoop.4",
+        "page": 6,
+        "quote": "• Every node in cluster can host data",
+        "difficulty": 2,
+        "zh": "说明 Hadoop 分布存储的两个设计考虑。",
+        "en": "Explain two design choices of distributed Hadoop storage.",
+        "options": [],
+        "explanation": "数据分布在多个节点；副本支持容错；计算尽可能靠近数据"
+      }
+    ]
+  },
+  "3.3-MapReduce-Algorithms-Lecture2026.27.pdf": {
+    "parent": "cloud.chapter.hadoop",
+    "id": "cloud.chapter.patterns",
+    "title": "MapReduce 算法",
+    "en": "MapReduce patterns",
+    "items": [
+      {
+        "id": "cloud.chapter.patterns.1",
+        "page": 8,
+        "quote": "• Goal: Calculate aggregate statistical values over a large dataset",
+        "difficulty": 1,
+        "zh": "按类别统计记录条数属于哪种模式？",
+        "en": "Which pattern counts records per category?",
+        "options": [
+          "Numerical summarization",
+          "Filtering",
+          "Replication join"
+        ],
+        "explanation": "统计计数属于数值汇总。"
+      },
+      {
+        "id": "cloud.chapter.patterns.2",
+        "page": 22,
+        "quote": "• Mapper only job",
+        "difficulty": 2,
+        "zh": "每条记录都能独立判断是否保留，最简作业结构是？",
+        "en": "What suffices for independent per-record filtering?",
+        "options": [
+          "Map only",
+          "Reduce only",
+          "Two joins"
+        ],
+        "explanation": "独立过滤无需跨记录聚合。"
+      },
+      {
+        "id": "cloud.chapter.patterns.3",
+        "page": 32,
+        "quote": "2.Repartition join—A reduce-side join for",
+        "difficulty": 2,
+        "zh": "两个大数据集都放不进内存，讲义推荐的连接方式是？",
+        "en": "Which join is intended for two large inputs?",
+        "options": [
+          "Repartition join",
+          "Replication join",
+          "Local lookup"
+        ],
+        "explanation": "按键重分区后到归约端完成连接。"
+      },
+      {
+        "id": "cloud.chapter.patterns.4",
+        "page": 32,
+        "quote": "one of the datasets is small enough to be kept in  \nmemory.",
+        "difficulty": 3,
+        "zh": "对比复制连接与重分区连接适用的数据规模。",
+        "en": "When would you choose replication versus repartition join?",
+        "options": [],
+        "explanation": "小表可放入内存时考虑复制连接；两个大表可按键重分区；重分区连接在归约端执行"
+      }
+    ]
+  },
+  "3.4-ReliabilityPerformance-Lecture2026.27.pdf": {
+    "parent": "cloud.chapter.hadoop",
+    "id": "cloud.chapter.performance",
+    "title": "并行性能",
+    "en": "Parallel performance",
+    "items": [
+      {
+        "id": "cloud.chapter.performance.1",
+        "page": 17,
+        "quote": "denominator is small (near 0)",
+        "difficulty": 2,
+        "zh": "Amdahl 公式的分母减小，理想加速比如何变化？",
+        "en": "What happens as the denominator decreases with a fixed numerator?",
+        "options": [
+          "Increases",
+          "Decreases",
+          "Unchanged"
+        ],
+        "explanation": "分母变小，倒数增大。"
+      },
+      {
+        "id": "cloud.chapter.performance.2",
+        "page": 17,
+        "quote": "Numerator is always 1 – represents sequential  \nexecution on a single node",
+        "difficulty": 1,
+        "zh": "讲义把单节点顺序执行的基准时间归一化为多少？",
+        "en": "What normalized time represents the sequential baseline?",
+        "options": [
+          "1",
+          "0",
+          "100"
+        ],
+        "explanation": "归一化后分子为 1。"
+      },
+      {
+        "id": "cloud.chapter.performance.3",
+        "page": 3,
+        "quote": "• Goal: Calculate aggregate statistical values over a large dataset",
+        "difficulty": 1,
+        "zh": "在多节点上求统一的最大值，最后要做哪步？",
+        "en": "What final step combines local maxima into one global maximum?",
+        "options": [
+          "Take maximum",
+          "Sum maxima",
+          "Average maxima"
+        ],
+        "explanation": "对局部最大值再求最大值即可。"
+      }
+    ]
+  },
+  "3.5-MapReduceProgramming_SelfStudy2026.27.pdf": {
+    "parent": "cloud.chapter.hadoop",
+    "id": "cloud.chapter.hdfs",
+    "title": "HDFS 编程",
+    "en": "Working with HDFS",
+    "items": [
+      {
+        "id": "cloud.chapter.hdfs.1",
+        "page": 17,
+        "quote": "• All data in Hadoop is stored in HDFS",
+        "difficulty": 1,
+        "zh": "本例的 Hadoop 输入数据存储在哪里？",
+        "en": "Where does the example keep its Hadoop input?",
+        "options": [
+          "HDFS",
+          "GPU",
+          "Browser"
+        ],
+        "explanation": "输入数据先放入集群的分布式文件系统。"
+      },
+      {
+        "id": "cloud.chapter.hdfs.2",
+        "page": 18,
+        "quote": "• Lists the file system commands",
+        "difficulty": 1,
+        "zh": "查看文件系统命令帮助应使用哪个选项？",
+        "en": "Which option lists filesystem commands?",
+        "options": [
+          "–help",
+          "–ls",
+          "–put"
+        ],
+        "explanation": "help 用于查看可用命令。"
+      },
+      {
+        "id": "cloud.chapter.hdfs.3",
+        "page": 18,
+        "quote": "• Lists the contents of the folder called data_dir",
+        "difficulty": 1,
+        "zh": "列出 data_dir 的内容应使用哪个操作？",
+        "en": "Which operation lists the contents of data_dir?",
+        "options": [
+          "ls",
+          "mkdir",
+          "rm"
+        ],
+        "explanation": "ls 列出目录内容。"
+      }
+    ]
+  },
+  "3.6_Tutorial_2026.27.pdf": {
+    "parent": "cloud.chapter.patterns",
+    "id": "cloud.chapter.bike",
+    "title": "大数据案例",
+    "en": "Big data exercises",
+    "items": [
+      {
+        "id": "cloud.chapter.bike.1",
+        "page": 3,
+        "quote": "[<String StationName>, <String Date>, <int CurrentStock>, <int Capacity>]",
+        "difficulty": 1,
+        "zh": "要按站点汇总共享单车库存，哪个字段适合做分组键？",
+        "en": "Which field groups bike readings by station?",
+        "options": [
+          "StationName",
+          "Capacity",
+          "CurrentStock"
+        ],
+        "explanation": "站名区分不同站点。"
+      },
+      {
+        "id": "cloud.chapter.bike.2",
+        "page": 3,
+        "quote": "[<String StationName>, <String Date>, <int CurrentStock>, <int Capacity>]",
+        "difficulty": 2,
+        "zh": "案例中已占容量比例的分母是什么？",
+        "en": "What is the denominator of the station occupancy ratio?",
+        "options": [
+          "Capacity",
+          "Date",
+          "CurrentStock"
+        ],
+        "explanation": "容量非零时用当前库存除以容量。"
+      },
+      {
+        "id": "cloud.chapter.bike.3",
+        "page": 3,
+        "quote": "[<String StationName>, <String Date>, <int CurrentStock>, <int Capacity>]",
+        "difficulty": 1,
+        "zh": "案例中 Date 用什么类型表示？",
+        "en": "How is Date represented in the given schema?",
+        "options": [
+          "String",
+          "int",
+          "float"
+        ],
+        "explanation": "数据模式明确标注 String Date。"
+      }
+    ]
+  },
+  "4.1-BeyondMapReduce_Lecture2026.27.pdf": {
+    "parent": "cloud.chapter.patterns",
+    "id": "cloud.chapter.spark",
+    "title": "Spark 与 RDD",
+    "en": "Spark and RDDs",
+    "items": [
+      {
+        "id": "cloud.chapter.spark.1",
+        "page": 6,
+        "quote": "• Iterations can be efficiently supported",
+        "difficulty": 1,
+        "zh": "数据驻留内存尤其有利于哪类处理？",
+        "en": "Which workload benefits particularly from in-memory reuse?",
+        "options": [
+          "Iterative workloads",
+          "Paper printing",
+          "One-time archival"
+        ],
+        "explanation": "多次迭代可减少重复磁盘读取。"
+      },
+      {
+        "id": "cloud.chapter.spark.2",
+        "page": 12,
+        "quote": "• Transformations (e.g. map, filter, groupBy, join)",
+        "difficulty": 1,
+        "zh": "RDD 的 filter 属于哪类操作？",
+        "en": "What kind of RDD operation is filter?",
+        "options": [
+          "Transformation",
+          "Action",
+          "Deployment"
+        ],
+        "explanation": "filter 描述从现有 RDD 生成新 RDD 的变换。"
+      },
+      {
+        "id": "cloud.chapter.spark.3",
+        "page": 12,
+        "quote": "• Lazy operations to build new RDDs from other RDDs",
+        "difficulty": 2,
+        "zh": "Spark 变换通常采用哪种求值策略？",
+        "en": "How are Spark transformations normally evaluated?",
+        "options": [
+          "Lazily",
+          "Eagerly",
+          "Never"
+        ],
+        "explanation": "先记录变换，待动作需要结果时执行。"
+      },
+      {
+        "id": "cloud.chapter.spark.4",
+        "page": 6,
+        "quote": "• Data must fit in the memory of the distributed storage/database",
+        "difficulty": 2,
+        "zh": "说明课件中纯内存计算模型的优势和容量限制。",
+        "en": "Describe a benefit and a capacity limit of the in-memory model.",
+        "options": [],
+        "explanation": "减少慢速存储读写；有利于重复迭代；受可用内存容量限制"
+      }
+    ]
+  },
+  "4.2-CDNs_Lecture2026.27.pdf": {
+    "parent": "cloud.chapter.architecture",
+    "id": "cloud.chapter.cdn",
+    "title": "DNS 与 CDN",
+    "en": "Content delivery",
+    "items": [
+      {
+        "id": "cloud.chapter.cdn.1",
+        "page": 3,
+        "quote": "• Used to translate domain names to IP addresses",
+        "difficulty": 1,
+        "zh": "把域名解析到 IP 地址的系统是？",
+        "en": "Which system resolves domain names to IP addresses?",
+        "options": [
+          "DNS",
+          "GPU",
+          "HDFS"
+        ],
+        "explanation": "DNS 负责域名解析。"
+      },
+      {
+        "id": "cloud.chapter.cdn.2",
+        "page": 3,
+        "quote": "• The DNS is a distributed database",
+        "difficulty": 1,
+        "zh": "DNS 的数据库采用什么组织方式？",
+        "en": "How is the DNS database organized?",
+        "options": [
+          "Distributed",
+          "Single file",
+          "One browser only"
+        ],
+        "explanation": "多个互联服务器协作维护解析数据。"
+      },
+      {
+        "id": "cloud.chapter.cdn.3",
+        "page": 27,
+        "quote": "• Goal: distribute content to end-users on a large-scale with high availability and",
+        "difficulty": 1,
+        "zh": "CDN 分布式部署的目标之一是什么？",
+        "en": "What is a goal of distributing CDN servers?",
+        "options": [
+          "High availability",
+          "Single-site storage",
+          "More client work"
+        ],
+        "explanation": "多点部署有助于提高可用性和访问性能。"
+      }
+    ]
+  },
+  "4.3-NoSQLDBs_Lecture2026.27.pdf": {
+    "parent": "cloud.chapter.hadoop",
+    "id": "cloud.chapter.nosql",
+    "title": "云数据库",
+    "en": "Cloud databases",
+    "items": [
+      {
+        "id": "cloud.chapter.nosql.1",
+        "page": 6,
+        "quote": "• Transactions must act as a whole, or not at all",
+        "difficulty": 1,
+        "zh": "事务全部成功或全部撤销，属于什么特性？",
+        "en": "Which property requires all or nothing?",
+        "options": [
+          "Atomicity",
+          "Isolation",
+          "Durability"
+        ],
+        "explanation": "原子性避免部分写入生效。"
+      },
+      {
+        "id": "cloud.chapter.nosql.2",
+        "page": 6,
+        "quote": "• Changes made by a transaction respect all database integrity constraints and the",
+        "difficulty": 2,
+        "zh": "事务结束后仍满足数据库约束，属于哪项特性？",
+        "en": "Which property maintains integrity constraints?",
+        "options": [
+          "Consistency",
+          "Availability",
+          "Latency"
+        ],
+        "explanation": "这是 ACID 中的一致性。"
+      },
+      {
+        "id": "cloud.chapter.nosql.3",
+        "page": 27,
+        "quote": "• All read operations must return data from the latest  \ncompleted write operation, regardless of which replica",
+        "difficulty": 2,
+        "zh": "强一致性模型中读取应看到哪次写入？",
+        "en": "Which write should a read see under strong consistency?",
+        "options": [
+          "Latest completed",
+          "Oldest",
+          "Random replica version"
+        ],
+        "explanation": "完成写入后再读应获得最新值。"
+      }
+    ]
+  },
+  "4.4-GraphsInTheCloud_Lecture2026.27.pdf": {
+    "parent": "cloud.chapter.patterns",
+    "id": "cloud.chapter.graph",
+    "title": "云端图计算",
+    "en": "Graph computing",
+    "items": [
+      {
+        "id": "cloud.chapter.graph.1",
+        "page": 3,
+        "quote": "• V represents the set of vertices (nodes)",
+        "difficulty": 1,
+        "zh": "在 G=(V,E) 中，V 表示什么？",
+        "en": "What does V denote in G=(V,E)?",
+        "options": [
+          "Vertices",
+          "Edges",
+          "Weights"
+        ],
+        "explanation": "V 表示顶点集合。"
+      },
+      {
+        "id": "cloud.chapter.graph.2",
+        "page": 3,
+        "quote": "• E represents the set of edges (links)",
+        "difficulty": 1,
+        "zh": "社交图中节点是用户，用户间的联系通常表示为？",
+        "en": "How are relationships represented between users in a graph?",
+        "options": [
+          "Edges",
+          "Vertices",
+          "Tables"
+        ],
+        "explanation": "边用于表示节点之间的关系。"
+      },
+      {
+        "id": "cloud.chapter.graph.3",
+        "page": 26,
+        "quote": "• SSSP: The Single-Source shortest  \npath problem.",
+        "difficulty": 1,
+        "zh": "SSSP 研究的任务是什么？",
+        "en": "Which problem does SSSP denote?",
+        "options": [
+          "Single-source shortest paths",
+          "Sorting",
+          "Clustering"
+        ],
+        "explanation": "从给定起点求到目标节点的最短路径。"
+      }
+    ]
+  },
+  "4.5_Tutorial_2026.27.pdf": {
+    "parent": "cloud.chapter.spark",
+    "id": "cloud.chapter.review",
+    "title": "分布式计算复习",
+    "en": "Distributed systems review",
+    "items": [
+      {
+        "id": "cloud.chapter.review.1",
+        "page": 6,
+        "quote": "real-time streaming, storing large files across sequential (2) __________ (such as",
+        "difficulty": 1,
+        "zh": "经典 Hadoop MapReduce 更适合什么工作负载？",
+        "en": "Which workload suits classic Hadoop MapReduce?",
+        "options": [
+          "Batch processing",
+          "Hard real-time control",
+          "Rendering animation"
+        ],
+        "explanation": "经典 MapReduce 面向大规模批处理。"
+      },
+      {
+        "id": "cloud.chapter.review.2",
+        "page": 6,
+        "quote": "repeatedly read from and written to disk, while the (3) __________ phase",
+        "difficulty": 2,
+        "zh": "讲义指出经典 MapReduce 会反复把中间结果写到哪里？",
+        "en": "Where are intermediate data repeatedly written in this comparison?",
+        "options": [
+          "Disk",
+          "GPU cache",
+          "Browser"
+        ],
+        "explanation": "重复磁盘读写会增加迭代开销。"
+      },
+      {
+        "id": "cloud.chapter.review.3",
+        "page": 6,
+        "quote": "64 MB or 128 MB in HDFS). In MapReduce, intermediate and final data are",
+        "difficulty": 1,
+        "zh": "HDFS 将大文件拆分成什么存储单位？",
+        "en": "What are the subdivisions of a large HDFS file called?",
+        "options": [
+          "Blocks",
+          "Threads",
+          "Rows"
+        ],
+        "explanation": "文件分块便于在节点间分配存储。"
+      }
+    ]
+  }
+}

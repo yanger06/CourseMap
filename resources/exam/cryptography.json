@@ -1,0 +1,384 @@
+{
+  "Block1.pdf": {
+    "parent": null,
+    "id": "cryptography.chapter.goals",
+    "title": "安全目标与术语",
+    "en": "Security goals",
+    "items": [
+      {
+        "id": "cryptography.chapter.goals.1",
+        "page": 22,
+        "quote": "Original message",
+        "difficulty": 1,
+        "zh": "加密前的原始消息称为什么？",
+        "en": "What is the original unencrypted message called?",
+        "options": [
+          "Plaintext",
+          "Ciphertext",
+          "Key"
+        ],
+        "explanation": "明文是加密前的消息。"
+      },
+      {
+        "id": "cryptography.chapter.goals.2",
+        "page": 22,
+        "quote": "Encrypted message",
+        "difficulty": 1,
+        "zh": "消息经过加密后的形式是？",
+        "en": "What is the encrypted message called?",
+        "options": [
+          "Ciphertext",
+          "Plaintext",
+          "Signature"
+        ],
+        "explanation": "密文是加密操作的输出。"
+      },
+      {
+        "id": "cryptography.chapter.goals.3",
+        "page": 22,
+        "quote": "Retrieving the plaintext from ciphertext",
+        "difficulty": 1,
+        "zh": "使用正确密钥恢复明文的操作是？",
+        "en": "Which operation restores plaintext with the proper key?",
+        "options": [
+          "Decryption",
+          "Compression",
+          "Signing"
+        ],
+        "explanation": "解密把密文还原为明文。"
+      },
+      {
+        "id": "cryptography.chapter.goals.4",
+        "page": 22,
+        "quote": "Digital signatures",
+        "difficulty": 1,
+        "zh": "以下哪种机制可以支持消息来源认证与不可否认性？",
+        "en": "Which mechanism can support authentication and non-repudiation?",
+        "options": [
+          "Digital signatures",
+          "Compression",
+          "Encoding"
+        ],
+        "explanation": "数字签名可以提供可验证的来源证明。"
+      },
+      {
+        "id": "cryptography.chapter.goals.5",
+        "page": 22,
+        "quote": "Access control",
+        "difficulty": 1,
+        "zh": "限定用户能否读取某项资源属于哪一功能？",
+        "en": "What governs permission to read a resource?",
+        "options": [
+          "Access control",
+          "Encoding",
+          "Compression"
+        ],
+        "explanation": "访问控制核对主体对资源的操作权限。"
+      },
+      {
+        "id": "cryptography.chapter.goals.6",
+        "page": 22,
+        "quote": "Original message",
+        "difficulty": 2,
+        "zh": "解释明文、密文与解密三者的关系。",
+        "en": "Relate plaintext, ciphertext and decryption.",
+        "options": [],
+        "explanation": "原始消息是明文；加密产生密文；用正确密钥解密恢复明文"
+      },
+      {
+        "id": "cryptography.chapter.goals.7",
+        "page": 16,
+        "quote": "Deter, Prevent, Detect and Correct security",
+        "difficulty": 2,
+        "zh": "列举安全系统在防护中的不同作用。",
+        "en": "List distinct protective functions of a security system.",
+        "options": [],
+        "explanation": "威慑与预防；发现违规；纠正违规"
+      }
+    ]
+  },
+  "Block2.pdf": {
+    "parent": "cryptography.chapter.goals",
+    "id": "cryptography.chapter.authentication",
+    "title": "身份与消息认证",
+    "en": "Message authentication",
+    "items": [
+      {
+        "id": "cryptography.chapter.authentication.1",
+        "page": 6,
+        "quote": "• Encryption and decryption use different keys",
+        "difficulty": 1,
+        "zh": "公钥加密体系中加密与解密使用什么关系的密钥？",
+        "en": "Which keys are used in public-key encryption and decryption?",
+        "options": [
+          "Distinct paired keys",
+          "Same key",
+          "No key"
+        ],
+        "explanation": "一对关联密钥分担不同职责。"
+      },
+      {
+        "id": "cryptography.chapter.authentication.2",
+        "page": 59,
+        "quote": "• Content modification (message integrity)",
+        "difficulty": 1,
+        "zh": "消息内容是否被改动，对应哪类检查？",
+        "en": "Which property concerns modification of message contents?",
+        "options": [
+          "Integrity",
+          "Availability",
+          "Compression"
+        ],
+        "explanation": "消息完整性关注内容是否保持一致。"
+      },
+      {
+        "id": "cryptography.chapter.authentication.3",
+        "page": 59,
+        "quote": "• Masquerade (validation of the originator’s identity)",
+        "difficulty": 1,
+        "zh": "验证消息来自声称的发送者属于什么？",
+        "en": "What validates the claimed message sender?",
+        "options": [
+          "Origin authentication",
+          "Compression",
+          "Scheduling"
+        ],
+        "explanation": "来源认证核对发送主体。"
+      },
+      {
+        "id": "cryptography.chapter.authentication.4",
+        "page": 59,
+        "quote": "• Sequence modification",
+        "difficulty": 1,
+        "zh": "要核对一组消息的先后次序，应关注什么？",
+        "en": "What identifies a change in message order?",
+        "options": [
+          "Sequence",
+          "Payload length",
+          "File size"
+        ],
+        "explanation": "顺序检查关注消息排列是否改变。"
+      },
+      {
+        "id": "cryptography.chapter.authentication.5",
+        "page": 60,
+        "quote": "– A timestamp",
+        "difficulty": 1,
+        "zh": "下列哪项可作为需要验证的时间信息？",
+        "en": "Which item represents time information to authenticate?",
+        "options": [
+          "Timestamp",
+          "Filename",
+          "Packet size"
+        ],
+        "explanation": "时间戳是描述时间的信息。"
+      },
+      {
+        "id": "cryptography.chapter.authentication.6",
+        "page": 59,
+        "quote": "Message Authentication",
+        "difficulty": 2,
+        "zh": "概括消息认证可核对的三个方面。",
+        "en": "Name three aspects checked by message authentication.",
+        "options": [],
+        "explanation": "内容完整性；发送者身份；消息次序或时间"
+      }
+    ]
+  },
+  "Block3.pdf": {
+    "parent": "cryptography.chapter.authentication",
+    "id": "cryptography.chapter.lifecycle",
+    "title": "密钥生命周期",
+    "en": "Key lifecycle",
+    "items": [
+      {
+        "id": "cryptography.chapter.lifecycle.1",
+        "page": 6,
+        "quote": "• Key storage (should be secure!)",
+        "difficulty": 1,
+        "zh": "密钥生命周期中哪项关心保存期间的防护？",
+        "en": "What covers protection of keys at rest?",
+        "options": [
+          "Secure storage",
+          "Rendering",
+          "Routing"
+        ],
+        "explanation": "密钥保存需要安全的存储机制。"
+      },
+      {
+        "id": "cryptography.chapter.lifecycle.2",
+        "page": 6,
+        "quote": "• Revocation of keys",
+        "difficulty": 1,
+        "zh": "密钥不再获准使用时，哪项管理操作使其失效？",
+        "en": "What management action invalidates a key no longer authorized?",
+        "options": [
+          "Revocation",
+          "Compression",
+          "Formatting"
+        ],
+        "explanation": "撤销用于终止原有信任。"
+      },
+      {
+        "id": "cryptography.chapter.lifecycle.3",
+        "page": 13,
+        "quote": "– Contains {name, public-key} entries.",
+        "difficulty": 1,
+        "zh": "可信公钥目录中通常保存哪一对信息？",
+        "en": "Which pair is stored in a trusted public-key directory?",
+        "options": [
+          "Name + public key",
+          "Name + private key",
+          "Password + plaintext"
+        ],
+        "explanation": "目录维护身份与公钥的绑定。"
+      },
+      {
+        "id": "cryptography.chapter.lifecycle.4",
+        "page": 13,
+        "quote": "– Participants register securely with directory.",
+        "difficulty": 1,
+        "zh": "用户向可信目录登记时有什么要求？",
+        "en": "How should a user register with a trusted directory?",
+        "options": [
+          "Secure registration",
+          "Anonymous overwrite",
+          "Public private-key upload"
+        ],
+        "explanation": "安全注册有助于保持身份绑定正确。"
+      },
+      {
+        "id": "cryptography.chapter.lifecycle.5",
+        "page": 13,
+        "quote": "– Participants can replace key at any time.",
+        "difficulty": 1,
+        "zh": "目录应支持参与者做哪项维护？",
+        "en": "What maintenance can a participant perform?",
+        "options": [
+          "Replace own key",
+          "Edit all users",
+          "Reveal private keys"
+        ],
+        "explanation": "密钥轮换需要更新原有目录项。"
+      },
+      {
+        "id": "cryptography.chapter.lifecycle.6",
+        "page": 6,
+        "quote": "• Distribution of keys",
+        "difficulty": 2,
+        "zh": "从分发到停用，概括密钥管理环节。",
+        "en": "Summarize key management from distribution to retirement.",
+        "options": [],
+        "explanation": "安全分发或建立密钥；受保护的存储；到期或停用时撤销"
+      },
+      {
+        "id": "cryptography.chapter.lifecycle.7",
+        "page": 13,
+        "quote": "• Can obtain greater security by registering keys with a public directory.",
+        "difficulty": 3,
+        "zh": "可信公钥目录如何维护身份与公钥的关系？",
+        "en": "How does a trusted directory maintain identity-to-key bindings?",
+        "options": [],
+        "explanation": "登记身份与公钥；注册过程应受保护；允许合法更新"
+      }
+    ]
+  },
+  "Block4.pdf": {
+    "parent": "cryptography.chapter.lifecycle",
+    "id": "cryptography.chapter.tls",
+    "title": "TLS 会话",
+    "en": "TLS sessions",
+    "items": [
+      {
+        "id": "cryptography.chapter.tls.1",
+        "page": 9,
+        "quote": "• TLS runs over the Transmission Control Protocol (TCP).",
+        "difficulty": 1,
+        "zh": "课件所示 TLS 协议栈中，下层传输协议是什么？",
+        "en": "Which transport underlies the TLS stack shown?",
+        "options": [
+          "TCP",
+          "HTTP",
+          "SMTP"
+        ],
+        "explanation": "图示 TLS 位于 TCP 上层。"
+      },
+      {
+        "id": "cryptography.chapter.tls.2",
+        "page": 13,
+        "quote": "• Sessions are created by the Handshake Protocol.",
+        "difficulty": 1,
+        "zh": "讲义中负责建立 TLS 会话的协议是？",
+        "en": "Which protocol establishes a TLS session here?",
+        "options": [
+          "Handshake",
+          "Alert",
+          "HTTP"
+        ],
+        "explanation": "握手阶段协商会话相关参数。"
+      },
+      {
+        "id": "cryptography.chapter.tls.3",
+        "page": 12,
+        "quote": "peer-to-peer and transient). Every connection is associated with one session.",
+        "difficulty": 1,
+        "zh": "按课件模型，一条 TLS 连接关联几个会话？",
+        "en": "How many sessions is one connection associated with?",
+        "options": [
+          "1",
+          "2",
+          "0"
+        ],
+        "explanation": "每个连接关联一个会话。"
+      },
+      {
+        "id": "cryptography.chapter.tls.4",
+        "page": 13,
+        "quote": "among multiple connections.",
+        "difficulty": 1,
+        "zh": "一个会话的安全参数可由什么共享？",
+        "en": "What may share a session's security parameters?",
+        "options": [
+          "Multiple connections",
+          "All unrelated servers",
+          "No connection"
+        ],
+        "explanation": "会话可以跨相关连接复用参数。"
+      },
+      {
+        "id": "cryptography.chapter.tls.5",
+        "page": 14,
+        "quote": "• Peer certificate (X509.v3) – authentication; to create trust",
+        "difficulty": 1,
+        "zh": "会话状态中的对端证书用于什么？",
+        "en": "What purpose does the peer certificate serve?",
+        "options": [
+          "Authentication",
+          "Compression",
+          "Packet routing"
+        ],
+        "explanation": "对端证书支持身份认证。"
+      },
+      {
+        "id": "cryptography.chapter.tls.6",
+        "page": 13,
+        "quote": "• A session in TLS is an association between a client and a server.",
+        "difficulty": 2,
+        "zh": "区分 TLS 会话与连接。",
+        "en": "Distinguish a TLS session from a connection.",
+        "options": [],
+        "explanation": "会话表示客户与服务器的关联；会话包含协商的安全参数；多个连接可共享会话参数"
+      },
+      {
+        "id": "cryptography.chapter.tls.7",
+        "page": 16,
+        "quote": "– a session ID: a unique identifier for the session;",
+        "difficulty": 2,
+        "zh": "按讲义的握手示例，说明会话标识与随机数各自的目的。",
+        "en": "What are the roles of a session ID and nonce in the example?",
+        "options": [],
+        "explanation": "会话标识区分会话；随机数用于提供新鲜性"
+      }
+    ]
+  }
+}

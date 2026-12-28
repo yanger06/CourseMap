@@ -1,0 +1,261 @@
+[
+  {
+    "id": "db.functional_dependency",
+    "title": "函数依赖",
+    "domain": "database",
+    "aliases": [
+      "函数依赖",
+      "functional dependency",
+      "functional dependencies"
+    ],
+    "scoped_aliases": [
+      "FD"
+    ],
+    "course_ids": [
+      "database"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "db.er",
+    "title": "实体关系图",
+    "domain": "database",
+    "aliases": [
+      "实体关系图",
+      "ER model",
+      "ER 模型",
+      "ER模型",
+      "ER diagram",
+      "entity relationship diagram",
+      "entity relationship model",
+      "ER modelling",
+      "ER modeling",
+      "实体关系模型"
+    ],
+    "scoped_aliases": [
+      "ER"
+    ],
+    "course_ids": [
+      "database"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "db.3nf",
+    "title": "第三范式",
+    "domain": "database",
+    "aliases": [
+      "第三范式",
+      "3NF",
+      "third normal form"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "database"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "db.left_join",
+    "title": "左外连接",
+    "domain": "database",
+    "aliases": [
+      "左外连接",
+      "LEFT JOIN",
+      "LEFT OUTER JOIN",
+      "左连接"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "database"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "db.normalization",
+    "title": "规范化",
+    "domain": "database",
+    "aliases": [
+      "规范化",
+      "normalization",
+      "normalisation"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "database"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "os.deadlock",
+    "title": "死锁",
+    "domain": "os",
+    "aliases": [
+      "死锁",
+      "deadlock",
+      "deadlocks"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "os"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "embedded.stm32",
+    "title": "STM32",
+    "domain": "embedded",
+    "aliases": [
+      "STM32"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "embedded"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "embedded.gpio",
+    "title": "GPIO",
+    "domain": "embedded",
+    "aliases": [
+      "GPIO",
+      "通用输入输出",
+      "general purpose input output"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "embedded"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "embedded.spi",
+    "title": "SPI",
+    "domain": "embedded",
+    "aliases": [
+      "SPI",
+      "串行外设接口",
+      "serial peripheral interface"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "embedded"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "embedded.i2c",
+    "title": "I2C",
+    "domain": "embedded",
+    "aliases": [
+      "I2C",
+      "集成电路总线",
+      "inter integrated circuit"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "embedded"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "embedded.usart",
+    "title": "USART",
+    "domain": "embedded",
+    "aliases": [
+      "USART",
+      "串口"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "embedded"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "embedded.pwm",
+    "title": "PWM",
+    "domain": "embedded",
+    "aliases": [
+      "PWM",
+      "脉宽调制",
+      "pulse width modulation"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "embedded"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "embedded.dma",
+    "title": "DMA",
+    "domain": "embedded",
+    "aliases": [
+      "DMA",
+      "直接内存访问",
+      "direct memory access"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "embedded"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "cloud.virtualization",
+    "title": "虚拟化",
+    "domain": "cloud",
+    "aliases": [
+      "虚拟化",
+      "virtualization",
+      "virtualisation"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "cloud"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "cloud.hadoop",
+    "title": "Hadoop",
+    "domain": "cloud",
+    "aliases": [
+      "Hadoop"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "cloud"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "cloud.mapreduce",
+    "title": "MapReduce",
+    "domain": "cloud",
+    "aliases": [
+      "MapReduce",
+      "Map Reduce"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "cloud"
+    ],
+    "has_rubric": false
+  },
+  {
+    "id": "cloud.cuda",
+    "title": "CUDA",
+    "domain": "cloud",
+    "aliases": [
+      "CUDA"
+    ],
+    "scoped_aliases": [],
+    "course_ids": [
+      "cloud"
+    ],
+    "has_rubric": false
+  }
+]

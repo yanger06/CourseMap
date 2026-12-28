@@ -1,0 +1,1030 @@
+{
+  "W1.1_CBU5201.pdf": {
+    "parent": null,
+    "id": "ml.chapter.data",
+    "title": "数据与建模",
+    "en": "Data and models",
+    "items": [
+      {
+        "id": "ml.chapter.data.1",
+        "page": 6,
+        "quote": "Data is the materialisation of an observation or a measurement.",
+        "difficulty": 1,
+        "zh": "讲义把数据描述为哪类活动的结果？",
+        "en": "What gives rise to data here?",
+        "options": [
+          "Observation",
+          "Compilation",
+          "Scheduling"
+        ],
+        "explanation": "数据是观察或测量的具体记录。"
+      },
+      {
+        "id": "ml.chapter.data.2",
+        "page": 6,
+        "quote": "Body mass [g]",
+        "difficulty": 1,
+        "zh": "表中体重的计量单位是什么？",
+        "en": "What is the unit of body mass in this example?",
+        "options": [
+          "g",
+          "bpm",
+          "Hz"
+        ],
+        "explanation": "列标题以 g 表示克。"
+      },
+      {
+        "id": "ml.chapter.data.3",
+        "page": 18,
+        "quote": "deployment. Hence, in addition to building a model, we need to check it",
+        "difficulty": 1,
+        "zh": "训练后为什么需要检验模型？",
+        "en": "Why check a model after training?",
+        "options": [
+          "Assess deployment performance",
+          "Increase rows",
+          "Remove all attributes"
+        ],
+        "explanation": "最终目标是实际使用时有效。"
+      },
+      {
+        "id": "ml.chapter.data.4",
+        "page": 18,
+        "quote": "Training: A model is created using data and a quality metric. We",
+        "difficulty": 2,
+        "zh": "说明训练与评估的不同用途。",
+        "en": "Distinguish training from evaluation.",
+        "options": [],
+        "explanation": "训练用样本建立模型；评估检查模型在部署场景下的表现"
+      }
+    ]
+  },
+  "W1.2_Regression_1.pdf": {
+    "parent": "ml.chapter.data",
+    "id": "ml.chapter.regression",
+    "title": "回归与损失",
+    "en": "Regression loss",
+    "items": [
+      {
+        "id": "ml.chapter.regression.1",
+        "page": 9,
+        "quote": "Predict the energy consumption of a household, given the location",
+        "difficulty": 1,
+        "zh": "预测家庭用电量属于什么任务？",
+        "en": "What kind of task predicts household energy consumption?",
+        "options": [
+          "Regression",
+          "Clustering",
+          "Sorting"
+        ],
+        "explanation": "目标是连续数值。"
+      },
+      {
+        "id": "ml.chapter.regression.2",
+        "page": 14,
+        "quote": "Two quality metrics based on the squared error are the sum of squared  \nerrors (SSE) and the mean squared error (MSE), which can be  computed",
+        "difficulty": 1,
+        "zh": "SSE 对误差平方进行什么运算？",
+        "en": "How does SSE combine squared errors?",
+        "options": [
+          "Sum",
+          "Median",
+          "Maximum"
+        ],
+        "explanation": "SSE 对各样本误差的平方求和。"
+      },
+      {
+        "id": "ml.chapter.regression.3",
+        "page": 14,
+        "quote": "errors (SSE) and the mean squared error (MSE), which can be  computed",
+        "difficulty": 2,
+        "zh": "四个样本的 SSE 为 20，MSE 为多少？",
+        "en": "Four samples have SSE 20. What is MSE?",
+        "options": [
+          "5",
+          "20",
+          "80"
+        ],
+        "explanation": "MSE 为 SSE 除以样本数。"
+      },
+      {
+        "id": "ml.chapter.regression.4",
+        "page": 14,
+        "quote": "Two quality metrics based on the squared error are the sum of squared",
+        "difficulty": 2,
+        "zh": "解释 SSE 和 MSE 的区别及联系。",
+        "en": "Relate SSE to MSE.",
+        "options": [],
+        "explanation": "都使用预测误差的平方；SSE 求和；MSE 为总和除以样本数"
+      }
+    ]
+  },
+  "W1.3_Regression_2.pdf": {
+    "parent": "ml.chapter.regression",
+    "id": "ml.chapter.multivariate",
+    "title": "多元回归",
+    "en": "Multiple regression",
+    "items": [
+      {
+        "id": "ml.chapter.multivariate.1",
+        "page": 3,
+        "quote": "Using vector notation, predictors can be packed together into a vector:",
+        "difficulty": 1,
+        "zh": "如何统一表示一个样本的多个预测变量？",
+        "en": "How are predictors of one sample packed together?",
+        "options": [
+          "Vector",
+          "Label only",
+          "Single bit"
+        ],
+        "explanation": "向量中的不同分量表示各预测变量。"
+      },
+      {
+        "id": "ml.chapter.multivariate.2",
+        "page": 3,
+        "quote": "number of predictors. The constant 1 is prepended for convenience.",
+        "difficulty": 2,
+        "zh": "向量前补常数 1 可方便表示哪一项？",
+        "en": "What can a leading constant 1 represent?",
+        "options": [
+          "Intercept",
+          "Sample size",
+          "Loss"
+        ],
+        "explanation": "常数乘对应权重即截距。"
+      },
+      {
+        "id": "ml.chapter.multivariate.3",
+        "page": 14,
+        "quote": "We talk about the degrees of freedom or the complexity of a model to",
+        "difficulty": 1,
+        "zh": "课件用哪个概念描述模型可生成形状的丰富程度？",
+        "en": "What describes a model's ability to generate different shapes?",
+        "options": [
+          "Flexibility",
+          "File size",
+          "Sample ID"
+        ],
+        "explanation": "自由度和复杂度与模型灵活性相关。"
+      }
+    ]
+  },
+  "W1.4_Methodology.pdf": {
+    "parent": "ml.chapter.regression",
+    "id": "ml.chapter.testing",
+    "title": "测试与优化",
+    "en": "Testing and optimization",
+    "items": [
+      {
+        "id": "ml.chapter.testing.1",
+        "page": 9,
+        "quote": "Instead we use a subset of data, the test dataset, to compute the test",
+        "difficulty": 1,
+        "zh": "估计部署表现用哪份数据？",
+        "en": "Which subset estimates deployment performance?",
+        "options": [
+          "Test set",
+          "Parameters",
+          "Training labels only"
+        ],
+        "explanation": "留出的测试集用于估计部署效果。"
+      },
+      {
+        "id": "ml.chapter.testing.2",
+        "page": 25,
+        "quote": "Local optima (model with the lowest error within a region).",
+        "difficulty": 1,
+        "zh": "仅在某一区域内误差最低称为什么？",
+        "en": "Which optimum minimizes error within a region?",
+        "options": [
+          "Local optimum",
+          "Global guarantee",
+          "Median"
+        ],
+        "explanation": "局部最优不保证是全局最低。"
+      },
+      {
+        "id": "ml.chapter.testing.3",
+        "page": 32,
+        "quote": "called brute-force or exhaustive search. Simple, but often impractical.",
+        "difficulty": 1,
+        "zh": "逐个评估所有候选模型属于什么搜索？",
+        "en": "What evaluates every candidate?",
+        "options": [
+          "Exhaustive search",
+          "Random sampling",
+          "Early stopping"
+        ],
+        "explanation": "穷举法可能面临巨大计算开销。"
+      },
+      {
+        "id": "ml.chapter.testing.4",
+        "page": 25,
+        "quote": "Local optima (model with the lowest error within a region).",
+        "difficulty": 2,
+        "zh": "比较优化中的局部最优和全局最优。",
+        "en": "Compare local and global optima.",
+        "options": [],
+        "explanation": "局部最优针对一个邻域；全局最优针对全部候选；局部最优不保证全局最优"
+      }
+    ]
+  },
+  "W2.1_CBU5201.pdf": {
+    "parent": "ml.chapter.data",
+    "id": "ml.chapter.classification",
+    "title": "分类基础",
+    "en": "Classification",
+    "items": [
+      {
+        "id": "ml.chapter.classification.1",
+        "page": 8,
+        "quote": "The pair (xi,yi) can be read as ”sample i belongs to class yi”, or",
+        "difficulty": 1,
+        "zh": "分类任务中 y 通常表示什么？",
+        "en": "What does y usually represent in classification?",
+        "options": [
+          "Class label",
+          "Row index",
+          "Learning rate"
+        ],
+        "explanation": "y 表示样本所属类别。"
+      },
+      {
+        "id": "ml.chapter.classification.2",
+        "page": 11,
+        "quote": "categorical variables.",
+        "difficulty": 2,
+        "zh": "给无序类别编码为数字后，能否默认数字差代表类别距离？",
+        "en": "Do arbitrary category codes imply meaningful distances?",
+        "options": [
+          "No",
+          "Always",
+          "Only for even codes"
+        ],
+        "explanation": "数值编码不自动赋予类别距离。"
+      },
+      {
+        "id": "ml.chapter.classification.3",
+        "page": 15,
+        "quote": "classiﬁers, we use data to deﬁne their decision regions.",
+        "difficulty": 1,
+        "zh": "分类器将输入空间划分成什么？",
+        "en": "What partitions does a classifier learn?",
+        "options": [
+          "Decision regions",
+          "Storage blocks",
+          "Epochs"
+        ],
+        "explanation": "不同决策区域对应不同预测类别。"
+      }
+    ]
+  },
+  "W2.2_CBU5201.pdf": {
+    "parent": "ml.chapter.classification",
+    "id": "ml.chapter.logistic",
+    "title": "逻辑模型",
+    "en": "Logistic model",
+    "items": [
+      {
+        "id": "ml.chapter.logistic.1",
+        "page": 7,
+        "quote": "If wT xi = 0 (xi is on the boundary), p(xi) = 0.5.",
+        "difficulty": 1,
+        "zh": "位于逻辑模型分界线上时预测概率是多少？",
+        "en": "What probability corresponds to a boundary point?",
+        "options": [
+          "0.5",
+          "0",
+          "1"
+        ],
+        "explanation": "线性得分为零时逻辑函数返回 0.5。"
+      },
+      {
+        "id": "ml.chapter.logistic.2",
+        "page": 7,
+        "quote": "If wT xi > 0 (xi is in the o region), p(xi) →1 as we move away",
+        "difficulty": 2,
+        "zh": "线性得分趋于正无穷时，逻辑函数趋近于多少？",
+        "en": "What is the logistic limit as the score grows positive without bound?",
+        "options": [
+          "1",
+          "0",
+          "0.5"
+        ],
+        "explanation": "正向得分增大时概率趋向 1。"
+      },
+      {
+        "id": "ml.chapter.logistic.3",
+        "page": 6,
+        "quote": "If we set d = wT xi in the logistic function, we get:",
+        "difficulty": 1,
+        "zh": "把线性得分映射成概率的是哪类函数？",
+        "en": "Which function maps the linear score to a probability here?",
+        "options": [
+          "Logistic",
+          "Identity",
+          "Absolute value"
+        ],
+        "explanation": "逻辑函数将实数映射到 0 和 1 之间。"
+      }
+    ]
+  },
+  "W2.3_CBU5201.pdf": {
+    "parent": "ml.chapter.classification",
+    "id": "ml.chapter.bayes",
+    "title": "类条件概率",
+    "en": "Class densities",
+    "items": [
+      {
+        "id": "ml.chapter.bayes.1",
+        "page": 10,
+        "quote": "In 1/4 of the o samples, x = a and in 3/4 x = b.",
+        "difficulty": 2,
+        "zh": "某类中 x=a 的比例为 1/4，100 个该类样本预计多少个取 a？",
+        "en": "At a rate of 1/4, how many of 100 samples are expected to have x=a?",
+        "options": [
+          "25",
+          "50",
+          "75"
+        ],
+        "explanation": "100 乘以四分之一等于 25。"
+      },
+      {
+        "id": "ml.chapter.bayes.2",
+        "page": 10,
+        "quote": "how frequently a value of x appears within each class?",
+        "difficulty": 1,
+        "zh": "已知类别后观察 x 的分布，表示哪种概率？",
+        "en": "Which probability describes x given a class y?",
+        "options": [
+          "P(x given y)",
+          "P(y given x)",
+          "P(y)"
+        ],
+        "explanation": "类别作为条件时考察的是类条件分布。"
+      },
+      {
+        "id": "ml.chapter.bayes.3",
+        "page": 10,
+        "quote": "In 1/4 of the o samples, x = a and in 3/4 x = b.",
+        "difficulty": 2,
+        "zh": "某类中 a 和 b 的占比分别为 1/4、3/4，b 是 a 的多少倍？",
+        "en": "What is the ratio of 3/4 to 1/4?",
+        "options": [
+          "3",
+          "4",
+          "2"
+        ],
+        "explanation": "同类内两者频率相除得到 3。"
+      }
+    ]
+  },
+  "W2.4_CBU5201.pdf": {
+    "parent": "ml.chapter.classification",
+    "id": "ml.chapter.metrics",
+    "title": "分类评估",
+    "en": "Classification metrics",
+    "items": [
+      {
+        "id": "ml.chapter.metrics.1",
+        "page": 3,
+        "quote": "Accuracy: Proportion of correctly classiﬁed samples.",
+        "difficulty": 2,
+        "zh": "100 个样本有 93 个预测正确，准确率是？",
+        "en": "93 of 100 predictions are correct. What is accuracy?",
+        "options": [
+          "93%",
+          "7%",
+          "50%"
+        ],
+        "explanation": "准确率为正确预测数除以总数。"
+      },
+      {
+        "id": "ml.chapter.metrics.2",
+        "page": 6,
+        "quote": "A classiﬁer that follows this strategy will minimise the expected cost,",
+        "difficulty": 2,
+        "zh": "误分类代价不等时应优先最小化什么？",
+        "en": "What should be minimized under unequal error costs?",
+        "options": [
+          "Expected cost",
+          "Label count",
+          "Dataset size"
+        ],
+        "explanation": "不同错误的损失需要加权考虑。"
+      },
+      {
+        "id": "ml.chapter.metrics.3",
+        "page": 14,
+        "quote": "Precision = 10/21 = 0.48",
+        "difficulty": 2,
+        "zh": "21 个预测正例中命中 10 个，精确率约为多少？",
+        "en": "10 of 21 positive predictions are correct. What is precision?",
+        "options": [
+          "0.48",
+          "0.83",
+          "0.95"
+        ],
+        "explanation": "精确率为 10/21。"
+      },
+      {
+        "id": "ml.chapter.metrics.4",
+        "page": 14,
+        "quote": "Sensitivity = 10/12 = 0.83",
+        "difficulty": 3,
+        "zh": "用讲义示例解释灵敏度与精确率分母的区别。",
+        "en": "Explain the sensitivity and precision denominators in this example.",
+        "options": [],
+        "explanation": "灵敏度分母为实际正例数 12；精确率分母为预测正例数 21；二者分子都是命中数 10"
+      }
+    ]
+  },
+  "W3.1_CBU5201.pdf": {
+    "parent": "ml.chapter.data",
+    "id": "ml.chapter.pipeline",
+    "title": "特征流水线",
+    "en": "Feature pipelines",
+    "items": [
+      {
+        "id": "ml.chapter.pipeline.1",
+        "page": 6,
+        "quote": "The term pipeline describes a sequence of operations. A (supervised)",
+        "difficulty": 1,
+        "zh": "机器学习流水线由什么构成？",
+        "en": "What constitutes a pipeline?",
+        "options": [
+          "Ordered operations",
+          "One constant",
+          "Only labels"
+        ],
+        "explanation": "按顺序组合处理步骤。"
+      },
+      {
+        "id": "ml.chapter.pipeline.2",
+        "page": 7,
+        "quote": "Consider a collection of RGB (red, green and blue) photos of setosa and",
+        "difficulty": 1,
+        "zh": "单个 RGB 像素有几个颜色通道？",
+        "en": "How many color channels are in an RGB pixel?",
+        "options": [
+          "3",
+          "2",
+          "1"
+        ],
+        "explanation": "对应红绿蓝三个分量。"
+      },
+      {
+        "id": "ml.chapter.pipeline.3",
+        "page": 22,
+        "quote": "corresponds to the distance between the sample and a centre (×).",
+        "difficulty": 1,
+        "zh": "示例中变换后的属性是什么？",
+        "en": "What features are constructed in this example?",
+        "options": [
+          "Distances to centers",
+          "Sample IDs",
+          "Label names"
+        ],
+        "explanation": "新空间使用样本到中心的距离。"
+      }
+    ]
+  },
+  "W3.2_CBU5201.pdf": {
+    "parent": "ml.chapter.pipeline",
+    "id": "ml.chapter.layers",
+    "title": "神经网络层",
+    "en": "Network layers",
+    "items": [
+      {
+        "id": "ml.chapter.layers.1",
+        "page": 12,
+        "quote": "perceptron within a layer produces a separate output.",
+        "difficulty": 1,
+        "zh": "同层 5 个感知机各给一个值，输出维数是？",
+        "en": "What is the output size for five perceptrons?",
+        "options": [
+          "5",
+          "1",
+          "25"
+        ],
+        "explanation": "各感知机分别输出一个值。"
+      },
+      {
+        "id": "ml.chapter.layers.2",
+        "page": 12,
+        "quote": "A layer consisting of L perceptrons and K inputs has L×(K +1) weights.",
+        "difficulty": 2,
+        "zh": "3 个输入、4 个感知机，包含偏置一共多少个参数？",
+        "en": "How many parameters for 3 inputs and 4 perceptrons with biases?",
+        "options": [
+          "16",
+          "12",
+          "7"
+        ],
+        "explanation": "4×(3+1)=16。"
+      },
+      {
+        "id": "ml.chapter.layers.3",
+        "page": 13,
+        "quote": "The input layer is the predictor vector, hidden layers produce internal  \nfeatures and the output layer produces the prediction.",
+        "difficulty": 1,
+        "zh": "哪层产生内部特征？",
+        "en": "Which layers generate internal features?",
+        "options": [
+          "Hidden layers",
+          "Input vector",
+          "Labels"
+        ],
+        "explanation": "隐藏层形成中间表示。"
+      },
+      {
+        "id": "ml.chapter.layers.4",
+        "page": 13,
+        "quote": "features and the output layer produces the prediction.",
+        "difficulty": 2,
+        "zh": "描述输入层、隐藏层和输出层的作用。",
+        "en": "Describe the roles of input, hidden and output layers.",
+        "options": [],
+        "explanation": "输入层接收预测变量；隐藏层产生中间特征；输出层生成预测"
+      }
+    ]
+  },
+  "W3.3_CBU5201.pdf": {
+    "parent": "ml.chapter.layers",
+    "id": "ml.chapter.training",
+    "title": "神经网络训练",
+    "en": "Training networks",
+    "items": [
+      {
+        "id": "ml.chapter.training.1",
+        "page": 3,
+        "quote": "The transformation stage produces derived features.",
+        "difficulty": 1,
+        "zh": "变换阶段生成什么？",
+        "en": "What does the transformation stage produce?",
+        "options": [
+          "Derived features",
+          "Class names",
+          "Logs only"
+        ],
+        "explanation": "变换产生供模型使用的派生特征。"
+      },
+      {
+        "id": "ml.chapter.training.2",
+        "page": 6,
+        "quote": "an optimisation method.",
+        "difficulty": 1,
+        "zh": "已有模型和损失函数，训练还需要什么？",
+        "en": "Besides a model and loss, what does training need?",
+        "options": [
+          "Optimization method",
+          "Display",
+          "Filename"
+        ],
+        "explanation": "优化方法用于寻找合适参数。"
+      },
+      {
+        "id": "ml.chapter.training.3",
+        "page": 12,
+        "quote": "attributes associated to a regular grid deﬁning a spatial relationship.",
+        "difficulty": 1,
+        "zh": "图像与时间序列在课件中都被视为哪类数据？",
+        "en": "How does the slide represent images and time series?",
+        "options": [
+          "Grid data",
+          "Unordered names",
+          "Class labels"
+        ],
+        "explanation": "数据点具有规则的空间或时间排列。"
+      }
+    ]
+  },
+  "W3.4_CBU5201.pdf": {
+    "parent": "ml.chapter.data",
+    "id": "ml.chapter.unsupervised",
+    "title": "无监督学习",
+    "en": "Unsupervised learning",
+    "items": [
+      {
+        "id": "ml.chapter.unsupervised.1",
+        "page": 6,
+        "quote": "In supervised learning, we designate one attribute as a label and treat",
+        "difficulty": 1,
+        "zh": "哪类学习显式指定标签？",
+        "en": "Which approach designates a label?",
+        "options": [
+          "Supervised",
+          "Unsupervised",
+          "Clustering only"
+        ],
+        "explanation": "监督学习利用标签训练预测器。"
+      },
+      {
+        "id": "ml.chapter.unsupervised.2",
+        "page": 9,
+        "quote": "in the form of prototypes samples.",
+        "difficulty": 1,
+        "zh": "用几个代表性样本概括人群，使用什么表示？",
+        "en": "What can summarize a population with representative samples?",
+        "options": [
+          "Prototypes",
+          "File names",
+          "Learning rates"
+        ],
+        "explanation": "原型样本可用于概括人群特征。"
+      },
+      {
+        "id": "ml.chapter.unsupervised.3",
+        "page": 12,
+        "quote": "A probability density is also useful to identify anomalies, i.e. samples",
+        "difficulty": 1,
+        "zh": "概率密度特别低的区域可用于发现什么？",
+        "en": "What can low-density regions help identify?",
+        "options": [
+          "Anomalies",
+          "File size",
+          "Epoch count"
+        ],
+        "explanation": "低密度样本可能是异常点。"
+      }
+    ]
+  },
+  "W4.1_CBU5201.pdf": {
+    "parent": "ml.chapter.unsupervised",
+    "id": "ml.chapter.dbscan",
+    "title": "密度与层次聚类",
+    "en": "DBSCAN and hierarchy",
+    "items": [
+      {
+        "id": "ml.chapter.dbscan.1",
+        "page": 6,
+        "quote": "DBSCAN deﬁnes two quantities, a radius r and a threshold t. A density",
+        "difficulty": 1,
+        "zh": "DBSCAN 中决定邻域范围的量是？",
+        "en": "What sets neighborhood extent in DBSCAN?",
+        "options": [
+          "Radius",
+          "Class label",
+          "Epoch"
+        ],
+        "explanation": "半径限定附近样本的搜索范围。"
+      },
+      {
+        "id": "ml.chapter.dbscan.2",
+        "page": 7,
+        "quote": "connected. Connected core samples form the backbone of a cluster.",
+        "difficulty": 1,
+        "zh": "哪类点相互连接形成簇的骨架？",
+        "en": "Which connected samples form a cluster backbone?",
+        "options": [
+          "Core",
+          "Outlier",
+          "Border only"
+        ],
+        "explanation": "可达的核心点构成簇的骨架。"
+      },
+      {
+        "id": "ml.chapter.dbscan.3",
+        "page": 11,
+        "quote": "by progressively building clustering arrangements at diﬀerent levels.",
+        "difficulty": 2,
+        "zh": "哪种方法会产生多个层次的聚类结果？",
+        "en": "Which method builds multiple levels of clusters?",
+        "options": [
+          "Hierarchical clustering",
+          "Regression",
+          "Classification"
+        ],
+        "explanation": "层次聚类组织不同粒度的簇。"
+      },
+      {
+        "id": "ml.chapter.dbscan.4",
+        "page": 7,
+        "quote": "Identify core, border and outlier samples.",
+        "difficulty": 3,
+        "zh": "概述 DBSCAN 中不同样本类型与核心点的作用。",
+        "en": "Name the DBSCAN sample types and the role of core points.",
+        "options": [],
+        "explanation": "区分核心点、边界点与离群点；相邻核心点连接形成簇的骨架"
+      }
+    ]
+  },
+  "W4.2_CBU5201.pdf": {
+    "parent": "ml.chapter.data",
+    "id": "ml.chapter.gaussian",
+    "title": "高斯分布",
+    "en": "Gaussian models",
+    "items": [
+      {
+        "id": "ml.chapter.gaussian.1",
+        "page": 18,
+        "quote": "parameters µ and σ describing its location and width.",
+        "difficulty": 1,
+        "zh": "一维高斯分布用几个参数描述位置和宽度？",
+        "en": "How many parameters describe a univariate Gaussian?",
+        "options": [
+          "2",
+          "3",
+          "4"
+        ],
+        "explanation": "均值和标准差描述位置与宽度。"
+      },
+      {
+        "id": "ml.chapter.gaussian.2",
+        "page": 18,
+        "quote": "µ is known as the mean and",
+        "difficulty": 1,
+        "zh": "高斯分布的位置由什么参数描述？",
+        "en": "Which parameter locates a Gaussian?",
+        "options": [
+          "μ",
+          "σ",
+          "Sample count"
+        ],
+        "explanation": "μ 表示分布均值。"
+      },
+      {
+        "id": "ml.chapter.gaussian.3",
+        "page": 18,
+        "quote": "The Gaussian or normal distribution N(µ,σ) is deﬁned by two",
+        "difficulty": 1,
+        "zh": "Gaussian distribution 的另一名称是什么？",
+        "en": "What is another name for a Gaussian distribution?",
+        "options": [
+          "Normal",
+          "Uniform",
+          "Poisson"
+        ],
+        "explanation": "高斯分布也叫正态分布。"
+      }
+    ]
+  },
+  "W4.3_CBU5201.pdf": {
+    "parent": "ml.chapter.training",
+    "id": "ml.chapter.deployment",
+    "title": "模型部署",
+    "en": "Model deployment",
+    "items": [
+      {
+        "id": "ml.chapter.deployment.1",
+        "page": 17,
+        "quote": "A computing environment consists of a collection of hardware and  \nsoftware tools that are integrated to work well together.",
+        "difficulty": 1,
+        "zh": "计算环境由哪些部分共同组成？",
+        "en": "What makes up a computing environment?",
+        "options": [
+          "Hardware + software",
+          "Labels only",
+          "Weights only"
+        ],
+        "explanation": "环境包括配合工作的硬件与软件工具。"
+      },
+      {
+        "id": "ml.chapter.deployment.2",
+        "page": 17,
+        "quote": "analyse data. This specialisation can be achieved by including speciﬁc",
+        "difficulty": 1,
+        "zh": "数据科学环境主要面向什么工作？",
+        "en": "What is a data science environment designed for?",
+        "options": [
+          "Data analysis",
+          "Power delivery",
+          "Motor control"
+        ],
+        "explanation": "面向数据处理和分析。"
+      },
+      {
+        "id": "ml.chapter.deployment.3",
+        "page": 20,
+        "quote": "Machine learning models can be embedded in an executable ﬁle (the ﬁnal",
+        "difficulty": 2,
+        "zh": "目标设备只支持可执行文件时，可如何部署模型？",
+        "en": "How can a model reach an executable-only target?",
+        "options": [
+          "Embed it in a binary",
+          "Send a notebook",
+          "Send labels"
+        ],
+        "explanation": "可把模型集成到目标应用的可执行文件中。"
+      },
+      {
+        "id": "ml.chapter.deployment.4",
+        "page": 20,
+        "quote": "target devices will be able to run executable ﬁles only.",
+        "difficulty": 2,
+        "zh": "为何开发环境和部署环境可能需要不同交付形式？",
+        "en": "Why might development and deployment formats differ?",
+        "options": [],
+        "explanation": "开发端可能使用高级解释环境；目标设备可能只支持可执行程序；模型可嵌入最终应用"
+      }
+    ]
+  },
+  "ml.pdf": {
+    "parent": null,
+    "id": "ml.chapter.basics",
+    "title": "机器学习核心示例",
+    "en": "Machine learning examples",
+    "items": [
+      {
+        "id": "ml.chapter.basics.1",
+        "page": 1,
+        "quote": "让离边界最近的样本到边界的距离尽可能大，这就是最大间隔。",
+        "difficulty": 1,
+        "zh": "线性可分时硬间隔 SVM 最大化什么？",
+        "en": "What does hard-margin SVM maximize?",
+        "options": [
+          "Margin",
+          "Training time",
+          "Error count"
+        ],
+        "explanation": "让最近样本离边界尽可能远。"
+      },
+      {
+        "id": "ml.chapter.basics.2",
+        "page": 1,
+        "quote": "进入间隔带，甚至分错类。惩罚系数 C 越大，违反间隔约束的代价越高。",
+        "difficulty": 1,
+        "zh": "增大软间隔惩罚参数 C，违反约束代价怎样变化？",
+        "en": "How does larger C affect violation cost?",
+        "options": [
+          "Increases",
+          "Decreases",
+          "Always zero"
+        ],
+        "explanation": "C 越大，违反约束惩罚越重。"
+      },
+      {
+        "id": "ml.chapter.basics.3",
+        "page": 1,
+        "quote": "核函数计算特征空间中的内积，让 SVM 能在原空间构造非线性边界。",
+        "difficulty": 2,
+        "zh": "核函数计算什么？",
+        "en": "What does a kernel compute here?",
+        "options": [
+          "Feature-space inner product",
+          "Sample count",
+          "Class name"
+        ],
+        "explanation": "核函数计算特征空间中的内积。"
+      },
+      {
+        "id": "ml.chapter.basics.4",
+        "page": 1,
+        "quote": "用训练集拟合标准化参数，再用同一组参数变换验证集和测试集。",
+        "difficulty": 2,
+        "zh": "说明 SVM 标准化参数应该如何拟合与复用。",
+        "en": "How should scaling parameters be fitted and reused for SVM?",
+        "options": [],
+        "explanation": "量纲影响距离；仅用训练集拟合；验证集与测试集复用相同参数"
+      },
+      {
+        "id": "ml.chapter.basics.5",
+        "page": 1,
+        "quote": "硬间隔下，贴着间隔带两侧的样本就是支持向量。软间隔允许部分样本",
+        "difficulty": 2,
+        "zh": "比较硬间隔和软间隔。",
+        "en": "Contrast hard and soft margins.",
+        "options": [],
+        "explanation": "硬间隔要求训练数据可分且不违反间隔；软间隔允许部分违反；用 C 控制惩罚"
+      },
+      {
+        "id": "ml.chapter.basics.6",
+        "page": 2,
+        "quote": "精确率 P 问发出的提醒有几成命中；召回率 R 问实际逾期有几成被发现。",
+        "difficulty": 1,
+        "zh": "想衡量实际逾期被发现的比例，使用哪个指标？",
+        "en": "Which metric measures the fraction of true overdue cases detected?",
+        "options": [
+          "Recall",
+          "Precision",
+          "Specificity"
+        ],
+        "explanation": "召回率以实际正例为分母。"
+      },
+      {
+        "id": "ml.chapter.basics.7",
+        "page": 2,
+        "quote": "二者的调和平均 F1 = 2PR / (P + R)。任一指标很低，F1 都会受影响。",
+        "difficulty": 1,
+        "zh": "精确率与召回率的调和平均是？",
+        "en": "What is the harmonic mean of precision and recall?",
+        "options": [
+          "F1",
+          "MSE",
+          "SSE"
+        ],
+        "explanation": "F1 综合精确率和召回率。"
+      },
+      {
+        "id": "ml.chapter.basics.8",
+        "page": 2,
+        "quote": "本例若把所有借单都预测为按时，准确率有 90%，却漏掉全部逾期单。",
+        "difficulty": 2,
+        "zh": "正例存在却全部预测为负时，召回率是多少？",
+        "en": "If all cases are predicted negative despite positives, what is recall?",
+        "options": [
+          "0",
+          "0.5",
+          "1"
+        ],
+        "explanation": "没有命中任何正例。"
+      },
+      {
+        "id": "ml.chapter.basics.9",
+        "page": 2,
+        "quote": "降低分类阈值会把更多借单标为正类，往往能减少漏报，也可能增加误报。",
+        "difficulty": 1,
+        "zh": "下调二分类阈值可能带来哪些变化？",
+        "en": "What may happen when a classification threshold is lowered?",
+        "options": [],
+        "explanation": "更多样本被预测为正；漏报可能减少；误报可能增加"
+      },
+      {
+        "id": "ml.chapter.basics.10",
+        "page": 3,
+        "quote": "表现较差。训练分数持续上升、验证分数开始下降，是一个典型信号。",
+        "difficulty": 1,
+        "zh": "训练分升高而验证分下降通常提示什么？",
+        "en": "Rising training scores with falling validation scores suggest what?",
+        "options": [
+          "Overfitting",
+          "Perfect prediction",
+          "Missing labels"
+        ],
+        "explanation": "模型可能拟合了训练数据中的偶然波动。"
+      },
+      {
+        "id": "ml.chapter.basics.11",
+        "page": 3,
+        "quote": "先留出最终测试集。把其余样本分成 K 折，每轮用一折验证，其余折训练。",
+        "difficulty": 2,
+        "zh": "标准五折交叉验证每轮用几折训练？",
+        "en": "How many folds train each round of five-fold CV?",
+        "options": [
+          "4",
+          "1",
+          "5"
+        ],
+        "explanation": "留一折验证，其余四折训练。"
+      },
+      {
+        "id": "ml.chapter.basics.12",
+        "page": 3,
+        "quote": "先用全体样本的均值填补缺失会让验证信息进入训练，造成数据泄漏。",
+        "difficulty": 3,
+        "zh": "为什么填补缺失的均值要在每个训练折内计算？",
+        "en": "Why fit imputation separately in each training fold?",
+        "options": [],
+        "explanation": "全体样本均值包含验证信息；这会造成泄漏；每轮只使用训练折拟合"
+      },
+      {
+        "id": "ml.chapter.basics.13",
+        "page": 3,
+        "quote": "先留出最终测试集。把其余样本分成 K 折，每轮用一折验证，其余折训练。",
+        "difficulty": 1,
+        "zh": "如何在交叉验证后使用最终测试集？",
+        "en": "How should the final test set be used after CV?",
+        "options": [],
+        "explanation": "先独立留出测试集；用非测试数据调参与重训；最后评估泛化能力"
+      },
+      {
+        "id": "ml.chapter.basics.14",
+        "page": 4,
+        "quote": "梯度描述参数变化时损失如何变化。沿负梯度方向迈一小步可降低损失。",
+        "difficulty": 2,
+        "zh": "梯度下降沿哪个方向做小步更新？",
+        "en": "Which direction does gradient descent follow?",
+        "options": [
+          "Negative gradient",
+          "Positive gradient",
+          "Always positive"
+        ],
+        "explanation": "沿负梯度方向小步移动可降低损失。"
+      },
+      {
+        "id": "ml.chapter.basics.15",
+        "page": 4,
+        "quote": "在 w = 1 时梯度为 -16。取学习率 0.1，新斜率为 1 - 0.1 × (-16) = 2.6。",
+        "difficulty": 2,
+        "zh": "w=1、梯度=-16、学习率=0.1，更新后是多少？",
+        "en": "Update w=1 with gradient -16 and rate 0.1.",
+        "options": [
+          "2.6",
+          "-0.6",
+          "1.6"
+        ],
+        "explanation": "1−0.1×(−16)=2.6。"
+      },
+      {
+        "id": "ml.chapter.basics.16",
+        "page": 4,
+        "quote": "学习率过小，损失下降缓慢；过大则可能反复越过最低点甚至发散。",
+        "difficulty": 3,
+        "zh": "解释学习率过大和过小的后果。",
+        "en": "Explain learning rates that are too large or too small.",
+        "options": [],
+        "explanation": "过小收敛慢；过大可能震荡或发散；可监控损失曲线"
+      }
+    ]
+  }
+}

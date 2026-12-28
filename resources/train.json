@@ -1,0 +1,18 @@
+{
+  "python.collections": ["按键值对存储和查找记录", "选择合适的容器维护唯一元素", "维护有序序列和映射表", "用哈希表统计单词出现次数", "use hash maps to count words", "remove duplicates with a set"],
+  "python.exceptions": ["捕获运行时错误并释放资源", "文件打开失败时处理报错", "捕捉输入转换失败的错误", "抛出自定义异常并记录错误", "handle errors raised by invalid input", "catch errors and close files"],
+  "python.functions": ["惰性读取大文件逐条返回数据", "按需产出数据并节省内存", "逐行遍历大型文件流", "将重复逻辑封装成可复用函数", "lazy evaluation for large files", "iterate over streams in batches"],
+  "sql.ownership": ["仅允许读取当前账号的学习记录", "按用户编号过滤查询结果", "绑定占位符限制跨用户读取", "查询本人的最近十条历史记录", "query records for the signed in user", "filter rows by account id"],
+  "sql.join": ["联结订单表与用户表", "按部门汇总每月员工人数", "跨表统计订单金额", "按客户汇总订单总额", "combine two tables by customer id", "aggregate orders per customer"],
+  "sql.index": ["分析查询执行计划避免全表扫描", "为高频查询建立联合索引", "加速大表的条件过滤", "定位耗时查询瓶颈", "inspect query execution plans", "reduce full table scans"],
+  "sql.transaction": ["转账失败时回滚保证原子性", "保证转账操作的一致性", "解决并发读写的脏读和幻读", "提交失败则回滚全部操作", "roll back failed bank transfers", "prevent dirty reads during concurrent writes"],
+  "sql.normalization": ["拆分冗余字段避免更新异常", "根据函数依赖分解关系表", "消除传递依赖和部分依赖", "消除表中重复存储的字段", "split relations to reduce redundancy", "resolve transitive dependencies"],
+  "http.rest": ["定义资源路径和响应状态码", "规范请求方法和返回状态码", "设计服务端路由与请求参数", "处理客户端请求和响应报文", "design resource endpoints and routes", "return proper status codes"],
+  "http.async": ["防止网络请求阻塞主线程", "网络失败时执行指数退避", "让耗时操作不阻塞界面", "限制网络等待时间和尝试次数", "avoid blocking the event loop", "retry failed requests with backoff"],
+  "ml.svm": ["寻找分隔两类样本的最优超平面", "用间隔最大的分界面分类", "建立软间隔分类边界", "寻找支持向量区分样本", "fit a maximum margin classifier", "learn a separating hyperplane"],
+  "ml.evaluation": ["衡量分类效果与误报漏报", "统计误报率和漏报率", "处理类别不平衡下的指标选择", "计算查准率和查全率", "evaluate precision and recall", "measure false positives and false negatives"],
+  "ml.overfit": ["防止训练集表现好但泛化差", "分层划分训练集与验证集", "防止测试集信息泄露到训练集", "多折验证泛化能力", "improve generalization on unseen data", "split training and validation sets"],
+  "ml.regression": ["用直线拟合连续目标值", "最小化预测误差平方和", "迭代更新权重降低损失", "拟合房价预测连续数值", "fit a line to predict house prices", "minimize squared error with gradients"],
+  "data.cleaning": ["处理空值和重复行", "统一日期格式并填补空白字段", "识别脏数据并处理异常值", "清理表格中的重复记录", "impute missing values and drop duplicates", "clean messy tabular datasets"],
+  "data.visualization": ["用折线图展示销售趋势", "绘制柱状图对比不同类别", "选择合适图形展示数据分布", "绘制散点图探索相关性", "plot monthly sales trends", "create bar charts and scatter plots"]
+}

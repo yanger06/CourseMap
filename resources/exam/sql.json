@@ -1,0 +1,252 @@
+{
+  "sql.pdf": {
+    "parent": null,
+    "id": "sql.chapter.sql",
+    "title": "关系数据库示例",
+    "en": "Relational databases",
+    "items": [
+      {
+        "id": "sql.chapter.sql.1",
+        "page": 1,
+        "quote": "知道单号不代表借单属于本人。查询“我的借单”必须同时匹配两个字段。",
+        "difficulty": 1,
+        "zh": "查询本人的某一借单，除了 id 还需要匹配什么？",
+        "en": "Besides id, what restricts the loan to its owner?",
+        "options": [
+          "owner_id",
+          "price",
+          "title"
+        ],
+        "explanation": "owner_id 限制当前用户可访问的记录。"
+      },
+      {
+        "id": "sql.chapter.sql.2",
+        "page": 1,
+        "quote": "第一个参数是要查看的单号；第二个由服务端从已确认的登录身份取得。",
+        "difficulty": 1,
+        "zh": "查询参数中的用户编号应来自哪里？",
+        "en": "Where should the server obtain the user ID?",
+        "options": [
+          "Authenticated session",
+          "URL alone",
+          "Free text"
+        ],
+        "explanation": "服务端从已经验证的登录身份取得用户编号。"
+      },
+      {
+        "id": "sql.chapter.sql.3",
+        "page": 1,
+        "quote": "核对受影响的行数。若没有记录符合条件，不应向用户报告修改成功。",
+        "difficulty": 1,
+        "zh": "更新没有匹配记录时，凭什么判断没有更新成功？",
+        "en": "What indicates an update matched no records?",
+        "options": [
+          "Affected rows",
+          "File length",
+          "Query length"
+        ],
+        "explanation": "应核对实际受影响行数。"
+      },
+      {
+        "id": "sql.chapter.sql.4",
+        "page": 1,
+        "quote": "参数绑定与归属检查各管一件事",
+        "difficulty": 2,
+        "zh": "参数绑定为什么不能代替归属检查？",
+        "en": "Why does parameter binding not replace ownership checks?",
+        "options": [],
+        "explanation": "绑定把语句和值分开；归属检查限定数据范围；仍需使用已验证的用户编号"
+      },
+      {
+        "id": "sql.chapter.sql.5",
+        "page": 2,
+        "quote": "LEFT JOIN 保留所有左表行。没有匹配时，右表的列用 NULL 补齐。",
+        "difficulty": 1,
+        "zh": "要保留没有借单的读者，应使用什么连接？",
+        "en": "Which join preserves readers with no loans?",
+        "options": [
+          "LEFT JOIN",
+          "INNER JOIN",
+          "CROSS JOIN"
+        ],
+        "explanation": "把读者作为左表并使用左连接。"
+      },
+      {
+        "id": "sql.chapter.sql.6",
+        "page": 2,
+        "quote": "GROUP BY 按读者编号分组。COUNT(l.id) 只统计非空的借单主键。",
+        "difficulty": 1,
+        "zh": "左连接后如何统计真实借单数？",
+        "en": "How do you count actual matched loans after a left join?",
+        "options": [
+          "COUNT(l.id)",
+          "COUNT(*)",
+          "COUNT(1)"
+        ],
+        "explanation": "只统计右表非空主键。"
+      },
+      {
+        "id": "sql.chapter.sql.7",
+        "page": 2,
+        "quote": "GROUP BY 按读者编号分组。COUNT(l.id) 只统计非空的借单主键。",
+        "difficulty": 1,
+        "zh": "按读者汇总应使用什么子句？",
+        "en": "Which clause groups by reader?",
+        "options": [
+          "GROUP BY",
+          "ORDER BY",
+          "LIMIT"
+        ],
+        "explanation": "GROUP BY 将同一读者的行分组。"
+      },
+      {
+        "id": "sql.chapter.sql.8",
+        "page": 2,
+        "quote": "如果只统计未归还的借单，可以在 ON 的连接条件后追加",
+        "difficulty": 2,
+        "zh": "左连接只统计未归还的借单，如何避免漏掉无借单读者？",
+        "en": "How do you restrict the joined loans while retaining all readers?",
+        "options": [],
+        "explanation": "读者作左表；将右表状态条件放在 ON 中；用右表非空主键计数"
+      },
+      {
+        "id": "sql.chapter.sql.9",
+        "page": 2,
+        "quote": "COUNT(*) 则把补出来的那一行也算进去，导致零借阅被误记为一次。",
+        "difficulty": 2,
+        "zh": "为什么某些读者的无借阅会被记作一次？",
+        "en": "Why could an unmatched reader be counted once?",
+        "options": [],
+        "explanation": "左连接补出一行；COUNT(*) 统计补出的行；COUNT(l.id) 跳过空值"
+      },
+      {
+        "id": "sql.chapter.sql.10",
+        "page": 3,
+        "quote": "B+树索引的叶子按键排序。查找时从根逐层缩小范围，定位到起始键。",
+        "difficulty": 1,
+        "zh": "B+树索引叶子按什么排序？",
+        "en": "How are B+ tree leaves ordered?",
+        "options": [
+          "Key",
+          "Insertion time only",
+          "File name"
+        ],
+        "explanation": "按键排序便于范围扫描。"
+      },
+      {
+        "id": "sql.chapter.sql.11",
+        "page": 3,
+        "quote": "左闭右开的区间覆盖整个六月，也不会把七月的第一笔算进来。",
+        "difficulty": 1,
+        "zh": "只查六月，到期时间上界应怎样设置？",
+        "en": "What upper bound excludes July from a June range?",
+        "options": [
+          "< July 1",
+          "<= July 1",
+          "> July 1"
+        ],
+        "explanation": "用七月一日作为不包含的上界。"
+      },
+      {
+        "id": "sql.chapter.sql.12",
+        "page": 3,
+        "quote": "用 EXPLAIN 看执行计划，再用真实数据比较建索引前后的查询耗时。",
+        "difficulty": 1,
+        "zh": "查看执行计划常用什么命令？",
+        "en": "Which command shows the query plan?",
+        "options": [
+          "EXPLAIN",
+          "UPDATE",
+          "DELETE"
+        ],
+        "explanation": "先检查执行计划，再比较实际耗时。"
+      },
+      {
+        "id": "sql.chapter.sql.13",
+        "page": 3,
+        "quote": "额外的索引占用空间，插入或更新数据时也要维护索引中的条目。",
+        "difficulty": 2,
+        "zh": "增加索引有哪些代价？",
+        "en": "What are costs of adding indexes?",
+        "options": [],
+        "explanation": "占用额外空间；修改数据时需要维护；应结合实际查询收益评估"
+      },
+      {
+        "id": "sql.chapter.sql.14",
+        "page": 4,
+        "quote": "和持久性。其中，原子性让扣库存与写借单一起提交，或一起回滚。",
+        "difficulty": 1,
+        "zh": "扣库存和写借单必须一起成功体现什么？",
+        "en": "Which property makes both writes all-or-nothing?",
+        "options": [
+          "Atomicity",
+          "Durability",
+          "Isolation"
+        ],
+        "explanation": "原子性保证整个事务一起提交或撤销。"
+      },
+      {
+        "id": "sql.chapter.sql.15",
+        "page": 4,
+        "quote": "若扣减零行或写单失败，执行 ROLLBACK 回滚，避免库存和借单不符。",
+        "difficulty": 2,
+        "zh": "写单失败后应如何撤销当前事务？",
+        "en": "What undoes the transaction after failure?",
+        "options": [
+          "ROLLBACK",
+          "COMMIT",
+          "SELECT"
+        ],
+        "explanation": "回滚撤销本事务尚未提交的修改。"
+      },
+      {
+        "id": "sql.chapter.sql.16",
+        "page": 4,
+        "quote": "后者会用最新版的行重新判断 WHERE 条件，只有满足条件才继续更新。",
+        "difficulty": 2,
+        "zh": "读已提交示例中后一个更新为什么不一定成功？",
+        "en": "Why might the second update fail to change a row?",
+        "options": [],
+        "explanation": "等待前一事务；读取已提交的最新行；重新判断库存条件"
+      },
+      {
+        "id": "sql.chapter.sql.17",
+        "page": 5,
+        "quote": "若相同的 X 总对应相同的 Y，就有函数依赖 X → Y。假设每单只借一件工具，",
+        "difficulty": 1,
+        "zh": "相同 X 总对应相同 Y，依赖方向是？",
+        "en": "Same X always implies same Y. Which dependency holds?",
+        "options": [
+          "X → Y",
+          "Y → X only",
+          "None"
+        ],
+        "explanation": "X 确定 Y。"
+      },
+      {
+        "id": "sql.chapter.sql.18",
+        "page": 5,
+        "quote": "第三范式 3NF 要求 X 是超键或 A 属于某个候选键。BCNF 要求 X 是超键。",
+        "difficulty": 1,
+        "zh": "BCNF 要求每条非平凡函数依赖的决定因素是什么？",
+        "en": "What must every nontrivial determinant be in BCNF?",
+        "options": [
+          "Superkey",
+          "Non-key only",
+          "Foreign key"
+        ],
+        "explanation": "决定因素必须是超键。"
+      },
+      {
+        "id": "sql.chapter.sql.19",
+        "page": 5,
+        "quote": "这时只查当前工具表会改写历史，需要另存借出时的版本信息。",
+        "difficulty": 2,
+        "zh": "工具型号可变时，如何保留借出当时的型号？",
+        "en": "How can a loan preserve a changing tool model?",
+        "options": [],
+        "explanation": "仅查当前工具表可能改变历史；应保存借出时的版本信息"
+      }
+    ]
+  }
+}
